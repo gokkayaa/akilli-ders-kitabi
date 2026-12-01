@@ -988,7 +988,9 @@ $('#pClose').addEventListener('click', () => { audio.pause(); $('#audio').hidden
 const T = {total:120, left:120, run:false, h:null};
 function tShow(){ $('#tBig').textContent = fmt(T.left); $('#timer').classList.toggle('low', T.run && T.left <= 10); $('#tGo').textContent = T.run ? 'Durdur' : (T.left === 0 ? 'Yeniden' : 'Başlat'); }
 function tSet(s){ T.total = T.left = Math.max(10, s); T.run = false; clearInterval(T.h); $('#timer').classList.remove('done'); tShow(); }
-function chime(){ try{ const C = new (window.AudioContext || window.webkitAudioContext)();
+let _ac = null;
+function AC(){ if(!_ac) _ac = new (window.AudioContext || window.webkitAudioContext)(); if(_ac.state !== 'running') _ac.resume().catch(() => {}); return _ac; }
+function chime(){ try{ const C = AC();
   [0,.25,.5].forEach((d,i) => { const o = C.createOscillator(), g = C.createGain(); o.frequency.value = [880,988,1175][i];
     g.gain.setValueAtTime(.0001, C.currentTime+d); g.gain.exponentialRampToValueAtTime(.3, C.currentTime+d+.02); g.gain.exponentialRampToValueAtTime(.0001, C.currentTime+d+.5);
     o.connect(g).connect(C.destination); o.start(C.currentTime+d); o.stop(C.currentTime+d+.55); }); }catch(e){} }
@@ -1159,7 +1161,7 @@ function spin(){
   const from = wAng, turns = 5 + Math.floor(Math.random() * 3);
   let to = want; while(to < from + turns * Math.PI * 2) to += Math.PI * 2;
   const T0 = performance.now(), dur = 4200; let C = null, last = Math.floor(from / a);
-  try{ C = new (window.AudioContext || window.webkitAudioContext)(); }catch(e){}
+  try{ C = AC(); }catch(e){}
   (function step(t){
     const p = Math.min(1, (t - T0) / dur), e = 1 - Math.pow(1 - p, 3);
     wAng = from + (to - from) * e; drawWheel();
@@ -1195,7 +1197,6 @@ $('#rDone').addEventListener('click', () => { if(roster().length < 2){ toast('Ç
 const RCOL = ['#00adb9','#f07d1a','#8e3fb0','#2e9e4f','#e0457b','#1d5fc0'];
 const RIMG = {'Maviş':'assets/rol/mavis.jpg', 'Boncuk':'assets/rol/boncuk.jpg'};
 let R = null;          // {A, cast:{name→student}, cur, recs:[blob], stream?}
-let micStream = null, mrec = null, rchunks = [];
 const VOICE = new Audio();
 function roleLinesOn(book, n){
   const B = S.books[book], out = [];
@@ -1241,67 +1242,116 @@ function pickFor(c){
   openWheel(false); $('#wkCls').textContent = `${S.cls} · ${c}`; $('#wRes').textContent = '';
   setTimeout(spin, 350);
 }
+/* Recording: ONE continuous recording for the whole dialogue, with the start/end time of every line.
+   (Starting and stopping a recorder for each line is unreliable on iPad: some lines came back empty,
+   and a second round often recorded nothing.) A fresh microphone stream is taken every round and
+   released at the end. Playback cuts the lines out of the decoded recording. */
+let RS = null;   // {stream, mr, chunks, t0, marks:[[a,b]], ok}
+const now = () => (performance.now() - RS.t0) / 1000;
 async function startReading(){
-  if(!micStream){ try{ micStream = await navigator.mediaDevices.getUserMedia({audio:{echoCancellation:true, noiseSuppression:true, autoGainControl:true}}); }
-    catch(e){ toast('Mikrofon açılamadı; kayıt yapılamıyor'); } }
-  R.cur = 0; R.recs = []; drawReading(); recLine(0);
+  stopVoices(); audio.pause();
+  try{ AC(); }catch(e){}
+  if(RS) endStream();
+  RS = {stream:null, mr:null, chunks:[], t0:performance.now(), marks:[], ok:false};
+  try{
+    RS.stream = await navigator.mediaDevices.getUserMedia({audio:{echoCancellation:true, noiseSuppression:true, autoGainControl:true}});
+    const mr = RS.mr = new MediaRecorder(RS.stream);
+    mr.ondataavailable = e => { if(e.data && e.data.size) RS && RS.mr === mr && RS.chunks.push(e.data); };
+    mr.start(500); RS.t0 = performance.now(); RS.ok = true;
+    meterOn(RS.stream);
+  }catch(e){ toast('Mikrofon açılamadı; kayıt yapılamıyor'); }
+  R.cur = 0; RS.marks = [[0, null]]; drawReading();
 }
+function endStream(){ meterOff(); if(RS && RS.stream) RS.stream.getTracks().forEach(t => t.stop()); }
+/* the mic button pulses with the voice, so it is clear the iPad hears the student */
+let meterRaf = 0, meterSrc = null;
+function meterOn(stream){
+  try{ const C = AC(), an = C.createAnalyser(); an.fftSize = 512; meterSrc = C.createMediaStreamSource(stream); meterSrc.connect(an);
+    const d = new Uint8Array(an.fftSize);
+    (function loop(){ an.getByteTimeDomainData(d); let m = 0; for(const v of d) m = Math.max(m, Math.abs(v - 128));
+      if(RS) RS.peak = Math.max(RS.peak || 0, m);
+      const el = document.querySelector('#roleFoot .rmic'); if(el) el.style.boxShadow = `0 0 0 ${Math.round(m / 128 * 34)}px rgba(224,69,123,.3)`;
+      meterRaf = requestAnimationFrame(loop); })();
+  }catch(e){}
+}
+function meterOff(){ cancelAnimationFrame(meterRaf); try{ meterSrc && meterSrc.disconnect(); }catch(e){} meterSrc = null; }
 function drawReading(){
   const L = R.A.role.lines, ch = R.A.role.chars;
   const body = $('#roleBody'); body.innerHTML = '<div class="rlist"></div>'; const list = body.firstChild;
   L.forEach((l, i) => { const d = document.createElement('div');
     d.className = 'rln' + (ch.indexOf(l.sp) % 2 ? ' R' : '') + (i === R.cur ? ' cur' : '') + (i > R.cur ? ' next' : '');
     d.innerHTML = `${avatar(l.sp, ch)}<div class="bub"><small>${l.sp}${R.cast[l.sp] ? ' · ' + R.cast[l.sp] : ''}</small>${l.t}</div>`;
-    if(R.recs[i] && i < R.cur){ const b = document.createElement('button'); b.className = 'pl'; b.textContent = '▶'; b.onclick = () => { VOICE.src = URL.createObjectURL(R.recs[i]); VOICE.play(); }; d.appendChild(b); }
     list.appendChild(d); });
   const c = list.querySelector('.cur'); if(c) c.scrollIntoView({block:'center', behavior:'smooth'});
   const l = L[R.cur];
-  $('#roleFoot').innerHTML = `<span class="rmic${micStream ? '' : ' off'}"><svg viewBox="0 0 24 24" fill="currentColor"><rect x="9" y="3" width="6" height="12" rx="3"/><path d="M5 11a7 7 0 0014 0M12 18v3" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round"/></svg></span>
+  $('#roleFoot').innerHTML = `<span class="rmic${RS && RS.ok ? '' : ' off'}"><svg viewBox="0 0 24 24" fill="currentColor"><rect x="9" y="3" width="6" height="12" rx="3"/><path d="M5 11a7 7 0 0014 0M12 18v3" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round"/></svg></span>
     <span class="who"><b>${R.cast[l.sp] || l.sp}</b>${R.cast[l.sp] ? ' (' + l.sp + ')' : ''} okuyor</span><span class="cnt">${R.cur + 1} / ${L.length}</span>
     <button class="sm" id="rRedo">↺ Tekrar</button><button class="big rec" id="rNext">${R.cur + 1 < L.length ? 'Sonraki →' : 'Bitti ✓'}</button>`;
-  $('#rRedo').onclick = () => { stopLine(true); recLine(R.cur); toast('Bu satırı yeniden oku'); };
+  $('#rRedo').onclick = () => { if(RS) RS.marks[R.cur] = [now(), null]; toast('Bu satırı yeniden oku'); };
   $('#rNext').onclick = nextLine;
 }
-function recLine(i){
-  if(!micStream || !window.MediaRecorder) return;
-  rchunks = []; const m = mrec = new MediaRecorder(micStream);
-  m.ondataavailable = e => e.data.size && rchunks.push(e.data);
-  m.onstop = () => { if(m._drop) return; R.recs[i] = new Blob(rchunks, {type: m.mimeType || 'audio/mp4'}); if(R.cur > i) drawReading(); if(m._then) m._then(); };
-  m.start();
-}
-function stopLine(drop, then){ if(mrec && mrec.state !== 'inactive'){ mrec._drop = !!drop; mrec._then = then; mrec.stop(); } else if(then) then(); }
 function nextLine(){
-  if(!R || R.cur < 0) return;
-  const last = R.cur + 1 >= R.A.role.lines.length;
-  if(last){ stopLine(false, () => finishReading()); if(!micStream) finishReading(); return; }
-  stopLine(false); R.cur++; drawReading(); recLine(R.cur);
+  if(!R || R.cur < 0 || !RS) return;
+  const t = now(); RS.marks[R.cur][1] = t;
+  if(R.cur + 1 >= R.A.role.lines.length){ finishReading(); return; }
+  R.cur++; RS.marks[R.cur] = [t, null]; drawReading();
 }
-function finishReading(){ $('#role').hidden = true; R.cur = -1; playVoices(R.A, R.recs, R.cast, false); }
-/* play a set of recordings on the book page: each line lights up while it is heard */
-let vRun = null;
-function stopVoices(){ VOICE.pause(); vRun = null; document.querySelectorAll('.rl.on').forEach(e => e.classList.remove('on')); $('#rbar').hidden = true; }
-function playVoices(A, recs, cast, saved){
+function finishReading(){
+  const A = R.A, cast = R.cast, marks = RS.marks.map(m => m.slice()), rs = RS;
+  $('#role').hidden = true; R.cur = -1;
+  if(!rs.ok){ endStream(); RS = null; return; }
+  const done = async () => {
+    endStream(); RS = null;
+    const blob = new Blob(rs.chunks, {type: rs.mr.mimeType || 'audio/mp4'});
+    if(!blob.size || (rs.peak || 0) < 4){ toast('Ses kaydedilemedi. Mikrofon iznini kontrol edip yeniden deneyin.'); return; }
+    const take = {blob, marks, cast}; lastTake = take;
+    playVoices(A, take, false);
+  };
+  rs.mr.onstop = done;
+  try{ rs.mr.requestData && rs.mr.requestData(); }catch(e){}
+  setTimeout(() => { try{ rs.mr.state !== 'inactive' ? rs.mr.stop() : done(); }catch(e){ done(); } }, 250);
+}
+/* play a take on the book page: each line lights up while it is heard */
+let vRun = null, vSrc = null, lastTake = null;
+const decoded = new WeakMap();
+async function decodeTake(blob){
+  if(decoded.has(blob)) return decoded.get(blob);
+  const ab = await blob.arrayBuffer(), C = AC();
+  const buf = await new Promise((ok, no) => { const p = C.decodeAudioData(ab, ok, no); if(p && p.then) p.then(ok, no); });
+  decoded.set(blob, buf); return buf;
+}
+function stopVoices(){ VOICE.pause(); vRun = null; try{ vSrc && vSrc.stop(); }catch(e){} vSrc = null; document.querySelectorAll('.rl.on').forEach(e => e.classList.remove('on')); $('#rbar').hidden = true; }
+async function playVoices(A, take, saved){
   stopVoices(); audio.pause(); const L = A.role.lines, run = vRun = {};
-  $('#rbar').hidden = false; $('#rSave').hidden = saved || !recs.some(Boolean);
-  $('#rSave').textContent = '💾 Kaydet';
-  $('#rAgain').onclick = () => playVoices(A, recs, cast, saved);
-  $('#rSave').onclick = async () => { try{ await idbPut(recKey(A), {cast, recs, at: Date.now()}); $('#rSave').textContent = '✓ Kaydedildi'; roleButtons(); }catch(e){ toast('Kaydedilemedi'); } };
+  $('#rbar').hidden = false; $('#rSave').hidden = saved; $('#rSave').textContent = '💾 Kaydet';
+  $('#rCap').textContent = 'Hazırlanıyor…';
+  $('#rAgain').onclick = () => playVoices(A, take, saved);
+  $('#rSave').onclick = async () => { try{ await idbPut(recKey(A), {blob: take.blob, marks: take.marks, cast: take.cast, at: Date.now()}); $('#rSave').textContent = '✓ Kaydedildi'; roleButtons(); }catch(e){ toast('Kaydedilemedi'); } };
+  let buf = null; try{ buf = await decodeTake(take.blob); }catch(e){}
+  if(vRun !== run) return;
+  if(!buf){ $('#rCap').textContent = 'Kayıt açılamadı'; return; }
+  const C = AC();
   const go = i => {
     if(vRun !== run) return;
     document.querySelectorAll('.rl.on').forEach(e => e.classList.remove('on'));
     if(i >= L.length){ $('#rCap').innerHTML = 'Bitti 👏'; return; }
-    document.querySelectorAll(`.rl[data-a="${A.id}"][data-k="${i}"]`).forEach(e => { e.classList.add('on'); e.scrollIntoView && 0; });
-    const nm = cast[L[i].sp]; $('#rCap').innerHTML = `🎭 <b>${nm || L[i].sp}</b>${nm ? ' · ' + L[i].sp : ''}`;
-    if(!recs[i]){ setTimeout(() => go(i + 1), 900); return; }
-    VOICE.src = URL.createObjectURL(recs[i]); VOICE.onended = () => setTimeout(() => go(i + 1), 250);
-    VOICE.play().catch(() => setTimeout(() => go(i + 1), 500));
+    document.querySelectorAll(`.rl[data-a="${A.id}"][data-k="${i}"]`).forEach(e => e.classList.add('on'));
+    const nm = take.cast[L[i].sp]; $('#rCap').innerHTML = `🎭 <b>${nm || L[i].sp}</b>${nm ? ' · ' + L[i].sp : ''}`;
+    const m = take.marks[i]; if(!m || m[1] == null){ setTimeout(() => go(i + 1), 700); return; }
+    const a = Math.max(0, m[0] - .1), b = Math.min(buf.duration, m[1] + .25);
+    if(b - a < .15){ setTimeout(() => go(i + 1), 500); return; }
+    const src = vSrc = C.createBufferSource(); src.buffer = buf;
+    const g = C.createGain(); g.gain.value = 1.5; src.connect(g).connect(C.destination);
+    src.onended = () => { if(vSrc === src) setTimeout(() => go(i + 1), 200); };
+    src.start(0, a, b - a);
   };
   go(0);
 }
 $('#zRole').addEventListener('click', openRole);
-$('#zVoice').addEventListener('click', async () => { const A = mainAct(S.zoom), v = await idbGet(recKey(A)); if(v) playVoices(A, v.recs, v.cast || {}, true); });
+$('#zVoice').addEventListener('click', async () => { AC(); const A = mainAct(S.zoom), v = await idbGet(recKey(A));
+  if(v && v.blob) playVoices(A, v, true); else if(v) toast('Bu eski kayıt açılamıyor; lütfen yeniden kaydedin.'); });
 $('#rStop').addEventListener('click', stopVoices);
-$('#roleX').addEventListener('click', () => { stopLine(true); $('#role').hidden = true; R = null; });
+$('#roleX').addEventListener('click', () => { if(RS){ try{ RS.mr && RS.mr.state !== 'inactive' && RS.mr.stop(); }catch(e){} endStream(); RS = null; } $('#role').hidden = true; R = null; });
 
 /* ---------- contents: jump straight to any page ---------- */
 let tocTab = null;
