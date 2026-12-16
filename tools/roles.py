@@ -47,6 +47,10 @@ def ROLES(*regions, fix=None, sp=None):
     lines = [l for b, n, r in regions for l in _region(b, n, r)]
     for l in lines: l['sp'] = (sp or {}).get(l['sp'], l['sp'])
     for i, t in (fix or {}).items(): lines[i]['t'] = t
+    # a line must not run into the next line's box on the same page (keeps the yellow highlight on one line)
+    for a, b in zip(lines, lines[1:]):
+        if a['page'] == b['page'] and a['r'][1] < b['r'][1] < a['r'][1] + a['r'][3] and abs(a['r'][0] - b['r'][0]) < 2:
+            a['r'][3] = round(b['r'][1] - a['r'][1] - .1, 2)
     chars = []
     for l in lines:
         if l['sp'] not in chars: chars.append(l['sp'])

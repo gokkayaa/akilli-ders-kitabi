@@ -942,7 +942,147 @@
        ],
        "src": "audio/dbt/S105.mp3"
       }
-     ]
+     ],
+     "role": {
+      "chars": [
+       "Temel",
+       "İzo"
+      ],
+      "lines": [
+       {
+        "sp": "Temel",
+        "t": "İzo, haydi bilgi yarışması yapalım. Ben sorayım, sen cevapla.",
+        "page": 117,
+        "r": [
+         11.58,
+         37.87,
+         32.28,
+         3.13
+        ]
+       },
+       {
+        "sp": "İzo",
+        "t": "Tamam, olur. Haydi, başlayalım.",
+        "page": 117,
+        "r": [
+         11.58,
+         41.1,
+         32.47,
+         1.52
+        ]
+       },
+       {
+        "sp": "Temel",
+        "t": "Birinci soru. “Kış mevsimi, yaz mevsiminden daha soğuktur.” Doğru mu, yanlış mı?",
+        "page": 117,
+        "r": [
+         11.58,
+         42.72,
+         32.98,
+         4.75
+        ]
+       },
+       {
+        "sp": "İzo",
+        "t": "Tabii ki doğru.",
+        "page": 117,
+        "r": [
+         11.58,
+         47.57,
+         16.9,
+         1.51
+        ]
+       },
+       {
+        "sp": "Temel",
+        "t": "Aferin İzo. Şimdi ikinci soruyu soruyorum. “Ankara, İstanbul’dan daha kalabalıktır.” Doğru mu, yanlış mı?",
+        "page": 117,
+        "r": [
+         11.58,
+         49.18,
+         33.32,
+         6.37
+        ]
+       },
+       {
+        "sp": "İzo",
+        "t": "Yanlış! Türkiye’nin en kalabalık şehri İstanbul’dur.",
+        "page": 117,
+        "r": [
+         11.58,
+         55.65,
+         31.58,
+         3.58
+        ]
+       },
+       {
+        "sp": "Temel",
+        "t": "İzo, sen de her şeyi biliyorsun. Bu soruyu bil, dondurmayı al.",
+        "page": 117,
+        "r": [
+         51.89,
+         37.76,
+         33.61,
+         3.13
+        ]
+       },
+       {
+        "sp": "İzo",
+        "t": "Haydi, sor sor.",
+        "page": 117,
+        "r": [
+         51.89,
+         40.99,
+         16.96,
+         1.52
+        ]
+       },
+       {
+        "sp": "Temel",
+        "t": "Limonlu dondurma mı, kakaolu dondurma mı daha lezzetli?",
+        "page": 117,
+        "r": [
+         51.89,
+         42.61,
+         33.74,
+         3.14
+        ]
+       },
+       {
+        "sp": "İzo",
+        "t": "Bence, limonlu dondurma kakaolu dondurmadan daha lezzetli.",
+        "page": 117,
+        "r": [
+         51.89,
+         45.85,
+         33.75,
+         3.13
+        ]
+       },
+       {
+        "sp": "Temel",
+        "t": "Hayır, bence kakaolu dondurma limonlu dondurmadan daha lezzetli.",
+        "page": 117,
+        "r": [
+         51.89,
+         49.08,
+         31.41,
+         4.75
+        ]
+       },
+       {
+        "sp": "İzo",
+        "t": "Bu sorunun cevabı bence, sence değişiyor. Biz gidelim, dondurma yiyelim.",
+        "page": 117,
+        "r": [
+         51.89,
+         53.93,
+         32.9,
+         5.2
+        ]
+       }
+      ]
+     }
     },
     {
      "id": "dbt117-2",

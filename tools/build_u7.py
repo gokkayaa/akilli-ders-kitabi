@@ -356,7 +356,9 @@ page(T, 'dbt', 116, [
     act('dbt116-5', '5. etkinlik', [10, 85.5, 80, 7.5]),
 ])
 page(T, 'dbt', 117, [
-    act('dbt117-1', '1. etkinlik', [8, 17.0, 84, 43.0], audio=AUD('dbt', 117, 'S.105')),
+    act('dbt117-1', '1. etkinlik', [8, 17.0, 84, 43.0], audio=AUD('dbt', 117, 'S.105')) | {'role': ROLES(('dbt', 117, [8, 17.0, 84, 43.0]),
+        fix={2: 'Birinci soru. “Kış mevsimi, yaz mevsiminden daha soğuktur.” Doğru mu, yanlış mı?',
+             4: 'Aferin İzo. Şimdi ikinci soruyu soruyorum. “Ankara, İstanbul’dan daha kalabalıktır.” Doğru mu, yanlış mı?'})},
     act('dbt117-2', '2. etkinlik', [8, 61.0, 84, 9.0], [CK(73.2, 65.2, 2.4), CK(81.3, 68.0, 2.4)]),
     act('dbt117-3a', '3. etkinlik (a)', [8, 74.0, 84, 20.0]),
 ])
