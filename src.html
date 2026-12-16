@@ -89,6 +89,10 @@ canvas.ink{position:absolute;inset:0;width:100%;height:100%;z-index:6;pointer-ev
 #zbar #zEye[aria-pressed="true"]{background:var(--ink-red)}
 #zbar #zRole{background:#e0457b}
 #zbar #zVoice{background:var(--brand)}
+#zbar #zGame{background:#2f9e4f}
+#gameOv{position:fixed;inset:0;z-index:70;background:#2f9e4f}
+#gameOv iframe{width:100%;height:100%;border:0;display:block}
+#gameX{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(10px + env(safe-area-inset-bottom,0px));z-index:71;background:rgba(0,0,0,.55);color:#fff;font-weight:700;font-size:16px;border-radius:99px;padding:6px 16px}
 /* Rol yap: the line being played gets a yellow highlighter on the book page (multiply keeps the print readable) */
 .rl{position:absolute;border-radius:3px;pointer-events:none;opacity:0;transition:opacity .2s;background:#ffe24a;mix-blend-mode:multiply;z-index:4}
 .rl.on{opacity:1}
@@ -332,7 +336,7 @@ canvas.ink{position:absolute;inset:0;width:100%;height:100%;z-index:6;pointer-ev
 </nav>
 <div id="bbar"><div id="rbar" hidden><span id="rCap"></span><button id="rAgain">↺ Yeniden</button><button class="sv" id="rSave">💾 Kaydet</button><button id="rStop">✕</button></div><div id="zbar" hidden><span id="zLabel"></span><span class="cnt" id="zCount"></span>
   <button id="zEye" aria-pressed="false"></button>
-  <button id="zRole" hidden>🎭 Rol yap</button><button id="zVoice" hidden></button>
+  <button id="zRole" hidden>🎭 Rol yap</button><button id="zGame" hidden>⚽ Oyun</button><button id="zVoice" hidden></button>
   <button id="zClose"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg>Sayfaya dön</button></div><div id="audio" hidden>
     <span class="codes" id="pCodes"></span>
     <button class="tool pb" id="pPlay" aria-label="Çal / durdur"></button>
@@ -403,6 +407,7 @@ canvas.ink{position:absolute;inset:0;width:100%;height:100%;z-index:6;pointer-ev
     </div>
   </div>
 </div>
+<div id="gameOv" hidden><iframe title="Oyun" allow="autoplay"></iframe><button id="gameX">✕ Kitaba dön</button></div>
 <div id="role" hidden>
   <div class="rtop"><span class="t" id="roleT"></span><button id="roleX">Kapat</button></div>
   <div class="rbody" id="roleBody"></div>
@@ -1211,7 +1216,7 @@ async function idbPut(k, v){ const db = await idb(); return new Promise((ok, no)
 const recKey = A => S.cls + '|' + A.id;
 async function roleButtons(){
   const o = S.zoom, A = o && mainAct(o);
-  $('#zRole').hidden = !(A && A.role); $('#zVoice').hidden = true;
+  $('#zRole').hidden = !(A && A.role); $('#zVoice').hidden = true; $('#zGame').hidden = !(A && A.game);
   if(A && A.role){ const v = await idbGet(recKey(A)); if(v && S.zoom === o){ $('#zVoice').hidden = false; $('#zVoice').textContent = `▶ ${S.cls}'nın sesi`; } }
 }
 const avatar = (c, chars, big) => { const i = chars.indexOf(c); return RIMG[c] ? `<img class="rav" src="${RIMG[c]}" alt="" style="object-fit:cover">` : `<span class="rav" style="background:${RCOL[i % RCOL.length]}">${c[0]}</span>`; };
@@ -1348,6 +1353,8 @@ async function playVoices(A, take, saved){
   go(0);
 }
 $('#zRole').addEventListener('click', openRole);
+$('#zGame').addEventListener('click', () => { const A = mainAct(S.zoom); if(!A || !A.game) return; audio.pause(); stopVoices(); $('#gameOv iframe').src = A.game; $('#gameOv').hidden = false; });
+$('#gameX').addEventListener('click', () => { $('#gameOv').hidden = true; $('#gameOv iframe').src = 'about:blank'; });
 $('#zVoice').addEventListener('click', async () => { AC(); const A = mainAct(S.zoom), v = await idbGet(recKey(A));
   if(v && v.blob) playVoices(A, v, true); else if(v) toast('Bu eski kayıt açılamıyor; lütfen yeniden kaydedin.'); });
 $('#rStop').addEventListener('click', stopVoices);

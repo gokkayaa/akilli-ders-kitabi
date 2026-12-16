@@ -1,0 +1,353 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Numara Seç! · Kim Daha …?</title>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--brand:#00adb9;--brand-d:#00818a;--ink:#1d2b36;--gold:#f2b705;--pitch:#2f9e4f;--pitch-d:#24843f}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{height:100%}
+body{font-family:'Baloo 2',system-ui,sans-serif;color:var(--ink);overflow:hidden;user-select:none;-webkit-user-select:none;
+  background:repeating-linear-gradient(90deg,var(--pitch) 0 8vw,var(--pitch-d) 8vw 16vw)}
+button{font-family:inherit;border:none;cursor:pointer;color:inherit}
+button:active{transform:translateY(.3vh)}
+.hidden{display:none!important}
+
+/* header */
+header{height:13vh;display:flex;align-items:center;gap:1.4vw;padding:0 1.6vw;background:linear-gradient(180deg,rgba(0,0,0,.28),rgba(0,0,0,0))}
+.logo{color:#fff;line-height:.95;text-shadow:0 .3vh 0 rgba(0,0,0,.25)}
+.logo b{display:block;font-size:4.6vh;font-weight:800}
+.logo span{font-size:2.2vh;font-weight:700;opacity:.9}
+#teams{flex:1;min-width:0;display:flex;gap:.7vw;justify-content:center;flex-wrap:nowrap}
+.chip{flex:0 1 auto;min-width:0;display:flex;align-items:center;gap:.6vw;background:#fff;border-radius:2vh;padding:.4vh 1vw .4vh .5vw;box-shadow:0 .5vh 0 rgba(0,0,0,.18);position:relative;transition:transform .2s}
+.chip .dot{flex:none;width:4.4vh;height:4.4vh;border-radius:50%;display:grid;place-items:center;font-size:2.4vh;color:#fff;font-weight:800}
+.chip .nm{font-size:2.5vh;font-weight:800;max-width:var(--nmw,14vw);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.chip .pt{font-size:4.4vh;font-weight:800;min-width:2.4vw;text-align:center}
+#teams.many .chip .dot{display:none}
+#teams.many .chip{padding-left:1vw;border-bottom:.8vh solid var(--c)}
+#teams.many .chip .nm{font-size:2.3vh}
+.chip.turn{transform:scale(1.12);box-shadow:0 0 0 .6vh var(--gold),0 .6vh 0 rgba(0,0,0,.2)}
+.chip.turn::after{content:"Sıra sende!";position:absolute;left:50%;bottom:-2.6vh;transform:translateX(-50%);background:var(--gold);color:#4a3800;font-size:1.7vh;font-weight:800;padding:0 .8vw;border-radius:1vh;white-space:nowrap}
+.bump{animation:bump .6s}
+@keyframes bump{40%{transform:scale(1.4)}}
+.tools{display:flex;gap:.5vw}
+.tools button{background:#fff;font-size:2.6vh;font-weight:800;padding:.6vh .8vw;border-radius:1.4vh;box-shadow:0 .4vh 0 rgba(0,0,0,.18)}
+
+/* board */
+.emb #board{padding-bottom:7vh}
+#board{height:87vh;display:grid;grid-template-columns:repeat(5,1fr);grid-template-rows:repeat(4,1fr);gap:1.8vh 1.4vw;padding:2.4vh 3vw 3vh}
+.card{position:relative;border-radius:2.4vh;background:#fff;box-shadow:0 .9vh 0 rgba(0,0,0,.22);display:grid;place-items:center;overflow:hidden;transition:transform .15s}
+.card:not(.done):hover{transform:translateY(-.6vh)}
+.card .n{font-size:10vh;font-weight:800;line-height:1;color:var(--brand-d);position:relative;z-index:1}
+.card::before{content:"";position:absolute;width:15vh;height:15vh;border-radius:50%;border:1vh dashed rgba(0,173,185,.18)}
+.card.done{cursor:default;color:#fff}
+.card.done::before{display:none}
+.card.done .n{color:rgba(255,255,255,.55);font-size:6vh}
+.card .res{position:absolute;right:1vw;bottom:.6vh;font-size:4.4vh}
+.card .who{position:absolute;left:.8vw;top:.6vh;font-size:1.9vh;font-weight:800;max-width:85%;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+
+/* question */
+#q{position:fixed;inset:0;z-index:10;background:rgba(10,40,30,.55);display:flex;align-items:center;justify-content:center;padding:2vh 2vw}
+.qbox{width:100%;height:100%;background:#f4fbfb;border-radius:3vh;display:flex;flex-direction:column;align-items:center;padding:2vh 2vw 2.4vh;gap:1.4vh;animation:pop .35s;position:relative}
+@keyframes pop{from{transform:scale(.8);opacity:0}}
+.qtop{width:100%;display:flex;align-items:center;justify-content:space-between}
+.qno{font-size:3.4vh;font-weight:800;color:var(--brand-d)}
+.kind{font-size:2.8vh;font-weight:800;color:#fff;padding:.2vh 1.6vw;border-radius:2vh;background:var(--brand)}
+.kind.gold{background:var(--gold);color:#4a3800;box-shadow:0 0 2.4vh #ffd96a}
+.qteam{font-size:2.6vh;font-weight:800;color:#fff;padding:.2vh 1.4vw;border-radius:2vh}
+.pics{flex:1;min-height:0;width:100%;display:flex;gap:2vw;justify-content:center;align-items:stretch}
+.fig{flex:1;max-width:30vw;display:flex;flex-direction:column;align-items:center;gap:.8vh;min-height:0}
+.fig .ph{flex:1;min-height:0;width:100%;border-radius:2.2vh;overflow:hidden;background:#fff;box-shadow:0 .8vh 1.6vh rgba(0,60,70,.15);display:grid;place-items:center}
+.fig .ph img{width:100%;height:100%;object-fit:cover;object-position:50% 25%}
+.fig .ph .emo{font-size:14vh;line-height:1}
+.fig .nm{font-size:3.6vh;font-weight:800;line-height:1}
+.fig .st{font-size:3.4vh;font-weight:800;color:#fff;background:#e2572b;padding:0 1.4vw;border-radius:2vh;white-space:nowrap}
+.pics.n3 .fig .st,.pics.n4 .fig .st{font-size:2.9vh}
+.pics.n4 .fig .nm{font-size:3vh}
+.ask{font-size:5.4vh;font-weight:800;text-align:center;line-height:1.1}
+.ask u{text-decoration:none;color:#e2572b;border-bottom:.6vh solid #e2572b;padding:0 .6vw}
+.help{font-size:2.6vh;font-weight:700;color:#557;text-align:center}
+.ans{font-size:4.2vh;font-weight:800;color:var(--brand-d);background:#fff;border:.4vh solid var(--brand);border-radius:2vh;padding:.4vh 2vw;text-align:center}
+.btns{display:flex;gap:1.2vw}
+.btns button{font-size:3.2vh;font-weight:800;padding:1vh 2vw;border-radius:2vh;color:#fff;box-shadow:0 .6vh 0 rgba(0,0,0,.2)}
+.b-ok{background:#22a35a}.b-no{background:#d9473f}.b-hint{background:#6b7785}.b-x{background:#9aa5ae}
+
+/* goal / miss */
+#fx{position:fixed;inset:0;z-index:20;display:grid;place-items:center;pointer-events:none}
+#fx .t{font-size:16vh;font-weight:800;color:#fff;text-shadow:0 1vh 0 rgba(0,0,0,.25),0 0 4vh rgba(0,0,0,.3);animation:goal 1.3s forwards}
+#fx .ball{position:absolute;font-size:12vh;animation:shot .8s ease-in forwards}
+@keyframes goal{0%{transform:scale(.3);opacity:0}25%{transform:scale(1.15);opacity:1}80%{opacity:1}100%{transform:scale(1);opacity:0}}
+@keyframes shot{from{transform:translate(0,40vh) scale(.6)}to{transform:translate(0,-10vh) scale(1.4) rotate(540deg);opacity:0}}
+#confetti{position:fixed;inset:0;pointer-events:none;z-index:21}
+
+/* start / end */
+.screen{position:fixed;inset:0;z-index:30;background:linear-gradient(160deg,#00adb9,#00717a);color:#fff;display:flex;align-items:center;justify-content:center;gap:4vw;padding:4vh 4vw}
+.screen h1{font-size:10vh;line-height:.95;font-weight:800}
+.screen h2{font-size:3.6vh;font-weight:700;opacity:.95;line-height:1.2}
+.col{display:flex;flex-direction:column;gap:2.2vh;max-width:44vw}
+.rules{font-size:3vh;font-weight:700;line-height:1.35;background:rgba(255,255,255,.12);border-radius:2vh;padding:1.4vh 1.6vw}
+.setup{background:#fff;color:var(--ink);border-radius:3vh;padding:2.4vh 2vw;display:flex;flex-direction:column;gap:1.6vh;min-width:36vw;box-shadow:0 2vh 4vh rgba(0,0,0,.25)}
+.setup h3{font-size:3vh;font-weight:800}
+.cnt{display:flex;gap:.8vw}
+.cnt button{flex:1;font-size:3.6vh;font-weight:800;border-radius:1.6vh;padding:.6vh 0;background:#e8f6f7;color:var(--brand-d)}
+.cnt button.on{background:var(--brand);color:#fff}
+.names{display:flex;flex-direction:column;gap:1vh}
+.names label{display:flex;align-items:center;gap:.8vw}
+.names .dot{width:4.4vh;height:4.4vh;border-radius:50%;flex:none}
+.names input{flex:1;font:inherit;font-size:3vh;font-weight:700;border:.3vh solid #cfe3e5;border-radius:1.4vh;padding:.4vh 1vw;color:var(--ink)}
+.big{font-size:4.4vh;font-weight:800;background:var(--gold);color:#4a3800;border-radius:2.4vh;padding:1.2vh 2vw;box-shadow:0 .8vh 0 rgba(0,0,0,.2)}
+.resume{font-size:2.6vh;font-weight:800;background:#e8f6f7;color:var(--brand-d);border-radius:1.6vh;padding:.8vh 1vw}
+.pod{display:flex;align-items:flex-end;gap:1.6vw;height:52vh}
+.pod .p{display:flex;flex-direction:column;align-items:center;justify-content:flex-start;width:15vw;border-radius:2vh 2vh 0 0;padding-top:1.4vh;color:#fff;box-shadow:0 1vh 0 rgba(0,0,0,.18)}
+.pod .p b{font-size:6vh;line-height:1}
+.pod .p span{font-size:3vh;font-weight:800;text-align:center;line-height:1.05;padding:0 .5vw}
+.pod .p i{font-style:normal;font-size:4.4vh;font-weight:800}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="logo"><b id="logoT">⚽ Numara Seç!</b></div>
+  <div id="teams"></div>
+  <div class="tools">
+    <button id="bSnd">🔊</button>
+    <button id="bEnd" title="Bitir">🏁</button>
+    <button id="bNew" title="Yeni oyun">🔄</button>
+  </div>
+</header>
+<div id="board"></div>
+
+<div id="q" class="hidden"><div class="qbox">
+  <div class="qtop"><span class="qno" id="qNo"></span><span class="kind" id="qKind"></span><span class="qteam" id="qTeam"></span></div>
+  <div class="pics" id="qPics"></div>
+  <div class="ask" id="qAsk"></div>
+  <div class="help" id="qHelp"></div>
+  <div class="ans hidden" id="qAns"></div>
+  <div class="btns">
+    <button class="b-hint" id="bHint">💡 Cevap</button>
+    <button class="b-ok" id="bOk">✅ Doğru</button>
+    <button class="b-no" id="bNo">❌ Yanlış</button>
+    <button class="b-x" id="bBack">↩ Geri</button>
+  </div>
+</div></div>
+
+<div id="fx"></div>
+<canvas id="confetti"></canvas>
+
+<div class="screen" id="start">
+  <div class="col">
+    <h1>⚽ Numara<br>Seç!</h1>
+    <h2>Ronaldo mu, Messi mi? Çita mı, aslan mı?<br>Haydi, karşılaştır!</h2>
+    <div class="rules">1️⃣ Bir numara seç.<br>2️⃣ Soruyu oku, cevap ver.<br>✅ Doğru cevap = 1 puan<br>⭐ Altın Top = 2 puan</div>
+  </div>
+  <div class="setup">
+    <h3>Kaç grup var?</h3>
+    <div class="cnt" id="cnt"></div>
+    <div class="names" id="names"></div>
+    <button class="big" id="bGo">Haydi, başla! ▶</button>
+    <button class="resume hidden" id="bResume">↩ Önceki oyuna devam et</button>
+  </div>
+</div>
+
+<div class="screen hidden" id="end">
+  <div class="col" style="align-items:center;max-width:none">
+    <h1 id="eTitle" style="text-align:center"></h1>
+    <div class="pod" id="pod"></div>
+    <div style="display:flex;gap:1.2vw"><button class="big" id="bBackGame">↩ Oyuna dön</button><button class="big" id="bAgain" style="background:#fff;color:var(--brand-d)">🔄 Yeni oyun</button></div>
+  </div>
+</div>
+
+<script>
+/* ---------------- question bank ----------------
+   kind: daha | en | dy (doğru mu, yanlış mı) | bence | ek
+   pics: [name, image file (img/…), emoji fallback, stat]                                    */
+const BANK = [
+  {kind:'daha', pics:[['Ronaldo','ronaldo','⚽','1,87 m'],['Messi','messi','⚽','1,70 m']],
+   ask:'Kim daha <u>uzun boylu</u>?', ans:'Ronaldo, Messi\'den daha uzun boylu.'},
+  {kind:'daha', pics:[['Messi','messi','⚽','39 yaşında'],['Ronaldo','ronaldo','⚽','41 yaşında']],
+   ask:'Kim daha <u>genç</u>?', ans:'Messi, Ronaldo\'dan daha genç.'},
+  {kind:'en', pics:[['Haaland','haaland','⚽','1,95 m'],['Mbappé','mbappe','⚽','1,78 m'],['Messi','messi','⚽','1,70 m']],
+   ask:'<u>En uzun boylu</u> futbolcu kim?', ans:'En uzun boylu futbolcu Haaland.'},
+  {kind:'en', gold:true, pics:[['Yamal','yamal','⚽','19 yaşında'],['Messi','messi','⚽','39 yaşında'],['Ronaldo','ronaldo','⚽','41 yaşında']],
+   ask:'<u>En genç</u> futbolcu kim?', ans:'En genç futbolcu Yamal.'},
+  {kind:'bence', gold:true, pics:[['Messi','messi','⚽',''],['Ronaldo','ronaldo','⚽','']],
+   ask:'Sence kim daha <u>iyi</u> futbolcu?', help:'Bence … , …\'dan / \'den daha iyi.', ans:'Bence Ronaldo, Messi\'den daha iyi. / Bence Messi, Ronaldo\'dan daha iyi.'},
+  {kind:'bence', pics:[['Arda Güler','arda','⚽',''],['Kenan Yıldız','kenan','⚽','']],
+   ask:'Sence kim daha <u>iyi</u> futbolcu?', help:'Bence … daha iyi.', ans:'Bence Arda Güler, Kenan Yıldız\'dan daha iyi. (Her iki cevap da doğru!)'},
+  {kind:'en', pics:[['çita','cita','🐆','110 km/sa'],['aslan','aslan','🦁','80 km/sa'],['fil','fil','🐘','40 km/sa']],
+   ask:'<u>En hızlı</u> hayvan hangisi?', ans:'En hızlı hayvan çita.'},
+  {kind:'daha', pics:[['zürafa','zurafa','🦒','5,5 m'],['fil','fil','🐘','3,5 m']],
+   ask:'Hangisi daha <u>uzun</u>?', ans:'Zürafa, filden daha uzun.'},
+  {kind:'daha', pics:[['Burj Halife','burj-halife','🏙️','828 m'],['Eyfel Kulesi','eyfel','🗼','330 m']],
+   ask:'Hangisi daha <u>yüksek</u>?', ans:'Burj Halife, Eyfel Kulesi\'nden daha yüksek.'},
+  {kind:'dy', pics:[['Bişkek','biskek','🏙️','1.000.000+ kişi'],['Oş','os','🏘️','300.000+ kişi']],
+   ask:'"Oş, Bişkek\'ten daha kalabalıktır."<br>Doğru mu, yanlış mı?', ans:'Yanlış! Bişkek, Oş\'tan daha kalabalıktır.'},
+  {kind:'daha', pics:[['Issık Göl','issik-gol','🏞️','6.236 km²'],['Son Göl','son-gol','🏞️','275 km²']],
+   ask:'Hangisi daha <u>büyük</u>?', ans:'Issık Göl, Son Göl\'den daha büyük.'},
+  {kind:'daha', pics:[['Ferrari','ferrari','🏎️','340 km/sa'],['otobüs','otobus','🚌','100 km/sa']],
+   ask:'Hangisi daha <u>hızlı</u>?', ans:'Ferrari, otobüsten daha hızlı.'},
+  {kind:'bence', pics:[['iPhone','iphone','📱',''],['Samsung','samsung','📱','']],
+   ask:'Sence hangisi daha <u>güzel</u>?', help:'Bence … daha güzel.', ans:'Bence iPhone, Samsung\'dan daha güzel. / Bence Samsung, iPhone\'dan daha güzel.'},
+  {kind:'bence', pics:[['pizza','pizza','🍕',''],['mantı','manti','🥟','']],
+   ask:'Sence hangisi daha <u>lezzetli</u>?', help:'Bence … daha lezzetli.', ans:'Bence mantı, pizzadan daha lezzetli. / Bence pizza, mantıdan daha lezzetli.'},
+  {kind:'dy', pics:[['yaz','yaz','☀️','30 °C'],['kış','kis','❄️','−10 °C']],
+   ask:'"Yaz, kıştan daha soğuktur."<br>Doğru mu, yanlış mı?', ans:'Yanlış! Kış, yazdan daha soğuktur.'},
+  {kind:'en', pics:[['ilkbahar','ilkbahar','🌸','15 °C'],['yaz','yaz','☀️','30 °C'],['sonbahar','sonbahar','🍂','12 °C'],['kış','kis','❄️','−10 °C']],
+   ask:'<u>En sıcak</u> mevsim hangisi?', ans:'En sıcak mevsim yaz.'},
+  {kind:'daha', pics:[['Türkiye','','🇹🇷','783.562 km²'],['Kırgızistan','','🇰🇬','199.951 km²']],
+   ask:'Hangisi daha <u>büyük</u>?', ans:'Türkiye, Kırgızistan\'dan daha büyük.'},
+  {kind:'ek', pics:[['Messi','messi','⚽','1,70 m'],['Ronaldo','ronaldo','⚽','1,87 m']],
+   ask:'Messi, Ronaldo<u>&nbsp;?&nbsp;</u> daha kısa.', help:'-dan · -den · -tan · -ten', ans:'Messi, Ronaldo\'dan daha kısa.'},
+  {kind:'ek', pics:[['Bişkek','biskek','🏙️',''],['Oş','os','🏘️','']],
+   ask:'Bişkek, Oş<u>&nbsp;?&nbsp;</u> daha büyük.', help:'-dan · -den · -tan · -ten', ans:'Bişkek, Oş\'tan daha büyük.'},
+  {kind:'en', gold:true, live:true, pics:[],
+   ask:'Sınıfımızda <u>en uzun boylu</u> kim?', help:'Arkadaşlarına bak! En uzun boylu …', ans:'En uzun boylu … (Sınıfa bakın!)'},
+];
+const KIND = {daha:'DAHA', en:'EN', dy:'DOĞRU MU?', bence:'BENCE', ek:'EKİ BUL'};
+const COLORS = ['#e5484d','#2f7fe0','#f08c00','#8e44ad','#16a085'];
+const DEF = ['Kartallar','Aslanlar','Kurtlar','Şahinler','Parslar'];
+const KEY = 'adk:numara';
+
+let G = null;          // {teams:[{name,color,pts}], order:[bank index per card], done:{card:{team,ok}}, turn}
+let cur = -1, sound = true;
+const $ = s => document.querySelector(s);
+const save = () => { try{ localStorage.setItem(KEY, JSON.stringify(G)); }catch(e){} };
+const load = () => { try{ return JSON.parse(localStorage.getItem(KEY)); }catch(e){ return null; } };
+
+/* ---------------- sound ---------------- */
+let ac;
+function beep(seq){
+  if(!sound) return;
+  try{ ac = ac || new (window.AudioContext || window.webkitAudioContext)(); }catch(e){ return; }
+  let t = ac.currentTime;
+  for(const [f, d, type = 'triangle', v = .25] of seq){
+    const o = ac.createOscillator(), g = ac.createGain();
+    o.type = type; o.frequency.value = f; g.gain.setValueAtTime(v, t); g.gain.exponentialRampToValueAtTime(.001, t + d);
+    o.connect(g).connect(ac.destination); o.start(t); o.stop(t + d); t += d * .8;
+  }
+}
+const sGoal = () => beep([[523,.15],[659,.15],[784,.15],[1047,.4]]);
+const sMiss = () => beep([[300,.25,'sawtooth',.15],[220,.4,'sawtooth',.15]]);
+const sWhistle = () => beep([[2100,.12,'sine',.18],[2300,.12,'sine',.18],[2100,.3,'sine',.18]]);
+
+/* ---------------- setup ---------------- */
+let nTeams = 3;
+function drawSetup(){
+  $('#cnt').innerHTML = [2,3,4,5].map(n => `<button class="${n === nTeams ? 'on' : ''}" data-n="${n}">${n}</button>`).join('');
+  const old = [...document.querySelectorAll('#names input')].map(i => i.value);
+  $('#names').innerHTML = Array.from({length:nTeams}, (_, i) =>
+    `<label><span class="dot" style="background:${COLORS[i]}"></span><input maxlength="16" value="${(old[i] || DEF[i]).replace(/"/g,'&quot;')}"></label>`).join('');
+  const prev = load(); $('#bResume').classList.toggle('hidden', !(prev && prev.teams));
+}
+$('#cnt').addEventListener('click', e => { const b = e.target.closest('button'); if(!b) return; nTeams = +b.dataset.n; drawSetup(); });
+function shuffle(a){ for(let i = a.length - 1; i > 0; i--){ const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; }
+$('#bGo').addEventListener('click', () => {
+  const names = [...document.querySelectorAll('#names input')].map((i, k) => i.value.trim() || DEF[k]);
+  G = {teams: names.map((name, i) => ({name, color: COLORS[i], pts: 0})), order: shuffle(BANK.map((_, i) => i)), done: {}, turn: 0};
+  save(); start();
+});
+$('#bResume').addEventListener('click', () => { G = load(); start(); });
+function start(){ $('#start').classList.add('hidden'); $('#end').classList.add('hidden'); drawTeams(); drawBoard(); sWhistle(); }
+
+/* ---------------- board ---------------- */
+function drawTeams(bump){
+  $('#logoT').textContent = G.teams.length >= 4 ? '⚽' : '⚽ Numara Seç!';
+  $('#teams').style.setProperty('--nmw', ({2:'22vw',3:'16vw',4:'13vw',5:'10vw'})[G.teams.length]);
+  $('#teams').classList.toggle('many', G.teams.length >= 4);
+  $('#teams').innerHTML = G.teams.map((t, i) =>
+    `<button class="chip${i === G.turn ? ' turn' : ''}" data-i="${i}" style="--c:${t.color}"><span class="dot" style="background:${t.color}">${t.name[0]}</span><span class="nm">${t.name}</span><span class="pt${bump === i ? ' bump' : ''}" style="color:${t.color}">${t.pts}</span></button>`).join('');
+}
+$('#teams').addEventListener('click', e => { const b = e.target.closest('.chip'); if(!b) return; G.turn = +b.dataset.i; save(); drawTeams(); });
+function drawBoard(){
+  $('#board').innerHTML = G.order.map((_, k) => {
+    const d = G.done[k];
+    if(!d) return `<button class="card" data-k="${k}"><span class="n">${k + 1}</span></button>`;
+    const t = G.teams[d.team];
+    return `<div class="card done" style="background:${t.color}"><span class="who">${t.name}</span><span class="n">${k + 1}</span><span class="res">${d.ok ? '✅' : '❌'}</span></div>`;
+  }).join('');
+}
+$('#board').addEventListener('click', e => { const b = e.target.closest('.card:not(.done)'); if(b) openQ(+b.dataset.k); });
+
+/* ---------------- question ---------------- */
+function pic([name, file, emo, st]){
+  const img = file ? `<img src="img/${file}.jpg" alt="${name}" onerror="this.replaceWith(Object.assign(document.createElement('span'),{className:'emo',textContent:'${emo}'}))">` : `<span class="emo">${emo}</span>`;
+  return `<div class="fig"><div class="ph">${img}</div><div class="nm">${name}</div>${st ? `<div class="st">${st}</div>` : ''}</div>`;
+}
+function openQ(k){
+  cur = k; const Q = BANK[G.order[k]], t = G.teams[G.turn];
+  $('#qNo').textContent = `${k + 1}. kart`;
+  $('#qKind').textContent = Q.gold ? `⭐ ALTIN TOP · ${KIND[Q.kind]}` : KIND[Q.kind];
+  $('#qKind').classList.toggle('gold', !!Q.gold);
+  $('#qTeam').textContent = t.name; $('#qTeam').style.background = t.color;
+  const P = $('#qPics'); P.className = 'pics n' + Q.pics.length; P.innerHTML = Q.pics.map(pic).join('');
+  P.classList.toggle('hidden', !Q.pics.length);
+  $('#qAsk').innerHTML = Q.ask; $('#qAsk').style.fontSize = Q.pics.length ? '' : '9vh';
+  $('#qHelp').textContent = Q.help || ''; $('#qHelp').classList.toggle('hidden', !Q.help);
+  $('#qAns').textContent = Q.ans; $('#qAns').classList.add('hidden');
+  $('#bOk').textContent = Q.gold ? '✅ Doğru (+2)' : '✅ Doğru (+1)';
+  $('#q').classList.remove('hidden');
+  if(Q.gold) beep([[784,.12],[988,.12],[1319,.3]]);
+}
+$('#bHint').addEventListener('click', () => $('#qAns').classList.toggle('hidden'));
+$('#bBack').addEventListener('click', () => { $('#q').classList.add('hidden'); cur = -1; });
+function answer(ok){
+  if(cur < 0) return;
+  const Q = BANK[G.order[cur]], ti = G.turn;
+  G.done[cur] = {team: ti, ok};
+  if(ok) G.teams[ti].pts += Q.gold ? 2 : 1;
+  G.turn = (G.turn + 1) % G.teams.length; cur = -1;
+  save(); $('#q').classList.add('hidden'); drawBoard(); drawTeams(ok ? ti : -1);
+  fx(ok, Q.gold);
+  if(Object.keys(G.done).length === G.order.length) setTimeout(showEnd, 1600);
+}
+$('#bOk').addEventListener('click', () => answer(true));
+$('#bNo').addEventListener('click', () => answer(false));
+
+function fx(ok, gold){
+  const F = $('#fx');
+  F.innerHTML = ok ? `<span class="ball">⚽</span><span class="t">${gold ? 'ALTIN GOL!' : 'GOOOL!'}</span>` : `<span class="t" style="font-size:12vh">Kaçtı! 🧤</span>`;
+  ok ? (sGoal(), confetti(gold ? 220 : 120)) : sMiss();
+  setTimeout(() => F.innerHTML = '', 1400);
+}
+
+/* ---------------- confetti ---------------- */
+const cv = $('#confetti'), cx = cv.getContext('2d'); let parts = [], raf = 0;
+function confetti(n){
+  cv.width = innerWidth; cv.height = innerHeight;
+  const cols = ['#00adb9','#f2b705','#e5484d','#2f7fe0','#fff','#22a35a'];
+  for(let i = 0; i < n; i++) parts.push({x: innerWidth / 2 + (Math.random() - .5) * 200, y: innerHeight * .45, vx: (Math.random() - .5) * 22, vy: -Math.random() * 18 - 6, r: Math.random() * 6 + 4, c: cols[i % cols.length], a: Math.random() * 6, life: 0});
+  if(!raf) raf = requestAnimationFrame(tick);
+}
+function tick(){
+  cx.clearRect(0, 0, cv.width, cv.height);
+  parts = parts.filter(p => p.life < 110);
+  for(const p of parts){ p.life++; p.vy += .5; p.x += p.vx; p.y += p.vy; p.a += .2;
+    cx.save(); cx.translate(p.x, p.y); cx.rotate(p.a); cx.fillStyle = p.c; cx.fillRect(-p.r, -p.r / 2, p.r * 2, p.r); cx.restore(); }
+  raf = parts.length ? requestAnimationFrame(tick) : 0;
+}
+
+/* ---------------- end ---------------- */
+function showEnd(){
+  const r = G.teams.map((t, i) => ({...t, i})).sort((a, b) => b.pts - a.pts);
+  const top = r[0].pts, win = r.filter(t => t.pts === top);
+  $('#eTitle').innerHTML = win.length > 1 ? `Berabere! 🤝<br><span style="font-size:5vh">${win.map(t => t.name).join(' – ')}</span>` : `🏆 ${win[0].name} kazandı!<br><span style="font-size:5vh">🍬 Şeker zamanı!</span>`;
+  const H = [42, 34, 28, 24, 24], medal = ['🥇','🥈','🥉','4.','5.'];
+  const show = r.length >= 3 ? [r[1], r[0], r[2], ...r.slice(3)] : r;
+  $('#pod').innerHTML = show.map(t => { const place = r.indexOf(t);
+    return `<div class="p" style="background:${t.color};height:${H[place]}vh"><b>${medal[place]}</b><span>${t.name}</span><i>${t.pts}</i></div>`; }).join('');
+  $('#end').classList.remove('hidden'); sWhistle(); confetti(260);
+}
+$('#bEnd').addEventListener('click', showEnd);
+$('#bBackGame').addEventListener('click', () => $('#end').classList.add('hidden'));
+const newGame = () => { $('#end').classList.add('hidden'); $('#start').classList.remove('hidden'); drawSetup(); };
+$('#bNew').addEventListener('click', newGame);
+$('#bAgain').addEventListener('click', () => { try{ localStorage.removeItem(KEY); }catch(e){} newGame(); });
+$('#bSnd').addEventListener('click', e => { sound = !sound; e.target.textContent = sound ? '🔊' : '🔇'; });
+
+if(window.top !== window) document.body.classList.add('emb');
+drawSetup();
+</script>
+</body>
+</html>

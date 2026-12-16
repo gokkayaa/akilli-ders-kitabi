@@ -368,7 +368,7 @@ page(T, 'dbt', 118, [
     act('dbt118-3b', '3. etkinlik (b)', [10, 27.5, 80, 19.0], [BT(118, 44.21, 'Bence Karagöz hepsinden daha komik.')]),
     act('dbt118-4', '4. etkinlik', [10, 48.0, 80, 45.0], [
         BT(118, 65.42, 'Kış mevsiminden.'), BT(118, 70.36, 'Yaz mevsimi.'), BT(118, 75.24, 'Kış mevsiminden.'),
-        BT(118, 80.17, 'Kış mevsimi.'), BT(118, 85.05, 'İlkbahar.'), BT(118, 89.98, 'İlkbaharı.')]),
+        BT(118, 80.17, 'Kış mevsimi.'), BT(118, 85.05, 'İlkbahar.'), BT(118, 89.98, 'İlkbaharı.')]) | {'game': 'oyun/numara-sec.html'},
 ])
 page(T, 'dbt', 119, [
     act('dbt119-1', '1. etkinlik', [8, 13.0, 84, 20.5], audio=AUD('dbt', 119, 'S.106')),
