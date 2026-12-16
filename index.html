@@ -1209,7 +1209,7 @@ $('#rDone').addEventListener('click', () => { if(roster().length < 2){ toast('Ç
 /* ---------- Rol yap: students read a dialogue from the book, each line is recorded,
    then the dialogue plays on the book page in the class's own voices ---------- */
 const RCOL = ['#00adb9','#f07d1a','#8e3fb0','#2e9e4f','#e0457b','#1d5fc0'];
-const RIMG = {'Maviş':'assets/rol/mavis.jpg', 'Boncuk':'assets/rol/boncuk.jpg'};
+const RIMG = {'Maviş':'assets/rol/mavis.jpg', 'Boncuk':'assets/rol/boncuk.jpg', 'İzo':'assets/izo.png'};
 let R = null;          // {A, cast:{name→student}, cur, recs:[blob], stream?}
 const VOICE = new Audio();
 function roleLinesOn(book, n){
