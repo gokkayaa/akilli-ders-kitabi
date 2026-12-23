@@ -81,6 +81,7 @@ table{border-collapse:collapse;width:100%;font-size:15px}th{background:var(--ink
 @media print{.ust,.alt,.dn,.bt{display:none!important}body{background:#fff}}
 
 .cv{display:block;font:600 13px/1.35 Manrope,system-ui,sans-serif;opacity:.82;margin-top:3px}.bt{line-height:1.3}
+.cip button:disabled{background:#e9edf0;color:#5b6472;border-style:dashed;cursor:default}
 </style></head><body>
 <div class="dn" hidden><span>Deneme sürümü</span><button data-y="">Öğrenci</button><button data-y="ogretmen">Öğretmen</button></div>
 <header class="ust"></header><main></main><div class="alt" hidden></div><div class="harf" hidden></div>
@@ -352,12 +353,12 @@ async function giris(){
  M.innerHTML=`<div class="kapak"><h1>Her Güne Bir <span>Türkçe</span> Macerası</h1><img src="${RESIM.ilbirs}" alt="Kulaklıklı kar leoparı İlbirs"></div><div class="kart form" id="g1"><h2 style="font-size:19px">${U('Sınıfını seç','Классыңды танда','Выбери свой класс')}</h2><div class="cip" id="sn">${BEKLE}</div></div><div id="g2"></div>`;
  const r=await guvenli({a:'siniflar'});if(r.siniflar){sinifl=r.siniflar;depo.koy('tk_siniflar',JSON.stringify(sinifl))}
  if(!$('#sn'))return;
- const l=sinifl.filter(s=>DEMO||(yer==='deneme')===(s.sinif==='Deneme'));
- $('#sn').innerHTML=l.length?l.map(s=>`<button data-s="${esc(s.sinif)}">${esc(s.sinif)}</button>`).join(''):`<p class="hata">${esc(r.hata||'Sınıf yok.')}</p><button class="bt" onclick="location.reload()">${U('Tekrar dene','Кайра аракет кыл','Попробуй ещё раз')}</button>`;
+ const l=sinifl.filter(s=>DEMO||(yer==='deneme')===(s.sinif==='Deneme')).sort((a,b)=>a.sinif.localeCompare(b.sinif,'tr',{numeric:true}));
+ $('#sn').innerHTML=l.length?l.filter(s=>KITAPLAR[s.kitap]).map(s=>`<button data-s="${esc(s.sinif)}">${esc(s.sinif)}</button>`).join('')+(l.some(s=>!KITAPLAR[s.kitap])?`<p class="sol" style="flex-basis:100%;margin:8px 0 0">${U('Yakında','Жакында','Скоро')}<b>${l.filter(s=>!KITAPLAR[s.kitap]).map(s=>esc(s.sinif)).join(', ')}</b></p>`:''):`<p class="hata">${esc(r.hata||'Sınıf yok.')}</p><button class="bt" onclick="location.reload()">${U('Tekrar dene','Кайра аракет кыл','Попробуй ещё раз')}</button>`;
  const sec=x=>{const s=l.find(q=>q.sinif===x);$$('#sn button').forEach(b=>b.classList.toggle('on',b.dataset.s===x));
   $('#g2').innerHTML=`<div class="kart form"><button class="bt t" id="yeni">${U('Ben yeniyim','Мен жаңымын','Я здесь впервые')}</button><button class="bt a" id="var">${U('Benim profilim var','Менин профилим бар','У меня уже есть профиль')}</button></div><div id="g3"></div>`;
   $('#yeni').onclick=()=>yeniForm(s);$('#var').onclick=()=>isimler(s)};
- $('#sn').onclick=e=>{const b=e.target.closest('[data-s]');b&&sec(b.dataset.s)};if(l.length===1)sec(l[0].sinif)}
+ $('#sn').onclick=e=>{const b=e.target.closest('[data-s]');b&&sec(b.dataset.s)};if(l.length===1&&KITAPLAR[l[0].kitap])sec(l[0].sinif)}
 function yeniForm(s){
  $('#g3').innerHTML=`<form class="kart form"><h2 style="font-size:19px">${U('Profilini aç','Профилиңди ач','Создай профиль')}</h2><p style="margin:0">${U('Latin harfleriyle yaz. Örnek: Alihan','Латын тамгалары менен жаз','Пиши латинскими буквами')}</p><label><span>${U('Adın','Атың','Имя')}</span><input id="ad" maxlength="30" autocomplete="given-name"></label><label><span>${U('Soyadın','Фамилияң','Фамилия')}</span><input id="sy" maxlength="30" autocomplete="family-name"></label><p class="hata" id="hh" hidden></p><button class="bt t">${U('Haydi, başlayalım!','Кеттик, баштайлы!','Давай начнём!')}</button></form>`;
  const f=$('#g3 form'),h=x=>{if(!$('#hh'))return;$('#hh').hidden=!x;$('#hh').textContent=x;$('.bt',f).disabled=false};$('#ad').focus();
@@ -407,7 +408,7 @@ const oIs=p=>guvenli({...p,sifre:os});
 async function ogretmen(){
  ust('Öğretmen sayfası');
  if(!O&&os){const r=await oIs({a:'o_giris'});if(!r.hata)O=r}
- if(yer!=='ogretmen')return;if(O)return oSinif(O.sec||(O.siniflar.find(s=>s.sinif!=='Deneme')||O.siniflar[0])?.sinif);
+ if(yer!=='ogretmen')return;if(O)return oSinif(O.sec||(O.siniflar.find(s=>s.sinif!=='Deneme'&&KITAPLAR[s.kitap])||O.siniflar[0])?.sinif);
  M.innerHTML=`<form class="kart form" style="max-width:420px;margin:24px auto"><h1 style="font-size:24px">Öğretmen girişi</h1>${DEMO?'<p class="sol" style="margin:0">Deneme şifresi: 1234</p>':''}<label>Şifre<input id="sf" type="password" autocomplete="current-password" required></label><p class="hata" id="hh"></p><button class="bt t">Gir</button></form>`;
  $('form',M).onsubmit=async e=>{e.preventDefault();os=$('#sf').value.trim();$('#hh').textContent='Bekleyin…';const r=await oIs({a:'o_giris'});if(r.hata){$('#hh').textContent=r.hata;return}try{sessionStorage.setItem('tk_s',os)}catch(x){}O=r;ogretmen()}}
 const benzer=s=>sade(s).replace(/zh/g,'j').replace(/dj|dzh/g,'c').replace(/kh/g,'h').replace(/sh/g,'s').replace(/ch/g,'c').replace(/y/g,'i').split(' ');
@@ -419,7 +420,7 @@ async function oSinif(s){
  const l=r.ogrenciler,bt=o=>Object.entries(o.g).filter(([n,k])=>+n<19&&k.d==='Bitti').length,bk=o=>Object.values(o.g).filter(k=>k.d==='Bitti'&&!k.not).length;O.l=l;O.kitap=O.siniflar.find(x=>x.sinif===s).kitap;
  const yok=r.liste.filter(a=>!l.some(o=>{const x=benzer(o.ad+' '+o.soyad);return benzer(a).every(q=>x.some(w=>lev(q,w)<=(q.length>4?1:0)))}));
  ust('Öğretmen sayfası',esc(O.ad));
- M.innerHTML=`<div class="cip" id="sn">${O.siniflar.map(x=>`<button class="${x.sinif===s?'on':''}" data-s="${esc(x.sinif)}">${esc(x.sinif)}</button>`).join('')}<button id="yn">Yenile</button></div>
+ M.innerHTML=`<div class="cip" id="sn">${O.siniflar.map(x=>`<button class="${x.sinif===s?'on':''}" ${KITAPLAR[x.kitap]?`data-s="${esc(x.sinif)}"`:'disabled'}>${esc(x.sinif)}${KITAPLAR[x.kitap]?'':' · yakında'}</button>`).join('')}<button id="yn">Yenile</button></div>
  <div class="oz"><div><b>${l.length}</b>öğrenci girdi</div><div><b>${l.reduce((a,o)=>a+bt(o),0)}</b>görev bitti</div><div><b>${l.reduce((a,o)=>a+bk(o),0)}</b>not bekliyor</div></div>
  <div class="lej"><span><i style="background:#ffc94d"></i>yarım</span><span><i style="background:var(--t)"></i>bitti</span><span><i style="background:var(--ink)"></i>not verildi</span></div>
  ${l.map((o,i)=>{const nt=Object.values(o.g).map(k=>+k.not).filter(Boolean);return `<button class="ok1" data-o="${i}"><span class="s"><b>${esc(o.ad)} ${esc(o.soyad)}</b><b>${bt(o)}/18</b></span><span class="ser">${kitapO().map(g=>`<i class="${hal(o.g[g.n])}"></i>`).join('')}</span><span class="kc sol">Son: ${esc(o.son)}${nt.length?' · Not ort.: '+(nt.reduce((a,b)=>a+b)/nt.length).toFixed(1).replace('.',','):''}${o.cihaz>1?` · ${o.cihaz} farklı cihazdan girildi`:''}</span></button>`}).join('')||'<p class="kart">Henüz giren öğrenci yok.</p>'}
