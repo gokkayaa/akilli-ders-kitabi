@@ -1,0 +1,8666 @@
+{
+ "id": "dk-u4",
+ "title": "Ders Kitabı 1",
+ "aspect": 0.7855,
+ "units": [
+  {
+   "no": 4,
+   "title": "Bir Günüm",
+   "from": 95,
+   "to": 124
+  }
+ ],
+ "pages": {
+  "95": {
+   "img": "img/dk/095.jpg",
+   "activities": [
+    {
+     "id": "dk95-h",
+     "label": "Üniteye Hazırlık",
+     "rect": [
+      7,
+      86.0,
+      87,
+      11.0
+     ],
+     "items": []
+    }
+   ]
+  },
+  "96": {
+   "img": "img/dk/096.jpg",
+   "activities": [
+    {
+     "id": "dk96-1",
+     "label": "1. ve 2. etkinlik",
+     "rect": [
+      5,
+      16.4,
+      90,
+      49.6
+     ],
+     "items": [],
+     "audio": [
+      {
+       "code": "S.060",
+       "rect": [
+        28.62,
+        17.22,
+        7.42,
+        2.01
+       ],
+       "src": "audio/dk/S060.mp3"
+      },
+      {
+       "code": "S.061",
+       "rect": [
+        76.89,
+        17.22,
+        7.34,
+        2.01
+       ],
+       "src": "audio/dk/S061.mp3"
+      }
+     ]
+    },
+    {
+     "id": "dk96-3",
+     "label": "3. etkinlik",
+     "rect": [
+      5,
+      67.0,
+      90,
+      26.4
+     ],
+     "items": [
+      {
+       "type": "blank",
+       "line": [
+        7.72,
+        91.14,
+        74.55
+       ],
+       "text": "Ben her sabah saat 07.00'de kalkarım.",
+       "g": "a",
+       "id": "dk96-3-1",
+       "room": [
+        7.6,
+        91.89
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        7.72,
+        91.31,
+        76.67
+       ],
+       "text": "Elimi ve yüzümü yıkarım.",
+       "g": "a",
+       "id": "dk96-3-2",
+       "room": [
+        7.41,
+        92.08
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        7.72,
+        91.37,
+        78.78
+       ],
+       "text": "Kahvaltı ederim ve dişlerimi fırçalarım.",
+       "g": "a",
+       "id": "dk96-3-3",
+       "room": [
+        7.41,
+        92.08
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        7.72,
+        91.53,
+        80.9
+       ],
+       "text": "Saat 07.30'da okula giderim.",
+       "g": "a",
+       "id": "dk96-3-4",
+       "room": [
+        7.41,
+        92.08
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        7.72,
+        91.65,
+        83.01
+       ],
+       "text": "Öğleden sonra okuldan çıkarım ve eve gelirim.",
+       "g": "a",
+       "id": "dk96-3-5",
+       "room": [
+        7.41,
+        92.08
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        7.72,
+        91.31,
+        85.12
+       ],
+       "text": "Biraz dinlenirim. Sonra ders çalışırım.",
+       "g": "a",
+       "id": "dk96-3-6",
+       "room": [
+        7.41,
+        92.08
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        7.72,
+        91.74,
+        87.24
+       ],
+       "text": "Akşam kitap okurum.",
+       "g": "a",
+       "id": "dk96-3-7",
+       "room": [
+        7.41,
+        92.08
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        7.72,
+        91.47,
+        89.36
+       ],
+       "text": "Saat 22.00'de yatarım.",
+       "g": "a",
+       "id": "dk96-3-8",
+       "room": [
+        7.41,
+        92.08
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "97": {
+   "img": "img/dk/097.jpg",
+   "activities": [
+    {
+     "id": "dk97-4",
+     "label": "4. etkinlik",
+     "rect": [
+      5,
+      2.0,
+      91,
+      93.4
+     ],
+     "items": [
+      {
+       "type": "text",
+       "rect": [
+        8.45,
+        13.95,
+        3,
+        2.6
+       ],
+       "text": "1",
+       "id": "dk97-4-1"
+      },
+      {
+       "type": "text",
+       "rect": [
+        8.45,
+        24.8,
+        3,
+        2.6
+       ],
+       "text": "2",
+       "id": "dk97-4-2"
+      },
+      {
+       "type": "text",
+       "rect": [
+        79.9,
+        24.8,
+        3,
+        2.6
+       ],
+       "text": "3",
+       "id": "dk97-4-3"
+      },
+      {
+       "type": "text",
+       "rect": [
+        64.9,
+        29.45,
+        3,
+        2.6
+       ],
+       "text": "4",
+       "id": "dk97-4-4"
+      },
+      {
+       "type": "text",
+       "rect": [
+        23.1,
+        29.45,
+        3,
+        2.6
+       ],
+       "text": "5",
+       "id": "dk97-4-5"
+      },
+      {
+       "type": "text",
+       "rect": [
+        79.9,
+        13.95,
+        3,
+        2.6
+       ],
+       "text": "6",
+       "id": "dk97-4-6"
+      },
+      {
+       "type": "text",
+       "rect": [
+        44.0,
+        29.45,
+        3,
+        2.6
+       ],
+       "text": "7",
+       "id": "dk97-4-7"
+      }
+     ],
+     "audio": [
+      {
+       "code": "S.062",
+       "rect": [
+        67.16,
+        2.63,
+        7.41,
+        2.01
+       ],
+       "src": "audio/dk/S062.mp3"
+      }
+     ],
+     "role": {
+      "chars": [
+       "Esma",
+       "Tekir",
+       "Ali-Zeynep",
+       "Zeynep",
+       "Ali",
+       "Emre"
+      ],
+      "lines": [
+       {
+        "sp": "Esma",
+        "t": "Tekir bak, proje ödevim nasıl? Konu, günlük rutinlerim.",
+        "page": 97,
+        "r": [
+         8.9,
+         41.6,
+         23.4,
+         2.92
+        ]
+       },
+       {
+        "sp": "Tekir",
+        "t": "Miyavvv!",
+        "page": 97,
+        "r": [
+         8.9,
+         44.62,
+         12.0,
+         1.42
+        ]
+       },
+       {
+        "sp": "Esma",
+        "t": "Tekir, şimdi acelem var. Okula gidiyorum. On dakika sonra servis gelir. Hoşça kal.",
+        "page": 97,
+        "r": [
+         8.9,
+         46.14,
+         23.19,
+         4.74
+        ]
+       },
+       {
+        "sp": "Esma",
+        "t": "Günaydın arkadaşlar.",
+        "page": 97,
+        "r": [
+         51.56,
+         57.91,
+         22.01,
+         1.41
+        ]
+       },
+       {
+        "sp": "Ali-Zeynep",
+        "t": "Günaydın Esma.",
+        "page": 97,
+        "r": [
+         51.56,
+         59.42,
+         21.96,
+         1.42
+        ]
+       },
+       {
+        "sp": "Zeynep",
+        "t": "Arkadaşlar, servis geliyor. Haydi, servise binelim.",
+        "page": 97,
+        "r": [
+         51.56,
+         60.94,
+         37.69,
+         2.92
+        ]
+       },
+       {
+        "sp": "Esma",
+        "t": "Emre nerede?",
+        "page": 97,
+        "r": [
+         51.56,
+         63.96,
+         16.25,
+         1.41
+        ]
+       },
+       {
+        "sp": "Ali",
+        "t": "İşte orada, geliyor. Koş Emre, servise biniyoruz.",
+        "page": 97,
+        "r": [
+         51.56,
+         65.47,
+         38.73,
+         1.74
+        ]
+       },
+       {
+        "sp": "Esma",
+        "t": "Arkadaşlar, şuna bakın! Burada bir zarf var.",
+        "page": 97,
+        "r": [
+         9.85,
+         85.95,
+         29.55,
+         2.92
+        ]
+       },
+       {
+        "sp": "Zeynep",
+        "t": "Evet Ali, bu zarf senin. Üstünde senin ismin yazıyor.",
+        "page": 97,
+        "r": [
+         9.85,
+         88.97,
+         30.53,
+         2.92
+        ]
+       },
+       {
+        "sp": "Ali",
+        "t": "Benim ismim mi yazıyor? İlginç.",
+        "page": 97,
+        "r": [
+         9.85,
+         91.99,
+         27.02,
+         1.74
+        ]
+       },
+       {
+        "sp": "Esma",
+        "t": "Ali, ne yazıyor? Okur musun?",
+        "page": 97,
+        "r": [
+         56.34,
+         68.39,
+         27.58,
+         1.42
+        ]
+       },
+       {
+        "sp": "Ali",
+        "t": "Okuyorum, dinleyin. “Mutfakta kahvaltı ederim. Ütülü kıyafetlerimi giyerim. Zamanında okula giderim. Evimi ve ailemi çok severim.”",
+        "page": 97,
+        "r": [
+         56.34,
+         69.91,
+         27.63,
+         7.46
+        ]
+       },
+       {
+        "sp": "Emre",
+        "t": "Aa! Bu ne demek şimdi?",
+        "page": 97,
+        "r": [
+         56.34,
+         77.47,
+         23.58,
+         1.41
+        ]
+       },
+       {
+        "sp": "Zeynep",
+        "t": "Bize ne anlatıyor acaba?",
+        "page": 97,
+        "r": [
+         56.34,
+         78.98,
+         26.2,
+         1.41
+        ]
+       },
+       {
+        "sp": "Ali",
+        "t": "Burada bir şifre daha var. Kesin!",
+        "page": 97,
+        "r": [
+         56.34,
+         80.49,
+         27.42,
+         1.41
+        ]
+       },
+       {
+        "sp": "Esma",
+        "t": "Haklısın Ali.",
+        "page": 97,
+        "r": [
+         56.34,
+         82.0,
+         14.11,
+         1.74
+        ]
+       }
+      ]
+     },
+     "parts": [
+      {
+       "page": 97,
+       "r": [
+        5,
+        2.0,
+        91,
+        36.2
+       ]
+      },
+      {
+       "page": 97,
+       "r": [
+        6.8,
+        38.2,
+        88,
+        29.7
+       ]
+      },
+      {
+       "page": 97,
+       "r": [
+        6.8,
+        67.7,
+        88,
+        27.2
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "98": {
+   "img": "img/dk/098.jpg",
+   "activities": [
+    {
+     "id": "dk98-5",
+     "label": "5. etkinlik",
+     "rect": [
+      5,
+      3.6,
+      90,
+      25.6
+     ],
+     "items": [
+      {
+       "type": "ellipse",
+       "rect": [
+        34.81,
+        11.78,
+        6.4,
+        3.08
+       ],
+       "id": "dk98-5-1"
+      },
+      {
+       "type": "ellipse",
+       "rect": [
+        53.53,
+        18.66,
+        7.95,
+        3.08
+       ],
+       "id": "dk98-5-2"
+      },
+      {
+       "type": "ellipse",
+       "rect": [
+        31.12,
+        21.99,
+        5.06,
+        3.08
+       ],
+       "id": "dk98-5-3"
+      },
+      {
+       "type": "ellipse",
+       "rect": [
+        24.0,
+        15.6,
+        14.4,
+        2.7
+       ],
+       "id": "dk98-5-4"
+      },
+      {
+       "type": "ellipse",
+       "rect": [
+        22.1,
+        25.75,
+        8.2,
+        2.7
+       ],
+       "id": "dk98-5-5"
+      }
+     ]
+    },
+    {
+     "id": "dk98-6",
+     "label": "6. etkinlik",
+     "rect": [
+      5,
+      31.4,
+      90,
+      23.2
+     ],
+     "items": [
+      {
+       "type": "blank",
+       "line": [
+        8.95,
+        20.8,
+        44.66
+       ],
+       "text": "yatmak",
+       "id": "dk98-6-1",
+       "room": [
+        7.86,
+        21.95
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        45.74,
+        57.57,
+        44.67
+       ],
+       "text": "servise binmek",
+       "id": "dk98-6-2",
+       "room": [
+        44.59,
+        58.68
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        14.46,
+        26.26,
+        52.97
+       ],
+       "text": "eve gelmek",
+       "id": "dk98-6-3",
+       "room": [
+        13.31,
+        27.4
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        40.07,
+        51.89,
+        52.97
+       ],
+       "text": "okuldan çıkmak",
+       "id": "dk98-6-4",
+       "room": [
+        38.95,
+        53.04
+       ]
+      }
+     ]
+    },
+    {
+     "id": "dk98-7a",
+     "label": "7. etkinlik (a)",
+     "rect": [
+      5,
+      55.4,
+      91,
+      17.8
+     ],
+     "items": [
+      {
+       "type": "blank",
+       "line": [
+        22.28,
+        33.94,
+        69.67
+       ],
+       "text": "yemek",
+       "g": "28",
+       "id": "dk98-7a-1"
+      },
+      {
+       "type": "blank",
+       "line": [
+        22.28,
+        33.94,
+        71.79
+       ],
+       "text": "yemek",
+       "g": "28",
+       "id": "dk98-7a-2",
+       "room": [
+        21.83,
+        34.39
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        36.83,
+        48.49,
+        69.67
+       ],
+       "text": "servise",
+       "g": "42",
+       "id": "dk98-7a-3"
+      },
+      {
+       "type": "blank",
+       "line": [
+        36.83,
+        48.49,
+        71.79
+       ],
+       "text": "binmek",
+       "g": "42",
+       "id": "dk98-7a-4",
+       "room": [
+        36.38,
+        49.0
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        51.39,
+        63.06,
+        69.66
+       ],
+       "text": "dinlenmek",
+       "g": "57",
+       "id": "dk98-7a-5"
+      },
+      {
+       "type": "blank",
+       "line": [
+        65.96,
+        77.63,
+        69.66
+       ],
+       "text": "el, yüz",
+       "g": "71",
+       "id": "dk98-7a-6"
+      },
+      {
+       "type": "blank",
+       "line": [
+        65.96,
+        77.63,
+        71.78
+       ],
+       "text": "yıkamak",
+       "g": "71",
+       "id": "dk98-7a-7",
+       "room": [
+        65.49,
+        78.1
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        80.48,
+        92.15,
+        69.87
+       ],
+       "text": "ders",
+       "g": "86",
+       "id": "dk98-7a-8",
+       "room": [
+        80.23,
+        92.53
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        80.48,
+        92.15,
+        71.99
+       ],
+       "text": "çalışmak",
+       "g": "86",
+       "id": "dk98-7a-9",
+       "room": [
+        80.1,
+        92.66
+       ]
+      }
+     ]
+    },
+    {
+     "id": "dk98-7b",
+     "label": "7. etkinlik (b)",
+     "rect": [
+      5,
+      73.4,
+      91,
+      19.8
+     ],
+     "items": [
+      {
+       "type": "blank",
+       "line": [
+        12.81,
+        44.53,
+        87.64
+       ],
+       "text": "Esma elini ve yüzünü yıkar",
+       "id": "dk98-7b-1",
+       "room": [
+        10.49,
+        52.46
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        12.81,
+        44.53,
+        91.37
+       ],
+       "text": "Esma 08.30'da servise biner",
+       "id": "dk98-7b-2",
+       "room": [
+        10.68,
+        52.4
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        56.63,
+        88.37,
+        83.91
+       ],
+       "text": "Esma 15.00'te okuldan çıkar",
+       "id": "dk98-7b-3",
+       "room": [
+        54.27,
+        95.7
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        56.63,
+        88.37,
+        87.64
+       ],
+       "text": "Esma akşam ders çalışır",
+       "id": "dk98-7b-4",
+       "room": [
+        54.4,
+        95.7
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        56.63,
+        88.37,
+        91.37
+       ],
+       "text": "Esma 22.00'de yatar",
+       "id": "dk98-7b-5",
+       "room": [
+        54.4,
+        95.7
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "99": {
+   "img": "img/dk/099.jpg",
+   "activities": [
+    {
+     "id": "dk99-8",
+     "label": "8. etkinlik",
+     "rect": [
+      5,
+      8.2,
+      91,
+      16.4
+     ],
+     "items": [
+      {
+       "type": "blank",
+       "line": [
+        35.0,
+        77.7,
+        17.3
+       ],
+       "text": "her sabah kahvaltı ederim",
+       "id": "dk99-8-1",
+       "room": [
+        34.27,
+        92.4
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        30.99,
+        77.63,
+        19.82
+       ],
+       "text": "Öğleden sonra arkadaşlarımla futbol oynarım",
+       "id": "dk99-8-2",
+       "room": [
+        30.74,
+        92.4
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        31.12,
+        77.76,
+        22.34
+       ],
+       "text": "Akşam ders çalışırım",
+       "id": "dk99-8-3",
+       "room": [
+        30.87,
+        92.4
+       ]
+      }
+     ]
+    },
+    {
+     "id": "dk99-gy",
+     "label": "Gizemli Yolculuk",
+     "rect": [
+      3,
+      25.0,
+      95,
+      41.4
+     ],
+     "items": [
+      {
+       "type": "blank",
+       "line": [
+        51.51,
+        65.99,
+        37.99
+       ],
+       "text": "Mutfakta kahvaltı ederim.",
+       "g": "ş",
+       "id": "dk99-gy-1",
+       "room": [
+        48.63,
+        69.39
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        51.26,
+        65.73,
+        40.11
+       ],
+       "text": "Ütülü kıyafetlerimi giyerim.",
+       "g": "ş",
+       "id": "dk99-gy-2",
+       "room": [
+        48.63,
+        69.39
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        51.26,
+        65.73,
+        42.22
+       ],
+       "text": "Zamanında okula giderim.",
+       "g": "ş",
+       "id": "dk99-gy-3",
+       "room": [
+        48.63,
+        69.39
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        51.26,
+        65.73,
+        44.34
+       ],
+       "text": "Evimi ve ailemi çok severim.",
+       "g": "ş",
+       "id": "dk99-gy-4",
+       "room": [
+        48.63,
+        69.39
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        80.28,
+        89.4,
+        44.09
+       ],
+       "text": "müzeye",
+       "id": "dk99-gy-5",
+       "room": [
+        80.04,
+        92.27
+       ]
+      }
+     ]
+    },
+    {
+     "id": "dk99-1",
+     "label": "Söz Varlığı 1",
+     "rect": [
+      4,
+      71.5,
+      95,
+      25.2
+     ],
+     "items": [],
+     "audio": [
+      {
+       "code": "S.063",
+       "rect": [
+        29.07,
+        72.18,
+        7.43,
+        2.01
+       ],
+       "src": "audio/dk/S063.mp3"
+      }
+     ]
+    }
+   ]
+  },
+  "100": {
+   "img": "img/dk/100.jpg",
+   "activities": [
+    {
+     "id": "dk100-2",
+     "label": "Söz Varlığı 2",
+     "rect": [
+      5,
+      5.6,
+      90,
+      42.4
+     ],
+     "items": [
+      {
+       "type": "blank",
+       "line": [
+        34.52,
+        43.04,
+        23.4
+       ],
+       "text": "10.15",
+       "g": "2",
+       "id": "dk100-2-1",
+       "room": [
+        33.88,
+        43.74
+       ]
+      },
+      {
+       "type": "text",
+       "rect": [
+        28.799999999999997,
+        27.0,
+        19.6,
+        2.3
+       ],
+       "text": "onu çeyrek geçiyor",
+       "g": "2",
+       "id": "dk100-2-2"
+      },
+      {
+       "type": "blank",
+       "line": [
+        55.73,
+        64.26,
+        23.39
+       ],
+       "text": "10.30",
+       "g": "3",
+       "id": "dk100-2-3",
+       "room": [
+        55.04,
+        64.9
+       ]
+      },
+      {
+       "type": "text",
+       "rect": [
+        50.0,
+        27.0,
+        19.6,
+        2.3
+       ],
+       "text": "on buçuk",
+       "g": "3",
+       "id": "dk100-2-4"
+      },
+      {
+       "type": "blank",
+       "line": [
+        76.9,
+        85.43,
+        23.39
+       ],
+       "text": "10.45",
+       "g": "4",
+       "id": "dk100-2-5",
+       "room": [
+        76.26,
+        86.12
+       ]
+      },
+      {
+       "type": "text",
+       "rect": [
+        71.30000000000001,
+        27.0,
+        19.6,
+        2.3
+       ],
+       "text": "on bire çeyrek var",
+       "g": "4",
+       "id": "dk100-2-6"
+      },
+      {
+       "type": "uline",
+       "from": [
+        17.35,
+        34.1
+       ],
+       "to": [
+        16.25,
+        35.6
+       ],
+       "g": "5",
+       "id": "dk100-2-7"
+      },
+      {
+       "type": "uline",
+       "from": [
+        17.35,
+        34.1
+       ],
+       "to": [
+        17.35,
+        31.35
+       ],
+       "g": "5",
+       "id": "dk100-2-8"
+      },
+      {
+       "type": "text",
+       "rect": [
+        7.150000000000002,
+        45.3,
+        20.4,
+        2.3
+       ],
+       "text": "yedi",
+       "g": "5",
+       "id": "dk100-2-9"
+      },
+      {
+       "type": "uline",
+       "from": [
+        38.8,
+        34.1
+       ],
+       "to": [
+        36.62,
+        33.87
+       ],
+       "g": "6",
+       "id": "dk100-2-10"
+      },
+      {
+       "type": "uline",
+       "from": [
+        38.8,
+        34.1
+       ],
+       "to": [
+        42.3,
+        34.1
+       ],
+       "g": "6",
+       "id": "dk100-2-11"
+      },
+      {
+       "type": "text",
+       "rect": [
+        28.599999999999998,
+        45.3,
+        20.4,
+        2.3
+       ],
+       "text": "dokuzu çeyrek geçiyor",
+       "g": "6",
+       "id": "dk100-2-12"
+      },
+      {
+       "type": "uline",
+       "from": [
+        60.0,
+        34.1
+       ],
+       "to": [
+        59.43,
+        32.43
+       ],
+       "g": "7",
+       "id": "dk100-2-13"
+      },
+      {
+       "type": "uline",
+       "from": [
+        60.0,
+        34.1
+       ],
+       "to": [
+        60.0,
+        36.85
+       ],
+       "g": "7",
+       "id": "dk100-2-14"
+      },
+      {
+       "type": "text",
+       "rect": [
+        49.8,
+        45.3,
+        20.4,
+        2.3
+       ],
+       "text": "on bir buçuk",
+       "g": "7",
+       "id": "dk100-2-15"
+      },
+      {
+       "type": "uline",
+       "from": [
+        81.2,
+        34.1
+       ],
+       "to": [
+        83.33,
+        34.55
+       ],
+       "g": "8",
+       "id": "dk100-2-16"
+      },
+      {
+       "type": "uline",
+       "from": [
+        81.2,
+        34.1
+       ],
+       "to": [
+        81.2,
+        36.85
+       ],
+       "g": "8",
+       "id": "dk100-2-17"
+      },
+      {
+       "type": "text",
+       "rect": [
+        71.0,
+        45.3,
+        20.4,
+        2.3
+       ],
+       "text": "üç buçuk",
+       "g": "8",
+       "id": "dk100-2-18"
+      }
+     ]
+    },
+    {
+     "id": "dk100-3",
+     "label": "Söz Varlığı 3",
+     "rect": [
+      5,
+      48.2,
+      90,
+      42.8
+     ],
+     "items": []
+    }
+   ]
+  },
+  "101": {
+   "img": "img/dk/101.jpg",
+   "activities": [
+    {
+     "id": "dk101-4",
+     "label": "Söz Varlığı 4",
+     "rect": [
+      5,
+      2.8,
+      91,
+      61.0
+     ],
+     "items": [
+      {
+       "type": "blank",
+       "line": [
+        31.97,
+        34.55,
+        26.87
+       ],
+       "text": "çeyrek",
+       "id": "dk101-4-1",
+       "room": [
+        31.06,
+        34.83
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        53.65,
+        68.17,
+        24.76
+       ],
+       "text": "Emre saat sekiz",
+       "g": "sb",
+       "id": "dk101-4-2"
+      },
+      {
+       "type": "blank",
+       "line": [
+        53.59,
+        68.24,
+        26.86
+       ],
+       "text": "buçukta servise",
+       "g": "sb",
+       "id": "dk101-4-3",
+       "room": [
+        52.99,
+        68.87
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        75.5,
+        90.2,
+        20.02
+       ],
+       "text": "Emre saat kaçta",
+       "g": "da",
+       "id": "dk101-4-4"
+      },
+      {
+       "type": "blank",
+       "line": [
+        75.5,
+        90.2,
+        22.13
+       ],
+       "text": "derse başlar?",
+       "g": "da",
+       "id": "dk101-4-5",
+       "room": [
+        74.91,
+        90.8
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        75.58,
+        90.09,
+        24.75
+       ],
+       "text": "Emre saat",
+       "g": "db",
+       "id": "dk101-4-6"
+      },
+      {
+       "type": "blank",
+       "line": [
+        75.51,
+        90.16,
+        26.86
+       ],
+       "text": "dokuzda",
+       "g": "db",
+       "id": "dk101-4-7",
+       "room": [
+        74.91,
+        90.8
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        76.09,
+        89.55,
+        28.98
+       ],
+       "text": "derse başlar.",
+       "g": "db",
+       "id": "dk101-4-8",
+       "room": [
+        74.91,
+        90.8
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        9.81,
+        24.33,
+        43.34
+       ],
+       "text": "Emre saat kaçta",
+       "g": "1a",
+       "id": "dk101-4-9"
+      },
+      {
+       "type": "blank",
+       "line": [
+        9.77,
+        24.39,
+        45.45
+       ],
+       "text": "öğle yemeği yer?",
+       "g": "1a",
+       "id": "dk101-4-10",
+       "room": [
+        9.14,
+        25.03
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        9.81,
+        24.33,
+        48.07
+       ],
+       "text": "Emre saat on iki",
+       "g": "1b",
+       "id": "dk101-4-11"
+      },
+      {
+       "type": "blank",
+       "line": [
+        9.77,
+        24.39,
+        50.18
+       ],
+       "text": "buçukta öğle",
+       "g": "1b",
+       "id": "dk101-4-12",
+       "room": [
+        9.14,
+        25.03
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        10.35,
+        23.81,
+        52.3
+       ],
+       "text": "yemeği yer.",
+       "g": "1b",
+       "id": "dk101-4-13",
+       "room": [
+        9.14,
+        25.03
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        31.73,
+        46.25,
+        43.34
+       ],
+       "text": "Emre saat kaçta",
+       "g": "2a",
+       "id": "dk101-4-14"
+      },
+      {
+       "type": "blank",
+       "line": [
+        31.69,
+        46.31,
+        45.45
+       ],
+       "text": "servise biner?",
+       "g": "2a",
+       "id": "dk101-4-15",
+       "room": [
+        31.06,
+        46.95
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        31.73,
+        46.25,
+        48.07
+       ],
+       "text": "Emre saat",
+       "g": "2b",
+       "id": "dk101-4-16"
+      },
+      {
+       "type": "blank",
+       "line": [
+        31.69,
+        46.31,
+        50.18
+       ],
+       "text": "üçte servise",
+       "g": "2b",
+       "id": "dk101-4-17",
+       "room": [
+        31.06,
+        46.95
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        32.27,
+        45.73,
+        52.3
+       ],
+       "text": "biner.",
+       "g": "2b",
+       "id": "dk101-4-18",
+       "room": [
+        31.06,
+        46.95
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        53.65,
+        68.17,
+        43.34
+       ],
+       "text": "Emre saat kaçta",
+       "g": "3a",
+       "id": "dk101-4-19"
+      },
+      {
+       "type": "blank",
+       "line": [
+        53.59,
+        68.24,
+        45.44
+       ],
+       "text": "eve gelir?",
+       "g": "3a",
+       "id": "dk101-4-20",
+       "room": [
+        52.99,
+        68.87
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        53.65,
+        68.17,
+        48.07
+       ],
+       "text": "Emre saat üç",
+       "g": "3b",
+       "id": "dk101-4-21"
+      },
+      {
+       "type": "blank",
+       "line": [
+        53.59,
+        68.24,
+        50.18
+       ],
+       "text": "buçukta eve",
+       "g": "3b",
+       "id": "dk101-4-22",
+       "room": [
+        52.99,
+        68.87
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        54.19,
+        67.65,
+        52.3
+       ],
+       "text": "gelir.",
+       "g": "3b",
+       "id": "dk101-4-23",
+       "room": [
+        52.99,
+        68.87
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        75.58,
+        90.09,
+        43.33
+       ],
+       "text": "Emre saat kaçta",
+       "g": "4a",
+       "id": "dk101-4-24"
+      },
+      {
+       "type": "blank",
+       "line": [
+        75.51,
+        90.16,
+        45.44
+       ],
+       "text": "akşam yemeği yer?",
+       "g": "4a",
+       "id": "dk101-4-25",
+       "room": [
+        74.91,
+        90.8
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        75.58,
+        90.09,
+        48.07
+       ],
+       "text": "Emre saat",
+       "g": "4b",
+       "id": "dk101-4-26"
+      },
+      {
+       "type": "blank",
+       "line": [
+        75.51,
+        90.16,
+        50.18
+       ],
+       "text": "altıda akşam",
+       "g": "4b",
+       "id": "dk101-4-27",
+       "room": [
+        74.91,
+        90.8
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        76.09,
+        89.55,
+        52.29
+       ],
+       "text": "yemeği yer.",
+       "g": "4b",
+       "id": "dk101-4-28",
+       "room": [
+        74.91,
+        90.8
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        42.29,
+        56.82,
+        58.94
+       ],
+       "text": "Emre saat kaçta",
+       "g": "5a",
+       "id": "dk101-4-29"
+      },
+      {
+       "type": "blank",
+       "line": [
+        42.24,
+        56.87,
+        61.05
+       ],
+       "text": "yatar?",
+       "g": "5a",
+       "id": "dk101-4-30",
+       "room": [
+        41.64,
+        57.53
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        60.17,
+        74.7,
+        57.13
+       ],
+       "text": "Emre saat on",
+       "g": "5b",
+       "id": "dk101-4-31"
+      },
+      {
+       "type": "blank",
+       "line": [
+        60.13,
+        74.75,
+        59.24
+       ],
+       "text": "buçukta",
+       "g": "5b",
+       "id": "dk101-4-32",
+       "room": [
+        59.52,
+        75.41
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        60.71,
+        74.17,
+        61.35
+       ],
+       "text": "yatar.",
+       "g": "5b",
+       "id": "dk101-4-33",
+       "room": [
+        59.52,
+        75.41
+       ]
+      }
+     ],
+     "parts": [
+      {
+       "page": 101,
+       "r": [
+        5,
+        2.8,
+        91,
+        27.4
+       ]
+      },
+      {
+       "page": 101,
+       "r": [
+        5,
+        30.0,
+        91,
+        23.6
+       ]
+      },
+      {
+       "page": 101,
+       "r": [
+        5,
+        53.6,
+        91,
+        10.2
+       ]
+      }
+     ]
+    },
+    {
+     "id": "dk101-5",
+     "label": "Söz Varlığı 5",
+     "rect": [
+      5,
+      63.6,
+      91,
+      31.4
+     ],
+     "items": [
+      {
+       "type": "uline",
+       "from": [
+        13.6,
+        74.1
+       ],
+       "to": [
+        12.5,
+        75.6
+       ],
+       "g": "1",
+       "id": "dk101-5-1"
+      },
+      {
+       "type": "uline",
+       "from": [
+        13.6,
+        74.1
+       ],
+       "to": [
+        13.6,
+        71.35
+       ],
+       "g": "1",
+       "id": "dk101-5-2"
+      },
+      {
+       "type": "blank",
+       "line": [
+        31.2,
+        44.26,
+        76.41
+       ],
+       "text": "yedide",
+       "g": "1",
+       "id": "dk101-5-3",
+       "room": [
+        31.0,
+        45.73
+       ]
+      },
+      {
+       "type": "uline",
+       "from": [
+        57.45,
+        74.1
+       ],
+       "to": [
+        55.89,
+        75.32
+       ],
+       "g": "2",
+       "id": "dk101-5-4"
+      },
+      {
+       "type": "uline",
+       "from": [
+        57.45,
+        74.1
+       ],
+       "to": [
+        57.45,
+        76.85
+       ],
+       "g": "2",
+       "id": "dk101-5-5"
+      },
+      {
+       "type": "blank",
+       "line": [
+        75.26,
+        88.37,
+        76.42
+       ],
+       "text": "yedi buçukta",
+       "g": "2",
+       "id": "dk101-5-6",
+       "room": [
+        75.04,
+        89.39
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        67.21,
+        87.16,
+        78.53
+       ],
+       "text": "okula giderim",
+       "g": "2",
+       "id": "dk101-5-7",
+       "room": [
+        65.1,
+        90.09
+       ]
+      },
+      {
+       "type": "uline",
+       "from": [
+        13.6,
+        88.05
+       ],
+       "to": [
+        11.69,
+        87.19
+       ],
+       "g": "3",
+       "id": "dk101-5-8"
+      },
+      {
+       "type": "uline",
+       "from": [
+        13.6,
+        88.05
+       ],
+       "to": [
+        13.6,
+        85.3
+       ],
+       "g": "3",
+       "id": "dk101-5-9"
+      },
+      {
+       "type": "blank",
+       "line": [
+        31.2,
+        44.33,
+        90.36
+       ],
+       "text": "onda",
+       "g": "3",
+       "id": "dk101-5-10",
+       "room": [
+        31.0,
+        46.05
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        23.17,
+        43.11,
+        92.48
+       ],
+       "text": "yatarım",
+       "g": "3",
+       "id": "dk101-5-11",
+       "room": [
+        21.38,
+        46.37
+       ]
+      },
+      {
+       "type": "uline",
+       "from": [
+        57.45,
+        88.05
+       ],
+       "to": [
+        59.65,
+        88.05
+       ],
+       "g": "4",
+       "id": "dk101-5-12"
+      },
+      {
+       "type": "uline",
+       "from": [
+        57.45,
+        88.05
+       ],
+       "to": [
+        57.45,
+        85.3
+       ],
+       "g": "4",
+       "id": "dk101-5-13"
+      },
+      {
+       "type": "blank",
+       "line": [
+        75.26,
+        88.37,
+        90.36
+       ],
+       "text": "üçte",
+       "g": "4",
+       "id": "dk101-5-14",
+       "room": [
+        75.04,
+        89.77
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        67.21,
+        87.17,
+        92.48
+       ],
+       "text": "okuldan gelirim",
+       "g": "4",
+       "id": "dk101-5-15",
+       "room": [
+        65.1,
+        90.09
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "102": {
+   "img": "img/dk/102.jpg",
+   "activities": [
+    {
+     "id": "dk102-1",
+     "label": "Dinleme 1 ve 2",
+     "rect": [
+      5,
+      21.8,
+      90,
+      30.0
+     ],
+     "items": [],
+     "audio": [
+      {
+       "code": "S.064",
+       "rect": [
+        29.31,
+        22.87,
+        7.43,
+        2.01
+       ]
+      },
+      {
+       "code": "S.065",
+       "rect": [
+        77.29,
+        22.87,
+        7.42,
+        2.01
+       ]
+      }
+     ]
+    },
+    {
+     "id": "dk102-3",
+     "label": "Dinleme 3",
+     "rect": [
+      5,
+      55.2,
+      90,
+      35.6
+     ],
+     "items": [
+      {
+       "type": "ellipse",
+       "rect": [
+        18.8,
+        71.6,
+        15.2,
+        3.0
+       ],
+       "id": "dk102-3-1"
+      },
+      {
+       "type": "ellipse",
+       "rect": [
+        42.9,
+        68.8,
+        15.2,
+        3.0
+       ],
+       "id": "dk102-3-2"
+      },
+      {
+       "type": "ellipse",
+       "rect": [
+        67.15,
+        71.6,
+        15.2,
+        3.0
+       ],
+       "id": "dk102-3-3"
+      },
+      {
+       "type": "ellipse",
+       "rect": [
+        18.8,
+        87.2,
+        15.2,
+        3.0
+       ],
+       "id": "dk102-3-4"
+      },
+      {
+       "type": "ellipse",
+       "rect": [
+        42.9,
+        87.2,
+        15.2,
+        3.0
+       ],
+       "id": "dk102-3-5"
+      },
+      {
+       "type": "ellipse",
+       "rect": [
+        67.15,
+        84.5,
+        15.2,
+        3.0
+       ],
+       "id": "dk102-3-6"
+      }
+     ]
+    }
+   ],
+   "links": [
+    {
+     "rect": [
+      28.0,
+      6.8,
+      38.0,
+      3.0
+     ],
+     "go": {
+      "book": "dbt",
+      "page": 56,
+      "act": "dbt56-1"
+     },
+     "label": "Dil Bilgisi ve Telaffuz Kitabı s.56",
+     "until": {
+      "act": "dbt59-5"
+     }
+    }
+   ]
+  },
+  "103": {
+   "img": "img/dk/103.jpg",
+   "activities": [
+    {
+     "id": "dk103-4",
+     "label": "Dinleme 4",
+     "rect": [
+      5,
+      2.6,
+      92,
+      49.4
+     ],
+     "items": [
+      {
+       "type": "blank",
+       "line": [
+        7.6,
+        24.65,
+        28.69
+       ],
+       "text": "okuldan gelirim",
+       "g": "0",
+       "id": "dk103-4-1",
+       "room": [
+        7.28,
+        24.9
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        32.74,
+        49.79,
+        28.68
+       ],
+       "text": "dinlenirim",
+       "g": "0",
+       "id": "dk103-4-2",
+       "room": [
+        32.41,
+        50.09
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        57.91,
+        74.51,
+        28.78
+       ],
+       "text": "ders çalışırım",
+       "g": "0",
+       "id": "dk103-4-3",
+       "room": [
+        57.6,
+        75.16
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        7.6,
+        24.65,
+        30.8
+       ],
+       "text": "akşam yemeği yerim",
+       "g": "1",
+       "id": "dk103-4-4",
+       "room": [
+        7.28,
+        24.9
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        32.74,
+        49.79,
+        30.79
+       ],
+       "text": "televizyon izlerim",
+       "g": "1",
+       "id": "dk103-4-5",
+       "room": [
+        32.41,
+        50.09
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        57.91,
+        74.96,
+        30.9
+       ],
+       "text": "kitap okurum",
+       "g": "1",
+       "id": "dk103-4-6",
+       "room": [
+        57.6,
+        75.22
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        7.6,
+        24.2,
+        32.92
+       ],
+       "text": "duş alırım",
+       "g": "2",
+       "id": "dk103-4-7",
+       "room": [
+        7.28,
+        24.9
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        32.74,
+        49.79,
+        32.91
+       ],
+       "text": "dişlerimi fırçalarım",
+       "g": "2",
+       "id": "dk103-4-8",
+       "room": [
+        32.41,
+        50.09
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        57.91,
+        74.96,
+        33.01
+       ],
+       "text": "yatarım",
+       "g": "2",
+       "id": "dk103-4-9",
+       "room": [
+        57.6,
+        75.22
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        8.57,
+        31.01,
+        46.35
+       ],
+       "text": "Önce okuldan gelirim.",
+       "g": "46.35",
+       "id": "dk103-4-10",
+       "room": [
+        6.64,
+        33.81
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        38.64,
+        60.62,
+        46.35
+       ],
+       "text": "Sonra dinlenirim.",
+       "g": "46.35",
+       "id": "dk103-4-11",
+       "room": [
+        36.51,
+        63.62
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        68.51,
+        90.49,
+        46.35
+       ],
+       "text": "Daha sonra ders çalışırım.",
+       "g": "46.35",
+       "id": "dk103-4-12",
+       "room": [
+        66.45,
+        93.3
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        8.57,
+        31.01,
+        50.18
+       ],
+       "text": "Önce akşam yemeği yerim.",
+       "g": "50.18",
+       "id": "dk103-4-13",
+       "room": [
+        6.64,
+        33.81
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        38.64,
+        60.62,
+        50.18
+       ],
+       "text": "Sonra kitap okurum.",
+       "g": "50.18",
+       "id": "dk103-4-14",
+       "room": [
+        36.51,
+        63.68
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        68.51,
+        90.49,
+        50.18
+       ],
+       "text": "Daha sonra uyurum.",
+       "g": "50.18",
+       "id": "dk103-4-15",
+       "room": [
+        66.32,
+        93.3
+       ]
+      }
+     ],
+     "parts": [
+      {
+       "page": 103,
+       "r": [
+        5,
+        2.6,
+        92,
+        34.8
+       ]
+      },
+      {
+       "page": 103,
+       "r": [
+        5,
+        37.4,
+        92,
+        14.4
+       ]
+      }
+     ]
+    },
+    {
+     "id": "dk103-5",
+     "label": "Dinleme 5 (a)",
+     "rect": [
+      5,
+      52.0,
+      92,
+      42.4
+     ],
+     "items": [
+      {
+       "type": "blank",
+       "line": [
+        37.33,
+        46.31,
+        62.82
+       ],
+       "text": "07.00'de",
+       "id": "dk103-5-1",
+       "room": [
+        36.77,
+        46.89
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        56.25,
+        63.43,
+        62.83
+       ],
+       "text": "Önce",
+       "id": "dk103-5-2",
+       "room": [
+        55.17,
+        64.07
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        84.65,
+        93.17,
+        62.83
+       ],
+       "text": "Sonra",
+       "id": "dk103-5-3",
+       "room": [
+        83.56,
+        93.68
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        81.96,
+        93.17,
+        64.69
+       ],
+       "text": "08.00'de",
+       "id": "dk103-5-4",
+       "room": [
+        81.26,
+        93.68
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        44.62,
+        61.22,
+        68.45
+       ],
+       "text": "Öğleden sonra",
+       "id": "dk103-5-5",
+       "room": [
+        43.76,
+        61.57
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        39.18,
+        50.83,
+        72.23
+       ],
+       "text": "Akşam",
+       "id": "dk103-5-6"
+      },
+      {
+       "type": "blank",
+       "line": [
+        55.94,
+        67.16,
+        72.23
+       ],
+       "text": "19.30'da",
+       "id": "dk103-5-7"
+      },
+      {
+       "type": "blank",
+       "line": [
+        51.99,
+        72.63,
+        74.14
+       ],
+       "text": "Her gece",
+       "id": "dk103-5-8",
+       "room": [
+        50.93,
+        73.17
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        81.63,
+        87.92,
+        77.73
+       ],
+       "text": "sabah",
+       "id": "dk103-5-9"
+      },
+      {
+       "type": "blank",
+       "line": [
+        41.5,
+        52.27,
+        79.59
+       ],
+       "text": "Önce",
+       "id": "dk103-5-10",
+       "room": [
+        40.36,
+        52.91
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        32.72,
+        43.94,
+        81.51
+       ],
+       "text": "Daha sonra",
+       "id": "dk103-5-11",
+       "room": [
+        31.58,
+        44.58
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        59.52,
+        71.19,
+        83.37
+       ],
+       "text": "Öğleden önce",
+       "id": "dk103-5-12",
+       "room": [
+        58.43,
+        71.82
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        69.13,
+        79.9,
+        85.28
+       ],
+       "text": "öğle",
+       "id": "dk103-5-13",
+       "room": [
+        68.31,
+        80.6
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        60.73,
+        69.7,
+        87.14
+       ],
+       "text": "Öğleden sonra",
+       "id": "dk103-5-14",
+       "room": [
+        58.88,
+        70.22
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        41.43,
+        49.96,
+        90.92
+       ],
+       "text": "Sonra",
+       "id": "dk103-5-15",
+       "room": [
+        39.91,
+        51.05
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        64.13,
+        73.1,
+        90.92
+       ],
+       "text": "Daha sonra",
+       "id": "dk103-5-16",
+       "room": [
+        62.6,
+        74.13
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        83.3,
+        93.17,
+        90.92
+       ],
+       "text": "akşam",
+       "id": "dk103-5-17",
+       "room": [
+        82.22,
+        93.68
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        59.7,
+        85.28,
+        92.83
+       ],
+       "text": "22.30'da",
+       "id": "dk103-5-18",
+       "room": [
+        59.08,
+        85.99
+       ]
+      }
+     ],
+     "audio": [
+      {
+       "code": "S.066",
+       "rect": [
+        52.78,
+        52.47,
+        7.42,
+        2.01
+       ],
+       "src": "audio/dk/S066.mp3"
+      }
+     ],
+     "parts": [
+      {
+       "page": 103,
+       "r": [
+        5,
+        52.0,
+        92,
+        23.4
+       ]
+      },
+      {
+       "page": 103,
+       "r": [
+        5,
+        75.2,
+        92,
+        19.2
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "104": {
+   "img": "img/dk/104.jpg",
+   "activities": [
+    {
+     "id": "dk104-5b",
+     "label": "Dinleme 5 (b)",
+     "rect": [
+      5,
+      2.4,
+      90,
+      29.4
+     ],
+     "items": [
+      {
+       "type": "uline",
+       "from": [
+        34.9,
+        19.1
+       ],
+       "to": [
+        37.1,
+        21.1
+       ],
+       "g": "36.0",
+       "id": "dk104-5b-1"
+      },
+      {
+       "type": "uline",
+       "from": [
+        37.1,
+        19.1
+       ],
+       "to": [
+        34.9,
+        21.1
+       ],
+       "g": "36.0",
+       "id": "dk104-5b-2"
+      },
+      {
+       "type": "check",
+       "at": [
+        36.0,
+        26.3
+       ],
+       "g": "36.0",
+       "id": "dk104-5b-3"
+      },
+      {
+       "type": "check",
+       "at": [
+        48.4,
+        20.1
+       ],
+       "g": "48.4",
+       "id": "dk104-5b-4"
+      },
+      {
+       "type": "check",
+       "at": [
+        48.4,
+        26.3
+       ],
+       "g": "48.4",
+       "id": "dk104-5b-5"
+      },
+      {
+       "type": "check",
+       "at": [
+        60.75,
+        20.1
+       ],
+       "g": "60.75",
+       "id": "dk104-5b-6"
+      },
+      {
+       "type": "check",
+       "at": [
+        60.75,
+        26.3
+       ],
+       "g": "60.75",
+       "id": "dk104-5b-7"
+      },
+      {
+       "type": "check",
+       "at": [
+        73.0,
+        20.1
+       ],
+       "g": "73.0",
+       "id": "dk104-5b-8"
+      },
+      {
+       "type": "uline",
+       "from": [
+        71.9,
+        25.3
+       ],
+       "to": [
+        74.1,
+        27.3
+       ],
+       "g": "73.0",
+       "id": "dk104-5b-9"
+      },
+      {
+       "type": "uline",
+       "from": [
+        74.1,
+        25.3
+       ],
+       "to": [
+        71.9,
+        27.3
+       ],
+       "g": "73.0",
+       "id": "dk104-5b-10"
+      },
+      {
+       "type": "uline",
+       "from": [
+        84.15,
+        19.1
+       ],
+       "to": [
+        86.35,
+        21.1
+       ],
+       "g": "85.25",
+       "id": "dk104-5b-11"
+      },
+      {
+       "type": "uline",
+       "from": [
+        86.35,
+        19.1
+       ],
+       "to": [
+        84.15,
+        21.1
+       ],
+       "g": "85.25",
+       "id": "dk104-5b-12"
+      },
+      {
+       "type": "check",
+       "at": [
+        85.25,
+        26.3
+       ],
+       "g": "85.25",
+       "id": "dk104-5b-13"
+      }
+     ]
+    },
+    {
+     "id": "dk104-6",
+     "label": "Dinleme 6",
+     "rect": [
+      5,
+      32.0,
+      90,
+      35.4
+     ],
+     "items": [
+      {
+       "type": "check",
+       "at": [
+        89.0,
+        40.4
+       ],
+       "id": "dk104-6-1"
+      },
+      {
+       "type": "check",
+       "at": [
+        89.0,
+        46.0
+       ],
+       "g": "2",
+       "id": "dk104-6-2"
+      },
+      {
+       "type": "blank",
+       "line": [
+        7.78,
+        69.71,
+        49.48
+       ],
+       "text": "Negina sabah önce abdest alır. Sonra namaz kılar.",
+       "g": "2",
+       "id": "dk104-6-3",
+       "room": [
+        5.3,
+        94.7
+       ]
+      },
+      {
+       "type": "check",
+       "at": [
+        80.25,
+        51.6
+       ],
+       "id": "dk104-6-4"
+      },
+      {
+       "type": "check",
+       "at": [
+        89.0,
+        57.2
+       ],
+       "g": "4",
+       "id": "dk104-6-5"
+      },
+      {
+       "type": "blank",
+       "line": [
+        7.78,
+        69.71,
+        60.65
+       ],
+       "text": "Daniel önce okuldan çıkar. Sonra eve gelir. Daha sonra yüzmeye gider.",
+       "g": "4",
+       "id": "dk104-6-6",
+       "room": [
+        5.3,
+        94.7
+       ]
+      },
+      {
+       "type": "check",
+       "at": [
+        89.0,
+        62.7
+       ],
+       "g": "5",
+       "id": "dk104-6-7"
+      },
+      {
+       "type": "blank",
+       "line": [
+        7.78,
+        69.71,
+        66.29
+       ],
+       "text": "Negina önce dersten çıkar. Sonra ders çalışır. Daha sonra eve gider.",
+       "g": "5",
+       "id": "dk104-6-8",
+       "room": [
+        5.3,
+        94.7
+       ]
+      }
+     ]
+    },
+    {
+     "id": "dk104-7a",
+     "label": "Dinleme 7 (a)",
+     "rect": [
+      5,
+      69.4,
+      91,
+      25.4
+     ],
+     "items": [
+      {
+       "type": "blank",
+       "line": [
+        8.36,
+        18.23,
+        82.41
+       ],
+       "text": "el, yüz yıkamak",
+       "g": "1",
+       "id": "dk104-7a-1",
+       "room": [
+        7.99,
+        18.87
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        8.36,
+        18.23,
+        84.52
+       ],
+       "text": "abdest almak",
+       "g": "1",
+       "id": "dk104-7a-2",
+       "room": [
+        7.99,
+        18.87
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        8.36,
+        18.23,
+        86.64
+       ],
+       "text": "kahvaltı etmek",
+       "g": "1",
+       "id": "dk104-7a-3",
+       "room": [
+        7.99,
+        18.87
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        8.36,
+        18.23,
+        88.75
+       ],
+       "text": "diş fırçalamak",
+       "g": "1",
+       "id": "dk104-7a-4",
+       "room": [
+        7.99,
+        18.87
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        8.36,
+        18.23,
+        90.87
+       ],
+       "text": "okula gitmek",
+       "g": "1",
+       "id": "dk104-7a-5",
+       "room": [
+        7.99,
+        18.87
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        23.04,
+        33.36,
+        80.29
+       ],
+       "text": "derse girmek",
+       "g": "2",
+       "id": "dk104-7a-6",
+       "room": [
+        22.73,
+        33.55
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        37.72,
+        48.04,
+        80.5
+       ],
+       "text": "yemek yemek",
+       "g": "3",
+       "id": "dk104-7a-7",
+       "room": [
+        37.41,
+        48.23
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        37.72,
+        48.04,
+        82.61
+       ],
+       "text": "oyun oynamak",
+       "g": "3",
+       "id": "dk104-7a-8",
+       "room": [
+        37.34,
+        48.23
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        52.42,
+        62.74,
+        80.29
+       ],
+       "text": "derse girmek",
+       "g": "4",
+       "id": "dk104-7a-9",
+       "room": [
+        52.09,
+        62.91
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        52.42,
+        62.74,
+        82.4
+       ],
+       "text": "okuldan çıkmak",
+       "g": "4",
+       "id": "dk104-7a-10",
+       "room": [
+        52.09,
+        62.98
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        52.42,
+        62.74,
+        84.52
+       ],
+       "text": "ders çalışmak",
+       "g": "4",
+       "id": "dk104-7a-11",
+       "room": [
+        52.09,
+        62.98
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        52.42,
+        62.74,
+        86.63
+       ],
+       "text": "eve gelmek",
+       "g": "4",
+       "id": "dk104-7a-12",
+       "room": [
+        52.09,
+        62.98
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        52.42,
+        62.74,
+        88.75
+       ],
+       "text": "yüzmek",
+       "g": "4",
+       "id": "dk104-7a-13",
+       "room": [
+        52.09,
+        62.98
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        67.1,
+        77.42,
+        80.29
+       ],
+       "text": "yemek yemek",
+       "g": "5",
+       "id": "dk104-7a-14"
+      },
+      {
+       "type": "blank",
+       "line": [
+        81.79,
+        92.12,
+        80.49
+       ],
+       "text": "uyumak",
+       "g": "6",
+       "id": "dk104-7a-15"
+      }
+     ]
+    }
+   ]
+  },
+  "105": {
+   "img": "img/dk/105.jpg",
+   "activities": [
+    {
+     "id": "dk105-7b",
+     "label": "Dinleme 7 (b)",
+     "rect": [
+      5,
+      2.4,
+      91,
+      29.4
+     ],
+     "items": [
+      {
+       "type": "text",
+       "rect": [
+        37.65,
+        5.45,
+        9.5,
+        2.5
+       ],
+       "text": "08.00",
+       "g": "2",
+       "id": "dk105-7b-1"
+      },
+      {
+       "type": "blank",
+       "line": [
+        37.3,
+        47.699999999999996,
+        10.21
+       ],
+       "text": "Daniel saat",
+       "g": "2",
+       "id": "dk105-7b-2"
+      },
+      {
+       "type": "blank",
+       "line": [
+        37.3,
+        47.699999999999996,
+        12.32
+       ],
+       "text": "08.00'de",
+       "g": "2",
+       "id": "dk105-7b-3",
+       "room": [
+        36.96,
+        47.85
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        37.3,
+        47.699999999999996,
+        14.44
+       ],
+       "text": "okula gider.",
+       "g": "2",
+       "id": "dk105-7b-4",
+       "room": [
+        36.96,
+        47.85
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        52.0,
+        62.4,
+        10.21
+       ],
+       "text": "Daniel saat",
+       "g": "3",
+       "id": "dk105-7b-5"
+      },
+      {
+       "type": "blank",
+       "line": [
+        52.0,
+        62.4,
+        12.32
+       ],
+       "text": "15.00'te",
+       "g": "3",
+       "id": "dk105-7b-6",
+       "room": [
+        51.64,
+        62.53
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        52.0,
+        62.4,
+        14.44
+       ],
+       "text": "okuldan",
+       "g": "3",
+       "id": "dk105-7b-7",
+       "room": [
+        51.64,
+        62.53
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        52.0,
+        62.4,
+        16.55
+       ],
+       "text": "çıkar.",
+       "g": "3",
+       "id": "dk105-7b-8",
+       "room": [
+        51.64,
+        62.53
+       ]
+      },
+      {
+       "type": "text",
+       "rect": [
+        67.0,
+        5.45,
+        9.5,
+        2.5
+       ],
+       "text": "19.30",
+       "g": "4",
+       "id": "dk105-7b-9"
+      },
+      {
+       "type": "blank",
+       "line": [
+        66.65,
+        77.05,
+        10.21
+       ],
+       "text": "Daniel saat",
+       "g": "4",
+       "id": "dk105-7b-10"
+      },
+      {
+       "type": "blank",
+       "line": [
+        66.65,
+        77.05,
+        12.32
+       ],
+       "text": "19.30'da",
+       "g": "4",
+       "id": "dk105-7b-11",
+       "room": [
+        66.32,
+        77.21
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        66.65,
+        77.05,
+        14.44
+       ],
+       "text": "akşam yemeği",
+       "g": "4",
+       "id": "dk105-7b-12",
+       "room": [
+        66.32,
+        77.21
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        66.65,
+        77.05,
+        16.55
+       ],
+       "text": "yer.",
+       "g": "4",
+       "id": "dk105-7b-13",
+       "room": [
+        66.32,
+        77.21
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        81.30000000000001,
+        91.7,
+        10.21
+       ],
+       "text": "Daniel her",
+       "g": "5",
+       "id": "dk105-7b-14"
+      },
+      {
+       "type": "blank",
+       "line": [
+        81.30000000000001,
+        91.7,
+        12.32
+       ],
+       "text": "gece 22.00'de",
+       "g": "5",
+       "id": "dk105-7b-15",
+       "room": [
+        81.0,
+        91.89
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        81.30000000000001,
+        91.7,
+        14.44
+       ],
+       "text": "uyur.",
+       "g": "5",
+       "id": "dk105-7b-16",
+       "room": [
+        81.0,
+        91.89
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        22.65,
+        33.05,
+        23.45
+       ],
+       "text": "Negina saat",
+       "g": "6",
+       "id": "dk105-7b-17"
+      },
+      {
+       "type": "blank",
+       "line": [
+        22.65,
+        33.05,
+        25.57
+       ],
+       "text": "08.00'de",
+       "g": "6",
+       "id": "dk105-7b-18",
+       "room": [
+        22.28,
+        33.17
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        22.65,
+        33.05,
+        27.68
+       ],
+       "text": "okula gider.",
+       "g": "6",
+       "id": "dk105-7b-19",
+       "room": [
+        22.28,
+        33.17
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        37.3,
+        47.699999999999996,
+        23.45
+       ],
+       "text": "Negina saat",
+       "g": "7",
+       "id": "dk105-7b-20"
+      },
+      {
+       "type": "blank",
+       "line": [
+        37.3,
+        47.699999999999996,
+        25.57
+       ],
+       "text": "13.00'te",
+       "g": "7",
+       "id": "dk105-7b-21",
+       "room": [
+        36.96,
+        47.85
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        37.3,
+        47.699999999999996,
+        27.68
+       ],
+       "text": "derse girer.",
+       "g": "7",
+       "id": "dk105-7b-22",
+       "room": [
+        36.96,
+        47.85
+       ]
+      },
+      {
+       "type": "text",
+       "rect": [
+        52.35,
+        18.75,
+        9.5,
+        2.5
+       ],
+       "text": "15.30",
+       "g": "8",
+       "id": "dk105-7b-23"
+      },
+      {
+       "type": "blank",
+       "line": [
+        52.0,
+        62.4,
+        23.45
+       ],
+       "text": "Negina saat",
+       "g": "8",
+       "id": "dk105-7b-24"
+      },
+      {
+       "type": "blank",
+       "line": [
+        52.0,
+        62.4,
+        25.57
+       ],
+       "text": "15.30'da",
+       "g": "8",
+       "id": "dk105-7b-25",
+       "room": [
+        51.64,
+        62.53
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        52.0,
+        62.4,
+        27.68
+       ],
+       "text": "dersten çıkar.",
+       "g": "8",
+       "id": "dk105-7b-26",
+       "room": [
+        51.64,
+        62.53
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        66.65,
+        77.05,
+        23.45
+       ],
+       "text": "Negina saat",
+       "g": "9",
+       "id": "dk105-7b-27"
+      },
+      {
+       "type": "blank",
+       "line": [
+        66.65,
+        77.05,
+        25.57
+       ],
+       "text": "19.00'da",
+       "g": "9",
+       "id": "dk105-7b-28",
+       "room": [
+        66.32,
+        77.21
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        66.65,
+        77.05,
+        27.68
+       ],
+       "text": "akşam yemeği",
+       "g": "9",
+       "id": "dk105-7b-29",
+       "room": [
+        66.32,
+        77.21
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        66.65,
+        77.05,
+        29.8
+       ],
+       "text": "yer.",
+       "g": "9",
+       "id": "dk105-7b-30",
+       "room": [
+        66.32,
+        77.21
+       ]
+      },
+      {
+       "type": "text",
+       "rect": [
+        81.65,
+        18.75,
+        9.5,
+        2.5
+       ],
+       "text": "22.30",
+       "g": "10",
+       "id": "dk105-7b-31"
+      },
+      {
+       "type": "blank",
+       "line": [
+        81.30000000000001,
+        91.7,
+        23.45
+       ],
+       "text": "Negina her",
+       "g": "10",
+       "id": "dk105-7b-32"
+      },
+      {
+       "type": "blank",
+       "line": [
+        81.30000000000001,
+        91.7,
+        25.57
+       ],
+       "text": "gece 22.30'da",
+       "g": "10",
+       "id": "dk105-7b-33",
+       "room": [
+        81.0,
+        91.89
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        81.30000000000001,
+        91.7,
+        27.68
+       ],
+       "text": "uyur.",
+       "g": "10",
+       "id": "dk105-7b-34",
+       "room": [
+        81.0,
+        91.89
+       ]
+      }
+     ]
+    },
+    {
+     "id": "dk105-8",
+     "label": "Dinleme 8",
+     "rect": [
+      5,
+      36.8,
+      91,
+      16.6
+     ],
+     "items": [
+      {
+       "type": "text",
+       "rect": [
+        23.0,
+        40.45,
+        9.5,
+        2.5
+       ],
+       "text": "07.00",
+       "g": "0",
+       "id": "dk105-8-1"
+      },
+      {
+       "type": "blank",
+       "line": [
+        22.65,
+        33.05,
+        45.12
+       ],
+       "text": "Saat 07.00'de",
+       "g": "0",
+       "id": "dk105-8-2",
+       "room": [
+        22.34,
+        33.1
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        22.65,
+        33.05,
+        47.25
+       ],
+       "text": "kalkarım.",
+       "g": "0",
+       "id": "dk105-8-3",
+       "room": [
+        22.28,
+        33.17
+       ]
+      },
+      {
+       "type": "text",
+       "rect": [
+        37.65,
+        40.45,
+        9.5,
+        2.5
+       ],
+       "text": "07.30",
+       "g": "1",
+       "id": "dk105-8-4"
+      },
+      {
+       "type": "blank",
+       "line": [
+        37.3,
+        47.699999999999996,
+        45.12
+       ],
+       "text": "Saat 07.30'da",
+       "g": "1",
+       "id": "dk105-8-5"
+      },
+      {
+       "type": "blank",
+       "line": [
+        37.3,
+        47.699999999999996,
+        47.25
+       ],
+       "text": "okula",
+       "g": "1",
+       "id": "dk105-8-6",
+       "room": [
+        36.96,
+        47.85
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        37.3,
+        47.699999999999996,
+        49.37
+       ],
+       "text": "giderim.",
+       "g": "1",
+       "id": "dk105-8-7",
+       "room": [
+        36.96,
+        47.85
+       ]
+      },
+      {
+       "type": "text",
+       "rect": [
+        52.35,
+        40.45,
+        9.5,
+        2.5
+       ],
+       "text": "15.00",
+       "g": "2",
+       "id": "dk105-8-8"
+      },
+      {
+       "type": "blank",
+       "line": [
+        52.0,
+        62.4,
+        45.12
+       ],
+       "text": "Saat 15.00'te",
+       "g": "2",
+       "id": "dk105-8-9"
+      },
+      {
+       "type": "blank",
+       "line": [
+        52.0,
+        62.4,
+        47.25
+       ],
+       "text": "okuldan",
+       "g": "2",
+       "id": "dk105-8-10",
+       "room": [
+        51.64,
+        62.53
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        52.0,
+        62.4,
+        49.37
+       ],
+       "text": "çıkarım.",
+       "g": "2",
+       "id": "dk105-8-11",
+       "room": [
+        51.64,
+        62.53
+       ]
+      },
+      {
+       "type": "text",
+       "rect": [
+        67.0,
+        40.45,
+        9.5,
+        2.5
+       ],
+       "text": "18.00",
+       "g": "3",
+       "id": "dk105-8-12"
+      },
+      {
+       "type": "blank",
+       "line": [
+        66.65,
+        77.05,
+        45.12
+       ],
+       "text": "Saat 18.00'de",
+       "g": "3",
+       "id": "dk105-8-13"
+      },
+      {
+       "type": "blank",
+       "line": [
+        66.65,
+        77.05,
+        47.25
+       ],
+       "text": "ders",
+       "g": "3",
+       "id": "dk105-8-14",
+       "room": [
+        66.32,
+        77.21
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        66.65,
+        77.05,
+        49.37
+       ],
+       "text": "çalışırım.",
+       "g": "3",
+       "id": "dk105-8-15",
+       "room": [
+        66.32,
+        77.21
+       ]
+      },
+      {
+       "type": "text",
+       "rect": [
+        81.65,
+        40.45,
+        9.5,
+        2.5
+       ],
+       "text": "22.00",
+       "g": "4",
+       "id": "dk105-8-16"
+      },
+      {
+       "type": "blank",
+       "line": [
+        81.30000000000001,
+        91.7,
+        45.12
+       ],
+       "text": "Saat 22.00'de",
+       "g": "4",
+       "id": "dk105-8-17"
+      },
+      {
+       "type": "blank",
+       "line": [
+        81.30000000000001,
+        91.7,
+        47.25
+       ],
+       "text": "yatarım.",
+       "g": "4",
+       "id": "dk105-8-18",
+       "room": [
+        81.0,
+        91.89
+       ]
+      }
+     ]
+    },
+    {
+     "id": "dk105-1",
+     "label": "Söz Varlığı 1",
+     "rect": [
+      2,
+      59.6,
+      96,
+      36.0
+     ],
+     "items": []
+    }
+   ]
+  },
+  "106": {
+   "img": "img/dk/106.jpg",
+   "activities": [
+    {
+     "id": "dk106-2",
+     "label": "Söz Varlığı 2",
+     "rect": [
+      5,
+      3.0,
+      90,
+      41.6
+     ],
+     "items": [
+      {
+       "type": "blank",
+       "line": [
+        57.9,
+        83.7,
+        17.9
+       ],
+       "text": "Bir hafta yedi gündür",
+       "id": "dk106-2-1",
+       "room": [
+        56.9,
+        85.86
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        57.95,
+        83.61,
+        28.13
+       ],
+       "text": "Pazartesi, salı, çarşamba,",
+       "g": "2",
+       "id": "dk106-2-2",
+       "room": [
+        56.96,
+        85.8
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        57.95,
+        83.61,
+        30.24
+       ],
+       "text": "perşembe ve cuma",
+       "g": "2",
+       "id": "dk106-2-3",
+       "room": [
+        56.26,
+        86.57
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        57.95,
+        83.61,
+        41.12
+       ],
+       "text": "Cumartesi ve pazar",
+       "id": "dk106-2-4",
+       "room": [
+        56.9,
+        85.86
+       ]
+      }
+     ]
+    },
+    {
+     "id": "dk106-3",
+     "label": "Söz Varlığı 3",
+     "rect": [
+      5,
+      45.6,
+      90,
+      48.6
+     ],
+     "items": [
+      {
+       "type": "blank",
+       "line": [
+        42.37,
+        50.67,
+        5.12
+       ],
+       "text": "Müzik",
+       "g": "1",
+       "page": 107,
+       "id": "dk106-3-1",
+       "room": [
+        41.64,
+        51.58
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        52.08,
+        59.03,
+        5.11
+       ],
+       "text": "Türkçe",
+       "g": "1",
+       "page": 107,
+       "id": "dk106-3-2",
+       "room": [
+        51.17,
+        59.19
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        62.4,
+        70.26,
+        5.11
+       ],
+       "text": "Matematik",
+       "g": "1",
+       "page": 107,
+       "id": "dk106-3-3"
+      },
+      {
+       "type": "blank",
+       "line": [
+        51.41,
+        61.54,
+        7.63
+       ],
+       "text": "Sosyal",
+       "g": "2",
+       "page": 107,
+       "id": "dk106-3-4",
+       "room": [
+        51.13,
+        63.25
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        63.75,
+        73.36,
+        7.63
+       ],
+       "text": "Bilgiler",
+       "g": "2",
+       "page": 107,
+       "id": "dk106-3-5",
+       "room": [
+        62.04,
+        74.07
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        33.81,
+        43.85,
+        10.15
+       ],
+       "text": "öğleden",
+       "page": 107,
+       "id": "dk106-3-6"
+      },
+      {
+       "type": "blank",
+       "line": [
+        34.46,
+        44.54,
+        12.67
+       ],
+       "text": "önce",
+       "g": "4",
+       "page": 107,
+       "id": "dk106-3-7",
+       "room": [
+        33.69,
+        44.83
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        60.18,
+        71.54,
+        12.67
+       ],
+       "text": "Türkçe ve Matematik",
+       "g": "4",
+       "page": 107,
+       "id": "dk106-3-8"
+      },
+      {
+       "type": "blank",
+       "line": [
+        27.15,
+        39.96,
+        15.18
+       ],
+       "text": "hafta",
+       "g": "5",
+       "page": 107,
+       "id": "dk106-3-9",
+       "room": [
+        26.9,
+        40.67
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        50.67,
+        61.31,
+        15.19
+       ],
+       "text": "yirmi beş",
+       "g": "5",
+       "page": 107,
+       "id": "dk106-3-10",
+       "room": [
+        49.97,
+        61.57
+       ]
+      }
+     ],
+     "tiles": [
+      [
+       5,
+       45.6,
+       90,
+       48.6
+      ],
+      {
+       "r": [
+        5,
+        2.4,
+        92,
+        14.8
+       ],
+       "page": 107
+      }
+     ],
+     "cols": 1,
+     "nums": false,
+     "parts": [
+      {
+       "page": 106,
+       "r": [
+        5,
+        45.6,
+        90,
+        48.6
+       ]
+      },
+      {
+       "page": 107,
+       "r": [
+        5,
+        2.4,
+        92,
+        14.8
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "107": {
+   "img": "img/dk/107.jpg",
+   "activities": [
+    {
+     "id": "dk107-3",
+     "label": "Söz Varlığı 3",
+     "rect": [
+      5,
+      2.4,
+      92,
+      14.8
+     ],
+     "items": [],
+     "skip": true,
+     "alias": {
+      "page": 106,
+      "act": "dk106-3"
+     }
+    },
+    {
+     "id": "dk107-4",
+     "label": "Söz Varlığı 4",
+     "rect": [
+      5,
+      17.8,
+      92,
+      22.4
+     ],
+     "items": [
+      {
+       "type": "text",
+       "rect": [
+        19.3,
+        25.35,
+        13.2,
+        2.5
+       ],
+       "text": "Matematik",
+       "g": "25.9",
+       "id": "dk107-4-1"
+      },
+      {
+       "type": "text",
+       "rect": [
+        33.65,
+        25.35,
+        13.2,
+        2.5
+       ],
+       "text": "Türkçe",
+       "g": "40.25",
+       "id": "dk107-4-2"
+      },
+      {
+       "type": "text",
+       "rect": [
+        48.0,
+        25.35,
+        13.2,
+        2.5
+       ],
+       "text": "İngilizce",
+       "g": "54.6",
+       "id": "dk107-4-3"
+      },
+      {
+       "type": "text",
+       "rect": [
+        62.4,
+        25.35,
+        13.2,
+        2.5
+       ],
+       "text": "Tarih",
+       "g": "69.0",
+       "id": "dk107-4-4"
+      },
+      {
+       "type": "text",
+       "rect": [
+        76.9,
+        25.35,
+        13.2,
+        2.5
+       ],
+       "text": "Müzik",
+       "g": "83.5",
+       "id": "dk107-4-5"
+      },
+      {
+       "type": "text",
+       "rect": [
+        19.3,
+        28.1,
+        13.2,
+        2.5
+       ],
+       "text": "Türkçe",
+       "g": "25.9",
+       "id": "dk107-4-6"
+      },
+      {
+       "type": "text",
+       "rect": [
+        33.65,
+        28.1,
+        13.2,
+        2.5
+       ],
+       "text": "Matematik",
+       "g": "40.25",
+       "id": "dk107-4-7"
+      },
+      {
+       "type": "text",
+       "rect": [
+        48.0,
+        28.1,
+        13.2,
+        2.5
+       ],
+       "text": "Kırgızca",
+       "g": "54.6",
+       "id": "dk107-4-8"
+      },
+      {
+       "type": "text",
+       "rect": [
+        62.4,
+        28.1,
+        13.2,
+        2.5
+       ],
+       "text": "Beden Eğitimi",
+       "g": "69.0",
+       "id": "dk107-4-9"
+      },
+      {
+       "type": "text",
+       "rect": [
+        76.9,
+        28.1,
+        13.2,
+        2.5
+       ],
+       "text": "Resim",
+       "g": "83.5",
+       "id": "dk107-4-10"
+      },
+      {
+       "type": "text",
+       "rect": [
+        19.3,
+        30.85,
+        13.2,
+        2.5
+       ],
+       "text": "Kırgızca",
+       "g": "25.9",
+       "id": "dk107-4-11"
+      },
+      {
+       "type": "text",
+       "rect": [
+        33.65,
+        30.85,
+        13.2,
+        2.5
+       ],
+       "text": "Rusça",
+       "g": "40.25",
+       "id": "dk107-4-12"
+      },
+      {
+       "type": "text",
+       "rect": [
+        48.0,
+        30.85,
+        13.2,
+        2.5
+       ],
+       "text": "Matematik",
+       "g": "54.6",
+       "id": "dk107-4-13"
+      },
+      {
+       "type": "text",
+       "rect": [
+        62.4,
+        30.85,
+        13.2,
+        2.5
+       ],
+       "text": "Türkçe",
+       "g": "69.0",
+       "id": "dk107-4-14"
+      },
+      {
+       "type": "text",
+       "rect": [
+        76.9,
+        30.85,
+        13.2,
+        2.5
+       ],
+       "text": "Tarih",
+       "g": "83.5",
+       "id": "dk107-4-15"
+      },
+      {
+       "type": "text",
+       "rect": [
+        19.3,
+        33.5,
+        13.2,
+        2.5
+       ],
+       "text": "İngilizce",
+       "g": "25.9",
+       "id": "dk107-4-16"
+      },
+      {
+       "type": "text",
+       "rect": [
+        33.65,
+        33.5,
+        13.2,
+        2.5
+       ],
+       "text": "Kırgızca",
+       "g": "40.25",
+       "id": "dk107-4-17"
+      },
+      {
+       "type": "text",
+       "rect": [
+        48.0,
+        33.5,
+        13.2,
+        2.5
+       ],
+       "text": "Türkçe",
+       "g": "54.6",
+       "id": "dk107-4-18"
+      },
+      {
+       "type": "text",
+       "rect": [
+        62.4,
+        33.5,
+        13.2,
+        2.5
+       ],
+       "text": "Matematik",
+       "g": "69.0",
+       "id": "dk107-4-19"
+      },
+      {
+       "type": "text",
+       "rect": [
+        76.9,
+        33.5,
+        13.2,
+        2.5
+       ],
+       "text": "Bilişim",
+       "g": "83.5",
+       "id": "dk107-4-20"
+      },
+      {
+       "type": "text",
+       "rect": [
+        19.3,
+        36.2,
+        13.2,
+        2.5
+       ],
+       "text": "Tarih",
+       "g": "25.9",
+       "id": "dk107-4-21"
+      },
+      {
+       "type": "text",
+       "rect": [
+        33.65,
+        36.2,
+        13.2,
+        2.5
+       ],
+       "text": "İngilizce",
+       "g": "40.25",
+       "id": "dk107-4-22"
+      },
+      {
+       "type": "text",
+       "rect": [
+        48.0,
+        36.2,
+        13.2,
+        2.5
+       ],
+       "text": "Biyoloji",
+       "g": "54.6",
+       "id": "dk107-4-23"
+      },
+      {
+       "type": "text",
+       "rect": [
+        62.4,
+        36.2,
+        13.2,
+        2.5
+       ],
+       "text": "Rusça",
+       "g": "69.0",
+       "id": "dk107-4-24"
+      },
+      {
+       "type": "text",
+       "rect": [
+        76.9,
+        36.2,
+        13.2,
+        2.5
+       ],
+       "text": "Türkçe",
+       "g": "83.5",
+       "id": "dk107-4-25"
+      }
+     ]
+    },
+    {
+     "id": "dk107-s",
+     "label": "Şarkı Zamanı",
+     "rect": [
+      4,
+      52.4,
+      94,
+      43.8
+     ],
+     "items": [],
+     "audio": [
+      {
+       "code": "M.012",
+       "rect": [
+        33.87,
+        53.1,
+        7.65,
+        2.01
+       ],
+       "src": "audio/dk/M012.mp3"
+      },
+      {
+       "code": "M.013",
+       "rect": [
+        42.94,
+        53.1,
+        7.65,
+        2.01
+       ],
+       "src": "audio/dk/M013.mp3"
+      }
+     ]
+    }
+   ],
+   "links": [
+    {
+     "rect": [
+      29.0,
+      42.6,
+      38.0,
+      3.0
+     ],
+     "go": {
+      "book": "dbt",
+      "page": 59,
+      "act": "dbt59-1"
+     },
+     "label": "Dil Bilgisi ve Telaffuz Kitabı s.59",
+     "until": {
+      "act": "dbt61-5"
+     }
+    }
+   ]
+  },
+  "108": {
+   "img": "img/dk/108.jpg",
+   "activities": [
+    {
+     "id": "dk108-1",
+     "label": "Konuşma 1",
+     "rect": [
+      5,
+      16.8,
+      90,
+      27.0
+     ],
+     "items": []
+    },
+    {
+     "id": "dk108-2",
+     "label": "Konuşma 2",
+     "rect": [
+      4,
+      43.8,
+      92,
+      50.4
+     ],
+     "items": []
+    }
+   ],
+   "links": [
+    {
+     "rect": [
+      29.0,
+      6.2,
+      38.0,
+      3.0
+     ],
+     "go": {
+      "book": "dbt",
+      "page": 62,
+      "act": "dbt62-1"
+     },
+     "label": "Dil Bilgisi ve Telaffuz Kitabı s.62",
+     "until": {
+      "act": "dbt63-5b"
+     }
+    }
+   ]
+  },
+  "109": {
+   "img": "img/dk/109.jpg",
+   "activities": [
+    {
+     "id": "dk109-1",
+     "label": "Yazma 1",
+     "rect": [
+      5,
+      8.4,
+      92,
+      60.0
+     ],
+     "items": [
+      {
+       "type": "blank",
+       "line": [
+        57.7,
+        88.4,
+        61.96
+       ],
+       "text": "Saat 11.45'te derse girer.",
+       "g": "a",
+       "id": "dk109-1-1",
+       "room": [
+        57.22,
+        88.81
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        21.76,
+        88.17,
+        64.08
+       ],
+       "text": "Öğle saat 13.00'te öğle yemeği yer. Öğleden sonra saat 14.15'te",
+       "g": "a",
+       "id": "dk109-1-2",
+       "room": [
+        21.19,
+        88.87
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        21.76,
+        88.17,
+        66.2
+       ],
+       "text": "kütüphanede ders çalışır. Kütüphaneden sonra saat 17.00'de eve gider.",
+       "g": "a",
+       "id": "dk109-1-3",
+       "room": [
+        21.19,
+        88.87
+       ]
+      }
+     ]
+    },
+    {
+     "id": "dk109-2",
+     "label": "Yazma 2",
+     "rect": [
+      5,
+      69.0,
+      92,
+      25.0
+     ],
+     "items": [
+      {
+       "type": "blank",
+       "line": [
+        39.49,
+        91.09,
+        73.49
+       ],
+       "text": "Ben uzayda saat 08.00'de kalkarım.",
+       "g": "a",
+       "id": "dk109-2-1",
+       "room": [
+        25.49,
+        96.7
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        39.49,
+        91.09,
+        75.6
+       ],
+       "text": "Önce pencereden Dünya'ya bakarım.",
+       "g": "a",
+       "id": "dk109-2-2",
+       "room": [
+        25.49,
+        96.7
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        39.49,
+        91.09,
+        77.72
+       ],
+       "text": "Sonra İzo ile kahvaltı ederim.",
+       "g": "a",
+       "id": "dk109-2-3",
+       "room": [
+        31.7,
+        96.7
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        39.49,
+        91.09,
+        79.83
+       ],
+       "text": "Kahvaltıdan sonra uzay aracını temizleriz.",
+       "g": "a",
+       "id": "dk109-2-4",
+       "room": [
+        33.43,
+        96.7
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        39.49,
+        91.09,
+        81.95
+       ],
+       "text": "Öğleden sonra İzo ile spor yaparız.",
+       "g": "a",
+       "id": "dk109-2-5",
+       "room": [
+        36.0,
+        96.7
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        39.49,
+        91.09,
+        84.06
+       ],
+       "text": "Daha sonra birlikte oyun oynarız.",
+       "g": "a",
+       "id": "dk109-2-6",
+       "room": [
+        36.19,
+        96.7
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        39.49,
+        91.09,
+        86.18
+       ],
+       "text": "Akşam yıldızların fotoğrafını çekerim.",
+       "g": "a",
+       "id": "dk109-2-7",
+       "room": [
+        35.29,
+        96.7
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        39.49,
+        91.09,
+        88.29
+       ],
+       "text": "Gece saat 22.00'de uyurum.",
+       "g": "a",
+       "id": "dk109-2-8",
+       "room": [
+        32.79,
+        96.7
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "110": {
+   "img": "img/dk/110.jpg",
+   "activities": [
+    {
+     "id": "dk110-1",
+     "label": "1. etkinlik",
+     "rect": [
+      4,
+      16.6,
+      92,
+      30.8
+     ],
+     "items": [],
+     "audio": [
+      {
+       "code": "S.067",
+       "rect": [
+        31.03,
+        17.39,
+        7.37,
+        2.01
+       ],
+       "src": "audio/dk/S067.mp3"
+      },
+      {
+       "code": "S.068",
+       "rect": [
+        80.53,
+        17.39,
+        7.42,
+        2.01
+       ],
+       "src": "audio/dk/S068.mp3"
+      }
+     ]
+    },
+    {
+     "id": "dk110-2",
+     "label": "2. etkinlik",
+     "rect": [
+      4,
+      47.4,
+      92,
+      48.0
+     ],
+     "items": [
+      {
+       "type": "uline",
+       "from": [
+        50.41,
+        58.21
+       ],
+       "to": [
+        55.24,
+        58.21
+       ],
+       "g": "Hasan",
+       "id": "dk110-2-1"
+      },
+      {
+       "type": "uline",
+       "from": [
+        55.82,
+        58.21
+       ],
+       "to": [
+        64.29,
+        58.21
+       ],
+       "g": "Hasan",
+       "id": "dk110-2-2"
+      },
+      {
+       "type": "uline",
+       "from": [
+        68.65,
+        60.32
+       ],
+       "to": [
+        72.94,
+        60.32
+       ],
+       "g": "Hasan",
+       "id": "dk110-2-3"
+      },
+      {
+       "type": "uline",
+       "from": [
+        73.72,
+        60.32
+       ],
+       "to": [
+        80.25,
+        60.32
+       ],
+       "g": "Hasan",
+       "id": "dk110-2-4"
+      },
+      {
+       "type": "uline",
+       "from": [
+        32.75,
+        62.44
+       ],
+       "to": [
+        37.88,
+        62.44
+       ],
+       "g": "Hasan",
+       "id": "dk110-2-5"
+      },
+      {
+       "type": "uline",
+       "from": [
+        41.37,
+        62.44
+       ],
+       "to": [
+        49.86,
+        62.44
+       ],
+       "g": "Hasan",
+       "id": "dk110-2-6"
+      },
+      {
+       "type": "uline",
+       "from": [
+        50.61,
+        62.44
+       ],
+       "to": [
+        57.14,
+        62.44
+       ],
+       "g": "Hasan",
+       "id": "dk110-2-7"
+      },
+      {
+       "type": "uline",
+       "from": [
+        58.82,
+        62.44
+       ],
+       "to": [
+        64.99,
+        62.44
+       ],
+       "g": "Hasan",
+       "id": "dk110-2-8"
+      },
+      {
+       "type": "uline",
+       "from": [
+        68.65,
+        62.44
+       ],
+       "to": [
+        74.52,
+        62.44
+       ],
+       "g": "Hasan",
+       "id": "dk110-2-9"
+      },
+      {
+       "type": "uline",
+       "from": [
+        49.78,
+        68.12
+       ],
+       "to": [
+        56.61,
+        68.12
+       ],
+       "g": "Beşir",
+       "id": "dk110-2-10"
+      },
+      {
+       "type": "uline",
+       "from": [
+        58.69,
+        68.12
+       ],
+       "to": [
+        62.86,
+        68.12
+       ],
+       "g": "Beşir",
+       "id": "dk110-2-11"
+      },
+      {
+       "type": "uline",
+       "from": [
+        63.96,
+        68.12
+       ],
+       "to": [
+        70.53,
+        68.12
+       ],
+       "g": "Beşir",
+       "id": "dk110-2-12"
+      },
+      {
+       "type": "uline",
+       "from": [
+        74.72,
+        68.12
+       ],
+       "to": [
+        81.18,
+        68.12
+       ],
+       "g": "Beşir",
+       "id": "dk110-2-13"
+      },
+      {
+       "type": "uline",
+       "from": [
+        19.0,
+        70.24
+       ],
+       "to": [
+        27.47,
+        70.24
+       ],
+       "g": "Beşir",
+       "id": "dk110-2-14"
+      },
+      {
+       "type": "uline",
+       "from": [
+        54.68,
+        72.35
+       ],
+       "to": [
+        61.01,
+        72.35
+       ],
+       "g": "Beşir",
+       "id": "dk110-2-15"
+      },
+      {
+       "type": "uline",
+       "from": [
+        29.42,
+        74.47
+       ],
+       "to": [
+        35.88,
+        74.47
+       ],
+       "g": "Beşir",
+       "id": "dk110-2-16"
+      },
+      {
+       "type": "uline",
+       "from": [
+        37.05,
+        74.47
+       ],
+       "to": [
+        43.58,
+        74.47
+       ],
+       "g": "Beşir",
+       "id": "dk110-2-17"
+      },
+      {
+       "type": "uline",
+       "from": [
+        61.44,
+        78.03
+       ],
+       "to": [
+        66.64,
+        78.03
+       ],
+       "g": "Gonca",
+       "id": "dk110-2-18"
+      },
+      {
+       "type": "uline",
+       "from": [
+        67.5,
+        78.03
+       ],
+       "to": [
+        75.37,
+        78.03
+       ],
+       "g": "Gonca",
+       "id": "dk110-2-19"
+      },
+      {
+       "type": "uline",
+       "from": [
+        77.1,
+        78.03
+       ],
+       "to": [
+        81.17,
+        78.03
+       ],
+       "g": "Gonca",
+       "id": "dk110-2-20"
+      },
+      {
+       "type": "uline",
+       "from": [
+        19.0,
+        80.15
+       ],
+       "to": [
+        27.46,
+        80.15
+       ],
+       "g": "Gonca",
+       "id": "dk110-2-21"
+      },
+      {
+       "type": "uline",
+       "from": [
+        30.7,
+        80.15
+       ],
+       "to": [
+        34.87,
+        80.15
+       ],
+       "g": "Gonca",
+       "id": "dk110-2-22"
+      },
+      {
+       "type": "uline",
+       "from": [
+        35.5,
+        80.15
+       ],
+       "to": [
+        41.27,
+        80.15
+       ],
+       "g": "Gonca",
+       "id": "dk110-2-23"
+      },
+      {
+       "type": "uline",
+       "from": [
+        19.0,
+        84.38
+       ],
+       "to": [
+        25.32,
+        84.38
+       ],
+       "g": "Gonca",
+       "id": "dk110-2-24"
+      },
+      {
+       "type": "uline",
+       "from": [
+        26.18,
+        84.38
+       ],
+       "to": [
+        32.36,
+        84.38
+       ],
+       "g": "Gonca",
+       "id": "dk110-2-25"
+      },
+      {
+       "type": "uline",
+       "from": [
+        33.99,
+        84.38
+       ],
+       "to": [
+        38.48,
+        84.38
+       ],
+       "g": "Gonca",
+       "id": "dk110-2-26"
+      },
+      {
+       "type": "uline",
+       "from": [
+        39.34,
+        84.38
+       ],
+       "to": [
+        44.26,
+        84.38
+       ],
+       "g": "Gonca",
+       "id": "dk110-2-27"
+      },
+      {
+       "type": "uline",
+       "from": [
+        52.74,
+        87.95
+       ],
+       "to": [
+        59.88,
+        87.95
+       ],
+       "g": "Ali",
+       "id": "dk110-2-28"
+      },
+      {
+       "type": "uline",
+       "from": [
+        74.24,
+        87.95
+       ],
+       "to": [
+        81.18,
+        87.95
+       ],
+       "g": "Ali",
+       "id": "dk110-2-29"
+      },
+      {
+       "type": "uline",
+       "from": [
+        37.99,
+        90.06
+       ],
+       "to": [
+        49.25,
+        90.06
+       ],
+       "g": "Ali",
+       "id": "dk110-2-30"
+      },
+      {
+       "type": "uline",
+       "from": [
+        50.39,
+        90.06
+       ],
+       "to": [
+        56.64,
+        90.06
+       ],
+       "g": "Ali",
+       "id": "dk110-2-31"
+      },
+      {
+       "type": "uline",
+       "from": [
+        74.03,
+        92.18
+       ],
+       "to": [
+        81.17,
+        92.18
+       ],
+       "g": "Ali",
+       "id": "dk110-2-32"
+      },
+      {
+       "type": "uline",
+       "from": [
+        22.05,
+        94.3
+       ],
+       "to": [
+        30.52,
+        94.3
+       ],
+       "g": "Ali",
+       "id": "dk110-2-33"
+      }
+     ],
+     "audio": [
+      {
+       "code": "S.069",
+       "rect": [
+        59.06,
+        48.01,
+        7.4,
+        2.01
+       ],
+       "src": "audio/dk/S069.mp3"
+      }
+     ]
+    }
+   ]
+  },
+  "111": {
+   "img": "img/dk/111.jpg",
+   "activities": [
+    {
+     "id": "dk111-3",
+     "label": "3. etkinlik",
+     "rect": [
+      5,
+      2.6,
+      92,
+      27.4
+     ],
+     "items": [
+      {
+       "type": "check",
+       "at": [
+        90.25,
+        11.9
+       ],
+       "id": "dk111-3-1"
+      },
+      {
+       "type": "check",
+       "at": [
+        69.75,
+        15.8
+       ],
+       "id": "dk111-3-2"
+      },
+      {
+       "type": "check",
+       "at": [
+        69.75,
+        19.7
+       ],
+       "id": "dk111-3-3"
+      },
+      {
+       "type": "check",
+       "at": [
+        90.25,
+        23.6
+       ],
+       "id": "dk111-3-4"
+      },
+      {
+       "type": "check",
+       "at": [
+        90.25,
+        27.5
+       ],
+       "id": "dk111-3-5"
+      }
+     ]
+    },
+    {
+     "id": "dk111-4",
+     "label": "4. etkinlik",
+     "rect": [
+      5,
+      30.0,
+      92,
+      20.0
+     ],
+     "items": [
+      {
+       "type": "line",
+       "from": [
+        23.4,
+        39.4
+       ],
+       "to": [
+        34.8,
+        39.4
+       ],
+       "g": "2",
+       "id": "dk111-4-1"
+      },
+      {
+       "type": "line",
+       "from": [
+        56.4,
+        39.4
+       ],
+       "to": [
+        65.7,
+        43.4
+       ],
+       "g": "2",
+       "id": "dk111-4-2"
+      },
+      {
+       "type": "line",
+       "from": [
+        23.4,
+        43.4
+       ],
+       "to": [
+        34.8,
+        35.4
+       ],
+       "g": "3",
+       "id": "dk111-4-3"
+      },
+      {
+       "type": "line",
+       "from": [
+        56.4,
+        35.4
+       ],
+       "to": [
+        65.7,
+        47.4
+       ],
+       "g": "3",
+       "id": "dk111-4-4"
+      },
+      {
+       "type": "line",
+       "from": [
+        23.4,
+        47.4
+       ],
+       "to": [
+        34.8,
+        47.4
+       ],
+       "g": "4",
+       "id": "dk111-4-5"
+      },
+      {
+       "type": "line",
+       "from": [
+        56.4,
+        47.4
+       ],
+       "to": [
+        65.7,
+        39.4
+       ],
+       "g": "4",
+       "id": "dk111-4-6"
+      }
+     ]
+    },
+    {
+     "id": "dk111-5a",
+     "label": "5. etkinlik (a)",
+     "rect": [
+      5,
+      50.2,
+      92,
+      44.6
+     ],
+     "items": [
+      {
+       "type": "blank",
+       "line": [
+        8.56,
+        25.16,
+        76.12
+       ],
+       "text": "Futbol oynar.",
+       "g": "1",
+       "id": "dk111-5a-1",
+       "room": [
+        7.99,
+        25.86
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        8.56,
+        25.16,
+        78.23
+       ],
+       "text": "Basketbol oynar.",
+       "g": "1",
+       "id": "dk111-5a-2",
+       "room": [
+        7.99,
+        25.86
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        30.32,
+        46.92,
+        73.99
+       ],
+       "text": "Yüzer.",
+       "g": "2",
+       "id": "dk111-5a-3",
+       "room": [
+        30.04,
+        47.91
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        30.32,
+        46.92,
+        76.11
+       ],
+       "text": "Balık tutar.",
+       "g": "2",
+       "id": "dk111-5a-4",
+       "room": [
+        30.04,
+        47.91
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        30.32,
+        46.92,
+        78.22
+       ],
+       "text": "Satranç oynar.",
+       "g": "2",
+       "id": "dk111-5a-5",
+       "room": [
+        30.04,
+        47.91
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        52.79,
+        69.39,
+        74.05
+       ],
+       "text": "Müzik dinler.",
+       "g": "3",
+       "id": "dk111-5a-6",
+       "room": [
+        52.09,
+        70.03
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        52.79,
+        69.39,
+        76.17
+       ],
+       "text": "Şarkı söyler.",
+       "g": "3",
+       "id": "dk111-5a-7",
+       "room": [
+        52.09,
+        70.03
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        52.79,
+        69.39,
+        78.28
+       ],
+       "text": "Dans eder.",
+       "g": "3",
+       "id": "dk111-5a-8",
+       "room": [
+        52.09,
+        70.03
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        74.64,
+        91.24,
+        74.05
+       ],
+       "text": "Gezer.",
+       "g": "4",
+       "id": "dk111-5a-9",
+       "room": [
+        74.14,
+        92.08
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        74.64,
+        91.24,
+        76.16
+       ],
+       "text": "Fotoğraf çeker.",
+       "g": "4",
+       "id": "dk111-5a-10",
+       "room": [
+        74.14,
+        92.08
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        74.64,
+        91.24,
+        78.28
+       ],
+       "text": "Köpeğiyle oynar.",
+       "g": "4",
+       "id": "dk111-5a-11",
+       "room": [
+        74.14,
+        92.08
+       ]
+      }
+     ],
+     "parts": [
+      {
+       "page": 111,
+       "r": [
+        5,
+        50.2,
+        92,
+        14.4
+       ]
+      },
+      {
+       "page": 111,
+       "r": [
+        5,
+        64.4,
+        92,
+        20.6
+       ]
+      },
+      {
+       "page": 111,
+       "r": [
+        5,
+        85.0,
+        92,
+        10.0
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "112": {
+   "img": "img/dk/112.jpg",
+   "activities": [
+    {
+     "id": "dk112-5b",
+     "label": "5. etkinlik (b)",
+     "rect": [
+      5,
+      5.4,
+      90,
+      27.2
+     ],
+     "items": [
+      {
+       "type": "blank",
+       "line": [
+        19.66,
+        44.49,
+        11.66
+       ],
+       "text": "Hasan hafta içi parkta oyun oynar",
+       "g": "1",
+       "id": "dk112-5b-1",
+       "room": [
+        19.33,
+        46.95
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        19.66,
+        44.49,
+        13.78
+       ],
+       "text": "Hafta sonu futbol oynar",
+       "g": "1",
+       "id": "dk112-5b-2",
+       "room": [
+        19.14,
+        47.14
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        19.66,
+        44.49,
+        15.89
+       ],
+       "text": "Hafta sonu basketbol oynar",
+       "g": "1",
+       "id": "dk112-5b-3",
+       "room": [
+        19.14,
+        47.14
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        19.66,
+        44.49,
+        18.01
+       ],
+       "text": "Hafta sonu bisiklet sürer",
+       "g": "1",
+       "id": "dk112-5b-4",
+       "room": [
+        19.14,
+        47.14
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        62.79,
+        87.61,
+        11.76
+       ],
+       "text": "Gonca okuldan sonra müzik dinler",
+       "g": "2",
+       "id": "dk112-5b-5",
+       "room": [
+        62.41,
+        90.09
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        62.79,
+        87.61,
+        13.88
+       ],
+       "text": "Her salı müzik kulübüne gider",
+       "g": "2",
+       "id": "dk112-5b-6",
+       "room": [
+        62.28,
+        90.28
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        62.79,
+        87.61,
+        15.99
+       ],
+       "text": "Arkadaşlarıyla şarkı söyler",
+       "g": "2",
+       "id": "dk112-5b-7",
+       "room": [
+        62.28,
+        90.28
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        62.79,
+        87.61,
+        18.11
+       ],
+       "text": "Arkadaşlarıyla dans eder",
+       "g": "2",
+       "id": "dk112-5b-8",
+       "room": [
+        62.28,
+        90.28
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        20.09,
+        43.6,
+        28.48
+       ],
+       "text": "Her pazar havuzda yüzer",
+       "g": "3",
+       "id": "dk112-5b-9",
+       "room": [
+        19.14,
+        47.14
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        20.09,
+        43.6,
+        30.6
+       ],
+       "text": "Evde satranç oynar",
+       "g": "3",
+       "id": "dk112-5b-10",
+       "room": [
+        19.14,
+        47.14
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        62.79,
+        87.61,
+        24.3
+       ],
+       "text": "Ali hafta sonu yeni yerler gezer",
+       "g": "4",
+       "id": "dk112-5b-11",
+       "room": [
+        62.47,
+        90.09
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        62.79,
+        87.61,
+        26.42
+       ],
+       "text": "Fotoğraf çeker",
+       "g": "4",
+       "id": "dk112-5b-12",
+       "room": [
+        62.28,
+        90.28
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        62.79,
+        87.61,
+        28.53
+       ],
+       "text": "Fotoğraflardan albüm yapar",
+       "g": "4",
+       "id": "dk112-5b-13",
+       "room": [
+        62.28,
+        90.28
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        62.79,
+        87.61,
+        30.64
+       ],
+       "text": "Köpeğiyle oynar",
+       "g": "4",
+       "id": "dk112-5b-14",
+       "room": [
+        62.28,
+        90.28
+       ]
+      }
+     ]
+    },
+    {
+     "id": "dk112-6",
+     "label": "6. etkinlik",
+     "rect": [
+      5,
+      42.6,
+      90,
+      18.4
+     ],
+     "items": [
+      {
+       "type": "blank",
+       "line": [
+        13.14,
+        88.01,
+        51.74
+       ],
+       "text": "Hafta içi okuldan sonra ders çalışırım ve kitap okurum.",
+       "g": "a",
+       "id": "dk112-6-1",
+       "room": [
+        7.73,
+        92.53
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        13.14,
+        88.78,
+        54.26
+       ],
+       "text": "Akşam ailemle yemek yerim. Sonra televizyon izlerim.",
+       "g": "a",
+       "id": "dk112-6-2",
+       "room": [
+        7.73,
+        92.53
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        13.14,
+        88.46,
+        56.78
+       ],
+       "text": "Hafta sonu arkadaşlarımla futbol oynarım.",
+       "g": "a",
+       "id": "dk112-6-3",
+       "room": [
+        7.73,
+        92.53
+       ]
+      }
+     ]
+    },
+    {
+     "id": "dk112-1",
+     "label": "Söz Varlığı 1 ve 2",
+     "rect": [
+      5,
+      73.0,
+      90,
+      19.0
+     ],
+     "items": [],
+     "audio": [
+      {
+       "code": "S.070",
+       "rect": [
+        28.64,
+        74.27,
+        7.38,
+        2.01
+       ],
+       "src": "audio/dk/S070.mp3"
+      },
+      {
+       "code": "S.071",
+       "rect": [
+        75.58,
+        74.27,
+        7.37,
+        2.01
+       ],
+       "src": "audio/dk/S071.mp3"
+      }
+     ]
+    }
+   ]
+  },
+  "113": {
+   "img": "img/dk/113.jpg",
+   "activities": [
+    {
+     "id": "dk113-4",
+     "label": "Söz Varlığı 4",
+     "rect": [
+      5,
+      5.0,
+      92,
+      31.4
+     ],
+     "items": [
+      {
+       "type": "text",
+       "rect": [
+        43.25,
+        18.2,
+        4,
+        3.2
+       ],
+       "text": "E",
+       "g": "çek",
+       "id": "dk113-4-1"
+      },
+      {
+       "type": "text",
+       "rect": [
+        43.25,
+        21.68,
+        4,
+        3.2
+       ],
+       "text": "K",
+       "g": "çek",
+       "id": "dk113-4-2"
+      },
+      {
+       "type": "text",
+       "rect": [
+        43.25,
+        25.16,
+        4,
+        3.2
+       ],
+       "text": "M",
+       "g": "çek",
+       "id": "dk113-4-3"
+      },
+      {
+       "type": "text",
+       "rect": [
+        43.25,
+        28.64,
+        4,
+        3.2
+       ],
+       "text": "E",
+       "g": "çek",
+       "id": "dk113-4-4"
+      },
+      {
+       "type": "text",
+       "rect": [
+        43.25,
+        32.12,
+        4,
+        3.2
+       ],
+       "text": "K",
+       "g": "çek",
+       "id": "dk113-4-5"
+      },
+      {
+       "type": "text",
+       "rect": [
+        61.1,
+        18.2,
+        4,
+        3.2
+       ],
+       "text": "T",
+       "g": "et",
+       "id": "dk113-4-6"
+      },
+      {
+       "type": "text",
+       "rect": [
+        61.1,
+        21.68,
+        4,
+        3.2
+       ],
+       "text": "M",
+       "g": "et",
+       "id": "dk113-4-7"
+      },
+      {
+       "type": "text",
+       "rect": [
+        61.1,
+        25.16,
+        4,
+        3.2
+       ],
+       "text": "E",
+       "g": "et",
+       "id": "dk113-4-8"
+      },
+      {
+       "type": "text",
+       "rect": [
+        61.1,
+        28.64,
+        4,
+        3.2
+       ],
+       "text": "K",
+       "g": "et",
+       "id": "dk113-4-9"
+      },
+      {
+       "type": "text",
+       "rect": [
+        20.9,
+        21.7,
+        4,
+        3.2
+       ],
+       "text": "K",
+       "g": "koş",
+       "id": "dk113-4-10"
+      },
+      {
+       "type": "text",
+       "rect": [
+        25.37,
+        21.7,
+        4,
+        3.2
+       ],
+       "text": "O",
+       "g": "koş",
+       "id": "dk113-4-11"
+      },
+      {
+       "type": "text",
+       "rect": [
+        29.84,
+        21.7,
+        4,
+        3.2
+       ],
+       "text": "Ş",
+       "g": "koş",
+       "id": "dk113-4-12"
+      },
+      {
+       "type": "text",
+       "rect": [
+        34.31,
+        21.7,
+        4,
+        3.2
+       ],
+       "text": "M",
+       "g": "koş",
+       "id": "dk113-4-13"
+      },
+      {
+       "type": "text",
+       "rect": [
+        38.78,
+        21.7,
+        4,
+        3.2
+       ],
+       "text": "A",
+       "g": "koş",
+       "id": "dk113-4-14"
+      },
+      {
+       "type": "text",
+       "rect": [
+        29.85,
+        25.15,
+        4,
+        3.2
+       ],
+       "text": "T",
+       "g": "tut",
+       "id": "dk113-4-15"
+      },
+      {
+       "type": "text",
+       "rect": [
+        34.32,
+        25.15,
+        4,
+        3.2
+       ],
+       "text": "U",
+       "g": "tut",
+       "id": "dk113-4-16"
+      },
+      {
+       "type": "text",
+       "rect": [
+        38.79,
+        25.15,
+        4,
+        3.2
+       ],
+       "text": "T",
+       "g": "tut",
+       "id": "dk113-4-17"
+      },
+      {
+       "type": "text",
+       "rect": [
+        47.73,
+        25.15,
+        4,
+        3.2
+       ],
+       "text": "A",
+       "g": "tut",
+       "id": "dk113-4-18"
+      },
+      {
+       "type": "text",
+       "rect": [
+        52.2,
+        25.15,
+        4,
+        3.2
+       ],
+       "text": "K",
+       "g": "tut",
+       "id": "dk113-4-19"
+      },
+      {
+       "type": "text",
+       "rect": [
+        20.9,
+        32.1,
+        4,
+        3.2
+       ],
+       "text": "B",
+       "g": "bin",
+       "id": "dk113-4-20"
+      },
+      {
+       "type": "text",
+       "rect": [
+        25.37,
+        32.1,
+        4,
+        3.2
+       ],
+       "text": "İ",
+       "g": "bin",
+       "id": "dk113-4-21"
+      },
+      {
+       "type": "text",
+       "rect": [
+        29.84,
+        32.1,
+        4,
+        3.2
+       ],
+       "text": "N",
+       "g": "bin",
+       "id": "dk113-4-22"
+      },
+      {
+       "type": "text",
+       "rect": [
+        34.31,
+        32.1,
+        4,
+        3.2
+       ],
+       "text": "M",
+       "g": "bin",
+       "id": "dk113-4-23"
+      },
+      {
+       "type": "text",
+       "rect": [
+        38.78,
+        32.1,
+        4,
+        3.2
+       ],
+       "text": "E",
+       "g": "bin",
+       "id": "dk113-4-24"
+      },
+      {
+       "type": "text",
+       "rect": [
+        78.25,
+        27.3,
+        4,
+        2.6
+       ],
+       "text": "M",
+       "g": "h",
+       "id": "dk113-4-25"
+      },
+      {
+       "type": "blank",
+       "line": [
+        74.2,
+        91.6,
+        31.75
+       ],
+       "text": "Müzik dinlemek",
+       "g": "h",
+       "id": "dk113-4-26"
+      }
+     ]
+    },
+    {
+     "id": "dk113-5",
+     "label": "Söz Varlığı 5",
+     "rect": [
+      5,
+      38.8,
+      92,
+      26.6
+     ],
+     "items": [
+      {
+       "type": "blank",
+       "line": [
+        61.41,
+        71.73,
+        54.61
+       ],
+       "text": "oyun oynamak",
+       "g": "1",
+       "id": "dk113-5-1",
+       "room": [
+        60.87,
+        72.93
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        73.43,
+        83.75,
+        54.62
+       ],
+       "text": "resim çizmek",
+       "g": "1",
+       "id": "dk113-5-2",
+       "room": [
+        72.23,
+        91.44
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        18.9,
+        29.22,
+        56.72
+       ],
+       "text": "yüzmek",
+       "g": "1",
+       "id": "dk113-5-3",
+       "room": [
+        18.37,
+        30.92
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        65.76,
+        76.08,
+        58.84
+       ],
+       "text": "resim",
+       "id": "dk113-5-4",
+       "room": [
+        65.17,
+        76.69
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        36.47,
+        49.04,
+        60.95
+       ],
+       "text": "16.00'da",
+       "id": "dk113-5-5",
+       "room": [
+        35.93,
+        49.64
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        16.15,
+        26.03,
+        63.07
+       ],
+       "text": "kitap okurum",
+       "id": "dk113-5-6",
+       "room": [
+        6.64,
+        28.1
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        44.51,
+        54.83,
+        63.07
+       ],
+       "text": "yüzme",
+       "id": "dk113-5-7",
+       "room": [
+        43.82,
+        55.54
+       ]
+      }
+     ]
+    },
+    {
+     "id": "dk113-6",
+     "label": "Söz Varlığı 6",
+     "rect": [
+      5,
+      67.4,
+      92,
+      17.0
+     ],
+     "items": [
+      {
+       "type": "blank",
+       "line": [
+        22.82,
+        85.16,
+        73.39
+       ],
+       "text": "Timur'un hobileri futbol oynamak ve kitap okumak.",
+       "g": "1",
+       "id": "dk113-6-1",
+       "room": [
+        22.47,
+        87.46
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        22.82,
+        84.33,
+        75.51
+       ],
+       "text": "O, her cumartesi futbol oynar",
+       "g": "1",
+       "id": "dk113-6-2",
+       "room": [
+        22.34,
+        87.66
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        22.82,
+        85.16,
+        79.89
+       ],
+       "text": "Nurlan'ın hobileri yüzmek ve satranç oynamak.",
+       "g": "2",
+       "id": "dk113-6-3",
+       "room": [
+        22.54,
+        87.46
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        22.82,
+        84.33,
+        82.0
+       ],
+       "text": "O, her pazar havuza gider",
+       "g": "2",
+       "id": "dk113-6-4",
+       "room": [
+        22.34,
+        87.66
+       ]
+      }
+     ]
+    }
+   ],
+   "links": [
+    {
+     "rect": [
+      28.6,
+      90.0,
+      38.0,
+      3.0
+     ],
+     "go": {
+      "book": "dbt",
+      "page": 64,
+      "act": "dbt64-1"
+     },
+     "label": "Dil Bilgisi ve Telaffuz Kitabı s.64",
+     "until": {
+      "act": "dbt68-9"
+     }
+    }
+   ]
+  },
+  "114": {
+   "img": "img/dk/114.jpg",
+   "activities": [
+    {
+     "id": "dk114-1",
+     "label": "Dinleme 1 ve 2",
+     "rect": [
+      5,
+      8.6,
+      90,
+      33.2
+     ],
+     "items": [],
+     "audio": [
+      {
+       "code": "S.072",
+       "rect": [
+        28.64,
+        9.43,
+        7.39,
+        2.01
+       ]
+      },
+      {
+       "code": "S.073",
+       "rect": [
+        78.45,
+        9.43,
+        7.39,
+        2.01
+       ]
+      }
+     ]
+    },
+    {
+     "id": "dk114-3",
+     "label": "Dinleme 3",
+     "rect": [
+      5,
+      42.2,
+      90,
+      49.8
+     ],
+     "items": [
+      {
+       "type": "blank",
+       "line": [
+        29.36,
+        44.55,
+        82.66
+       ],
+       "text": "beslerim",
+       "id": "dk114-3-1",
+       "room": [
+        29.08,
+        52.21
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        27.33,
+        43.01,
+        86.39
+       ],
+       "text": "okurum",
+       "id": "dk114-3-2",
+       "room": [
+        27.09,
+        52.21
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        30.74,
+        43.81,
+        90.11
+       ],
+       "text": "piknik yaparım",
+       "id": "dk114-3-3",
+       "room": [
+        26.19,
+        52.21
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        56.44,
+        88.14,
+        78.88
+       ],
+       "text": "Her sabah kahvaltı ederim",
+       "id": "dk114-3-4",
+       "room": [
+        54.27,
+        94.7
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        56.44,
+        88.14,
+        82.66
+       ],
+       "text": "Tenis raketiyle tenis oynarım",
+       "id": "dk114-3-5",
+       "room": [
+        54.27,
+        94.7
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        56.44,
+        88.14,
+        86.39
+       ],
+       "text": "Akşam televizyon izlerim",
+       "id": "dk114-3-6",
+       "room": [
+        54.14,
+        94.7
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        56.44,
+        83.87,
+        90.11
+       ],
+       "text": "Boya kalemleriyle resim çizerim",
+       "id": "dk114-3-7",
+       "room": [
+        54.2,
+        94.7
+       ]
+      }
+     ],
+     "parts": [
+      {
+       "page": 114,
+       "r": [
+        5,
+        42.2,
+        90,
+        33.0
+       ]
+      },
+      {
+       "page": 114,
+       "r": [
+        5,
+        76.0,
+        90,
+        16.0
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "115": {
+   "img": "img/dk/115.jpg",
+   "activities": [
+    {
+     "id": "dk115-4",
+     "label": "Dinleme 4",
+     "rect": [
+      5,
+      2.6,
+      92,
+      64.6
+     ],
+     "items": [
+      {
+       "type": "blank",
+       "line": [
+        68.27,
+        83.53,
+        28.78
+       ],
+       "text": "beslerim",
+       "id": "dk115-4-1",
+       "room": [
+        67.86,
+        84.96
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        43.24,
+        56.7,
+        30.9
+       ],
+       "text": "balık",
+       "id": "dk115-4-2",
+       "room": [
+        42.28,
+        57.66
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        8.72,
+        20.38,
+        35.12
+       ],
+       "text": "meyve",
+       "id": "dk115-4-3",
+       "room": [
+        5.3,
+        20.99
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        43.91,
+        59.17,
+        40.06
+       ],
+       "text": "tenis oynamayı",
+       "id": "dk115-4-4"
+      },
+      {
+       "type": "blank",
+       "line": [
+        39.65,
+        55.79,
+        45.0
+       ],
+       "text": "pikniğe giderim",
+       "id": "dk115-4-5"
+      },
+      {
+       "type": "ellipse",
+       "rect": [
+        12.25,
+        59.8,
+        3.0,
+        2.6
+       ],
+       "id": "dk115-4-6"
+      }
+     ],
+     "audio": [
+      {
+       "code": "S.074",
+       "rect": [
+        62.17,
+        3.38,
+        7.32,
+        2.01
+       ],
+       "src": "audio/dk/S074.mp3"
+      }
+     ],
+     "parts": [
+      {
+       "page": 115,
+       "r": [
+        5,
+        2.6,
+        92,
+        44.4
+       ]
+      },
+      {
+       "page": 115,
+       "r": [
+        5,
+        46.8,
+        92,
+        20.4
+       ]
+      }
+     ]
+    },
+    {
+     "id": "dk115-5",
+     "label": "Dinleme 5",
+     "rect": [
+      4,
+      67.2,
+      94,
+      27.4
+     ],
+     "items": [
+      {
+       "type": "blank",
+       "line": [
+        61.06,
+        91.51,
+        76.92
+       ],
+       "text": "Nedim her sabah işe başlar.",
+       "id": "dk115-5-1",
+       "room": [
+        59.08,
+        95.41
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        61.06,
+        91.51,
+        80.9
+       ],
+       "text": "Nedim penguenleri ve gorilleri besler.",
+       "id": "dk115-5-2",
+       "room": [
+        59.08,
+        95.35
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        61.06,
+        91.51,
+        84.92
+       ],
+       "text": "Nedim işten çıkar.",
+       "id": "dk115-5-3",
+       "room": [
+        59.08,
+        95.35
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        61.06,
+        91.51,
+        88.95
+       ],
+       "text": "Nedim genellikle evde dinlenir.",
+       "id": "dk115-5-4",
+       "room": [
+        59.08,
+        95.41
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        61.06,
+        91.51,
+        92.98
+       ],
+       "text": "Nedim arkadaşlarıyla pikniğe gider.",
+       "id": "dk115-5-5",
+       "room": [
+        59.08,
+        95.41
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "116": {
+   "img": "img/dk/116.jpg",
+   "activities": [
+    {
+     "id": "dk116-6",
+     "label": "Dinleme 6",
+     "rect": [
+      5,
+      2.6,
+      91,
+      64.4
+     ],
+     "items": [
+      {
+       "type": "blank",
+       "line": [
+        17.91,
+        26.88,
+        21.08
+       ],
+       "text": "1, 5, 6, 7",
+       "id": "dk116-6-1",
+       "room": [
+        17.67,
+        27.85
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        48.33,
+        58.19,
+        20.82
+       ],
+       "text": "2",
+       "id": "dk116-6-2",
+       "room": [
+        48.33,
+        59.9
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        17.92,
+        45.1,
+        61.11
+       ],
+       "text": "piknik yapmayı sever",
+       "id": "dk116-6-3",
+       "room": [
+        15.49,
+        48.1
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        16.43,
+        45.29,
+        65.29
+       ],
+       "text": "meyve yemeyi sever",
+       "id": "dk116-6-4",
+       "room": [
+        16.26,
+        48.04
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        53.69,
+        88.98,
+        52.7
+       ],
+       "text": "Nedim tenis oynamayı sever",
+       "id": "dk116-6-5",
+       "room": [
+        51.58,
+        92.21
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        53.69,
+        88.98,
+        56.93
+       ],
+       "text": "Nedim resim yapmayı sever",
+       "id": "dk116-6-6",
+       "room": [
+        51.58,
+        92.21
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        53.69,
+        88.98,
+        61.11
+       ],
+       "text": "Nedim televizyon izlemeyi sever",
+       "id": "dk116-6-7",
+       "room": [
+        51.58,
+        92.21
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        53.69,
+        88.98,
+        65.29
+       ],
+       "text": "Goriller balık yemeyi sevmez",
+       "id": "dk116-6-8",
+       "room": [
+        51.58,
+        92.21
+       ]
+      }
+     ],
+     "parts": [
+      {
+       "page": 116,
+       "r": [
+        5,
+        2.6,
+        91,
+        47.4
+       ]
+      },
+      {
+       "page": 116,
+       "r": [
+        5,
+        50.0,
+        91,
+        17.0
+       ]
+      }
+     ]
+    },
+    {
+     "id": "dk116-7",
+     "label": "Dinleme 7",
+     "rect": [
+      5,
+      74.2,
+      90,
+      20.8
+     ],
+     "items": [
+      {
+       "type": "blank",
+       "line": [
+        58.68,
+        85.92,
+        84.77
+       ],
+       "text": "Pamuk",
+       "id": "dk116-7-1",
+       "room": [
+        58.37,
+        88.3
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        52.98,
+        86.44,
+        89.05
+       ],
+       "text": "havuç yemeyi sever",
+       "id": "dk116-7-2",
+       "room": [
+        52.28,
+        88.55
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        52.98,
+        86.44,
+        93.38
+       ],
+       "text": "et yemeyi sevmez",
+       "id": "dk116-7-3",
+       "room": [
+        52.28,
+        88.55
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "117": {
+   "img": "img/dk/117.jpg",
+   "activities": [
+    {
+     "id": "dk117-1",
+     "label": "Söz Varlığı 1",
+     "rect": [
+      5,
+      8.6,
+      92,
+      61.4
+     ],
+     "items": [
+      {
+       "type": "blank",
+       "line": [
+        34.85,
+        44.94,
+        55.46
+       ],
+       "text": "07.00'de kalkar",
+       "g": "1",
+       "id": "dk117-1-1",
+       "room": [
+        34.72,
+        48.04
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        8.11,
+        47.21,
+        57.58
+       ],
+       "text": "Selen hafta içi her gün kitap okur.",
+       "g": "1",
+       "id": "dk117-1-2",
+       "room": [
+        7.47,
+        48.04
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        66.57,
+        88.04,
+        53.35
+       ],
+       "text": "pikniğe gider",
+       "g": "2",
+       "id": "dk117-1-3",
+       "room": [
+        66.45,
+        91.44
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        52.18,
+        91.28,
+        55.47
+       ],
+       "text": "Selen her cumartesi balık tutar.",
+       "g": "2",
+       "id": "dk117-1-4",
+       "room": [
+        51.58,
+        92.08
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        52.18,
+        91.28,
+        57.58
+       ],
+       "text": "Selen hafta sonu bisiklet sürer.",
+       "g": "2",
+       "id": "dk117-1-5",
+       "room": [
+        51.58,
+        92.08
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        8.11,
+        47.21,
+        66.8
+       ],
+       "text": "Selen hafta içi balık tutmaz.",
+       "g": "3",
+       "id": "dk117-1-6",
+       "room": [
+        7.47,
+        48.04
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        8.11,
+        47.21,
+        68.91
+       ],
+       "text": "Selen hafta içi pikniğe gitmez.",
+       "g": "3",
+       "id": "dk117-1-7",
+       "room": [
+        7.47,
+        48.04
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        52.18,
+        91.28,
+        66.8
+       ],
+       "text": "Selen hafta sonu tenis oynamaz.",
+       "g": "4",
+       "id": "dk117-1-8",
+       "room": [
+        51.58,
+        92.08
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        52.18,
+        91.28,
+        68.91
+       ],
+       "text": "Selen hafta sonu yüzmez.",
+       "g": "4",
+       "id": "dk117-1-9",
+       "room": [
+        51.58,
+        92.08
+       ]
+      }
+     ],
+     "parts": [
+      {
+       "page": 117,
+       "r": [
+        5,
+        8.6,
+        92,
+        38.8
+       ]
+      },
+      {
+       "page": 117,
+       "r": [
+        5,
+        47.6,
+        92,
+        22.4
+       ]
+      }
+     ]
+    },
+    {
+     "id": "dk117-2",
+     "label": "Söz Varlığı 2",
+     "rect": [
+      5,
+      70.2,
+      92,
+      24.6
+     ],
+     "items": [
+      {
+       "type": "blank",
+       "line": [
+        8.12,
+        87.94,
+        86.44
+       ],
+       "text": "Öğleden sonra ablamla okuldan eve dönerim",
+       "id": "dk117-2-1",
+       "room": [
+        8.12,
+        91.63
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        8.12,
+        87.94,
+        93.59
+       ],
+       "text": "Asya her hafta sonu ailesiyle televizyon izler",
+       "id": "dk117-2-2",
+       "room": [
+        8.12,
+        91.69
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        8.55,
+        87.92,
+        9.15
+       ],
+       "text": "Okuldan sonra arkadaşlarımla basketbol oynarım",
+       "page": 118,
+       "id": "dk117-2-3",
+       "room": [
+        8.18,
+        91.63
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        8.12,
+        87.92,
+        16.6
+       ],
+       "text": "Pınar kahvaltıdan sonra önce dişlerini fırçalar, sonra okula gider",
+       "page": 118,
+       "id": "dk117-2-4",
+       "room": [
+        8.12,
+        91.57
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        8.12,
+        87.92,
+        24.1
+       ],
+       "text": "Amir arkadaşlarıyla satranç oynamayı sevmez",
+       "page": 118,
+       "id": "dk117-2-5",
+       "room": [
+        8.12,
+        91.63
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        8.12,
+        87.92,
+        31.65
+       ],
+       "text": "Amir okulda spor yapmayı sever",
+       "page": 118,
+       "id": "dk117-2-6",
+       "room": [
+        8.12,
+        91.63
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        8.12,
+        87.92,
+        39.1
+       ],
+       "text": "Nedim işten sonra önce eve gider, sonra evde dinlenir",
+       "page": 118,
+       "id": "dk117-2-7",
+       "room": [
+        8.12,
+        91.63
+       ]
+      }
+     ],
+     "tiles": [
+      [
+       5,
+       70.2,
+       92,
+       24.6
+      ],
+      {
+       "r": [
+        5,
+        3.2,
+        90,
+        37.4
+       ],
+       "page": 118
+      }
+     ],
+     "parts": [
+      {
+       "page": 117,
+       "r": [
+        5,
+        70.2,
+        92,
+        24.6
+       ]
+      },
+      {
+       "page": 118,
+       "r": [
+        5,
+        3.2,
+        90,
+        37.4
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "118": {
+   "img": "img/dk/118.jpg",
+   "activities": [
+    {
+     "id": "dk118-2",
+     "label": "Söz Varlığı 2",
+     "rect": [
+      5,
+      3.2,
+      90,
+      37.4
+     ],
+     "items": [],
+     "skip": true,
+     "alias": {
+      "page": 117,
+      "act": "dk117-2"
+     }
+    },
+    {
+     "id": "dk118-3",
+     "label": "Söz Varlığı 3",
+     "rect": [
+      5,
+      41.4,
+      91,
+      53.6
+     ],
+     "items": [
+      {
+       "type": "blank",
+       "line": [
+        30.6,
+        46.7,
+        52.8
+       ],
+       "text": "ders çalışmak,",
+       "g": "2",
+       "id": "dk118-3-1",
+       "room": [
+        29.97,
+        47.66
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        30.6,
+        46.7,
+        54.92
+       ],
+       "text": "müzik dinlemek",
+       "g": "2",
+       "id": "dk118-3-2",
+       "room": [
+        29.97,
+        47.66
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        53.0,
+        69.1,
+        52.8
+       ],
+       "text": "futbol oynamak,",
+       "g": "3",
+       "id": "dk118-3-3",
+       "room": [
+        52.41,
+        70.09
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        53.0,
+        69.1,
+        54.92
+       ],
+       "text": "kitap okumak",
+       "g": "3",
+       "id": "dk118-3-4",
+       "room": [
+        52.41,
+        70.09
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        75.4,
+        91.5,
+        52.8
+       ],
+       "text": "yüzmek,",
+       "g": "4",
+       "id": "dk118-3-5",
+       "room": [
+        74.78,
+        92.46
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        75.4,
+        91.5,
+        54.92
+       ],
+       "text": "resim yapmak",
+       "g": "4",
+       "id": "dk118-3-6",
+       "room": [
+        74.78,
+        92.46
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        21.1,
+        37.2,
+        64.79
+       ],
+       "text": "satranç oynamak,",
+       "g": "5",
+       "id": "dk118-3-7",
+       "room": [
+        20.49,
+        38.17
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        21.1,
+        37.2,
+        66.9
+       ],
+       "text": "televizyon izlemek",
+       "g": "5",
+       "id": "dk118-3-8",
+       "room": [
+        20.49,
+        38.17
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        43.5,
+        59.6,
+        64.79
+       ],
+       "text": "geç kalkmak,",
+       "g": "6",
+       "id": "dk118-3-9",
+       "room": [
+        42.86,
+        60.54
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        43.5,
+        59.6,
+        66.9
+       ],
+       "text": "gezmek",
+       "g": "6",
+       "id": "dk118-3-10",
+       "room": [
+        42.86,
+        60.54
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        65.9,
+        82.0,
+        64.79
+       ],
+       "text": "dinlenmek,",
+       "g": "7",
+       "id": "dk118-3-11",
+       "room": [
+        65.29,
+        82.98
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        65.9,
+        82.0,
+        66.9
+       ],
+       "text": "pikniğe gitmek",
+       "g": "7",
+       "id": "dk118-3-12",
+       "room": [
+        65.29,
+        82.98
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        8.11,
+        47.21,
+        80.14
+       ],
+       "text": "Ben hafta içi her gün okula giderim.",
+       "g": "a",
+       "id": "dk118-3-13",
+       "room": [
+        7.47,
+        48.04
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        8.11,
+        47.21,
+        82.26
+       ],
+       "text": "Ben her çarşamba futbol oynarım.",
+       "g": "a",
+       "id": "dk118-3-14",
+       "room": [
+        7.47,
+        48.04
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        65.2,
+        87.2,
+        78.02
+       ],
+       "text": "pikniğe giderim",
+       "g": "b",
+       "id": "dk118-3-15",
+       "room": [
+        64.97,
+        91.44
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        52.4,
+        90.9,
+        80.14
+       ],
+       "text": "Ben hafta sonu geç kalkarım.",
+       "g": "b",
+       "id": "dk118-3-16",
+       "room": [
+        51.51,
+        92.14
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        52.4,
+        90.9,
+        82.26
+       ],
+       "text": "Ben hafta sonu ailemle gezerim.",
+       "g": "b",
+       "id": "dk118-3-17",
+       "room": [
+        51.51,
+        92.14
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        8.11,
+        47.21,
+        89.36
+       ],
+       "text": "Ben hafta içi geç kalkmam.",
+       "g": "c",
+       "id": "dk118-3-18"
+      },
+      {
+       "type": "blank",
+       "line": [
+        8.11,
+        47.21,
+        91.47
+       ],
+       "text": "Ben hafta içi pikniğe gitmem.",
+       "g": "c",
+       "id": "dk118-3-19",
+       "room": [
+        7.47,
+        48.04
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        8.11,
+        47.21,
+        93.59
+       ],
+       "text": "Ben hafta içi balık tutmam.",
+       "g": "c",
+       "id": "dk118-3-20",
+       "room": [
+        7.47,
+        48.04
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        52.18,
+        91.28,
+        89.35
+       ],
+       "text": "Ben hafta sonu okula gitmem.",
+       "g": "d",
+       "id": "dk118-3-21"
+      },
+      {
+       "type": "blank",
+       "line": [
+        52.18,
+        91.28,
+        91.47
+       ],
+       "text": "Ben hafta sonu servise binmem.",
+       "g": "d",
+       "id": "dk118-3-22",
+       "room": [
+        51.51,
+        92.14
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        52.18,
+        91.28,
+        93.58
+       ],
+       "text": "Ben hafta sonu erken kalkmam.",
+       "g": "d",
+       "id": "dk118-3-23",
+       "room": [
+        51.51,
+        92.14
+       ]
+      }
+     ],
+     "parts": [
+      {
+       "page": 118,
+       "r": [
+        5,
+        41.4,
+        91,
+        29.2
+       ]
+      },
+      {
+       "page": 118,
+       "r": [
+        5,
+        71.8,
+        91,
+        23.0
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "119": {
+   "img": "img/dk/119.jpg",
+   "activities": [
+    {
+     "id": "dk119-s",
+     "label": "Şarkı Zamanı",
+     "rect": [
+      5,
+      14.0,
+      74,
+      32.0
+     ],
+     "items": [],
+     "audio": [
+      {
+       "code": "M.014",
+       "rect": [
+        32.29,
+        14.74,
+        7.64,
+        2.01
+       ],
+       "src": "audio/dk/M014.mp3"
+      }
+     ]
+    },
+    {
+     "id": "dk119-1a",
+     "label": "Konuşma 1 (a)",
+     "rect": [
+      5,
+      60.0,
+      94,
+      38.0
+     ],
+     "items": []
+    }
+   ],
+   "links": [
+    {
+     "rect": [
+      29.0,
+      4.6,
+      38.0,
+      3.0
+     ],
+     "go": {
+      "book": "dbt",
+      "page": 69,
+      "act": "dbt69-1"
+     },
+     "label": "Dil Bilgisi ve Telaffuz Kitabı s.69",
+     "until": {
+      "act": "dbt71-6"
+     }
+    },
+    {
+     "rect": [
+      29.4,
+      49.8,
+      38.0,
+      3.0
+     ],
+     "go": {
+      "book": "dbt",
+      "page": 72,
+      "act": "dbt72-1"
+     },
+     "label": "Dil Bilgisi ve Telaffuz Kitabı s.72",
+     "until": {
+      "act": "dbt73-5b"
+     }
+    }
+   ]
+  },
+  "120": {
+   "img": "img/dk/120.jpg",
+   "activities": [
+    {
+     "id": "dk120-1b",
+     "label": "Konuşma 1 (b)",
+     "rect": [
+      5,
+      2.6,
+      90,
+      33.4
+     ],
+     "items": [
+      {
+       "type": "blank",
+       "line": [
+        44.4,
+        56.0,
+        22.55
+       ],
+       "text": "Timur",
+       "id": "dk120-1b-1",
+       "room": [
+        42.09,
+        57.85
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        31.0,
+        42.5,
+        10.059999999999999
+       ],
+       "text": "kitap",
+       "g": "1",
+       "id": "dk120-1b-2",
+       "room": [
+        17.0,
+        60.0
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        31.0,
+        42.5,
+        12.36
+       ],
+       "text": "okurum",
+       "g": "1",
+       "id": "dk120-1b-3",
+       "room": [
+        17.0,
+        60.0
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        60.5,
+        72.1,
+        10.059999999999999
+       ],
+       "text": "futbol",
+       "g": "2",
+       "id": "dk120-1b-4",
+       "room": [
+        46.5,
+        94.7
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        60.5,
+        72.1,
+        12.36
+       ],
+       "text": "oynarım",
+       "g": "2",
+       "id": "dk120-1b-5",
+       "room": [
+        46.5,
+        94.7
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        77.2,
+        88.7,
+        20.23
+       ],
+       "text": "resim",
+       "g": "3",
+       "id": "dk120-1b-6",
+       "room": [
+        63.2,
+        94.7
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        77.2,
+        88.7,
+        22.53
+       ],
+       "text": "yaparım",
+       "g": "3",
+       "id": "dk120-1b-7",
+       "room": [
+        76.58,
+        94.7
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        61.0,
+        72.5,
+        31.65
+       ],
+       "text": "yüzerim",
+       "g": "4",
+       "id": "dk120-1b-8",
+       "room": [
+        47.0,
+        94.7
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        31.4,
+        43.0,
+        29.349999999999998
+       ],
+       "text": "satranç",
+       "g": "5",
+       "id": "dk120-1b-9",
+       "room": [
+        17.4,
+        73.0
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        31.4,
+        43.0,
+        31.65
+       ],
+       "text": "oynarım",
+       "g": "5",
+       "id": "dk120-1b-10",
+       "room": [
+        17.4,
+        60.5
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        12.2,
+        23.7,
+        20.23
+       ],
+       "text": "bisiklet",
+       "g": "6",
+       "id": "dk120-1b-11",
+       "room": [
+        5.3,
+        40.92
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        12.2,
+        23.7,
+        22.53
+       ],
+       "text": "sürerim",
+       "g": "6",
+       "id": "dk120-1b-12",
+       "room": [
+        5.3,
+        40.92
+       ]
+      }
+     ]
+    },
+    {
+     "id": "dk120-2",
+     "label": "Konuşma 2",
+     "rect": [
+      5,
+      36.0,
+      90,
+      55.0
+     ],
+     "items": []
+    }
+   ]
+  },
+  "121": {
+   "img": "img/dk/121.jpg",
+   "activities": [
+    {
+     "id": "dk121-1a",
+     "label": "Yazma 1 (a)",
+     "rect": [
+      5,
+      8.8,
+      92,
+      67.4
+     ],
+     "items": [
+      {
+       "type": "blank",
+       "line": [
+        61.92,
+        93.32,
+        52.44
+       ],
+       "text": "Resimden sonra",
+       "g": "a",
+       "id": "dk121-1a-1",
+       "room": [
+        61.92,
+        96.7
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        50.56,
+        93.19,
+        54.56
+       ],
+       "text": "oyun oynar. Salı ve perşembe günleri",
+       "g": "a",
+       "id": "dk121-1a-2",
+       "room": [
+        36.56,
+        96.7
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        50.56,
+        93.19,
+        56.67
+       ],
+       "text": "spor yapar. O, yüzmeyi çok sever.",
+       "g": "a",
+       "id": "dk121-1a-3",
+       "room": [
+        45.61,
+        96.7
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        50.56,
+        93.19,
+        58.79
+       ],
+       "text": "Çarşamba günü bisiklet sürer.",
+       "g": "a",
+       "id": "dk121-1a-4",
+       "room": [
+        47.6,
+        96.7
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        50.56,
+        93.19,
+        60.9
+       ],
+       "text": "Perşembe günü babasıyla balık tutar.",
+       "g": "a",
+       "id": "dk121-1a-5",
+       "room": [
+        47.15,
+        96.7
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        50.56,
+        93.19,
+        63.02
+       ],
+       "text": "Cumartesi genellikle televizyon izler.",
+       "g": "a",
+       "id": "dk121-1a-6",
+       "room": [
+        47.67,
+        96.7
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        50.56,
+        93.19,
+        65.13
+       ],
+       "text": "Pazar günü gezer ve fotoğraf çeker.",
+       "g": "a",
+       "id": "dk121-1a-7",
+       "room": [
+        47.6,
+        96.7
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        50.56,
+        93.19,
+        67.25
+       ],
+       "text": "Uykudan önce her zaman kitap okur.",
+       "g": "a",
+       "id": "dk121-1a-8",
+       "room": [
+        47.6,
+        96.7
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        50.56,
+        93.19,
+        69.36
+       ],
+       "text": "Hiçbir zaman dans etmez.",
+       "g": "a",
+       "id": "dk121-1a-9",
+       "room": [
+        47.34,
+        96.7
+       ]
+      }
+     ],
+     "parts": [
+      {
+       "page": 121,
+       "r": [
+        5,
+        8.8,
+        92,
+        35.4
+       ]
+      },
+      {
+       "page": 121,
+       "r": [
+        5,
+        44.0,
+        92,
+        32.2
+       ]
+      }
+     ]
+    },
+    {
+     "id": "dk121-1b",
+     "label": "Yazma 1 (b)",
+     "rect": [
+      5,
+      76.2,
+      92,
+      19.0
+     ],
+     "items": [
+      {
+       "type": "blank",
+       "line": [
+        35.13,
+        43.37,
+        83.41
+       ],
+       "text": "babamı",
+       "g": "1",
+       "id": "dk121-1b-1",
+       "room": [
+        34.84,
+        44.07
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        64.19,
+        71.14,
+        83.41
+       ],
+       "text": "Azamat",
+       "g": "1",
+       "id": "dk121-1b-2",
+       "room": [
+        63.88,
+        72.47
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        72.97,
+        79.46,
+        83.42
+       ],
+       "text": "45",
+       "g": "1",
+       "id": "dk121-1b-3",
+       "room": [
+        71.64,
+        79.64
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        7.8,
+        18.23,
+        85.53
+       ],
+       "text": "takside",
+       "g": "2",
+       "id": "dk121-1b-4",
+       "room": [
+        7.47,
+        18.49
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        40.69,
+        48.65,
+        85.52
+       ],
+       "text": "06.00'da",
+       "g": "2",
+       "id": "dk121-1b-5",
+       "room": [
+        40.49,
+        49.83
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        56.6,
+        91.97,
+        85.53
+       ],
+       "text": "Önce kahvaltı eder. Sonra işe gider.",
+       "g": "3",
+       "id": "dk121-1b-6",
+       "room": [
+        56.06,
+        92.14
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        7.8,
+        91.95,
+        87.64
+       ],
+       "text": "Saat 18.00'de eve gelir. Akşam televizyon izlemeyi ve çay içmeyi sever.",
+       "g": "3",
+       "id": "dk121-1b-7",
+       "room": [
+        7.47,
+        92.14
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        7.8,
+        91.95,
+        89.76
+       ],
+       "text": "Hafta sonu genellikle benimle futbol oynar. Bazen birlikte balık tutarız.",
+       "g": "3",
+       "id": "dk121-1b-8",
+       "room": [
+        7.47,
+        92.14
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        7.8,
+        91.95,
+        91.87
+       ],
+       "text": "Babam geç kalkmayı sevmez. Ben babamı çok seviyorum.",
+       "g": "3",
+       "id": "dk121-1b-9",
+       "room": [
+        7.47,
+        92.14
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "122": {
+   "img": "img/dk/122.jpg",
+   "activities": [
+    {
+     "id": "dk122-1",
+     "label": "1. ve 2. etkinlik",
+     "rect": [
+      6,
+      9.6,
+      89,
+      16.6
+     ],
+     "items": [
+      {
+       "type": "check",
+       "at": [
+        39.0,
+        24.6
+       ],
+       "id": "dk122-1-1"
+      }
+     ]
+    },
+    {
+     "id": "dk122-3",
+     "label": "3. etkinlik",
+     "rect": [
+      6,
+      25.8,
+      89,
+      15.0
+     ],
+     "items": [
+      {
+       "type": "check",
+       "at": [
+        31.0,
+        31.2
+       ],
+       "id": "dk122-3-1"
+      },
+      {
+       "type": "check",
+       "at": [
+        75.3,
+        34.8
+       ],
+       "id": "dk122-3-2"
+      }
+     ]
+    },
+    {
+     "id": "dk122-4",
+     "label": "4. etkinlik",
+     "rect": [
+      5.5,
+      40.8,
+      89.5,
+      7.6
+     ],
+     "items": [
+      {
+       "type": "ellipse",
+       "rect": [
+        36.8,
+        44.7,
+        3.0,
+        2.6
+       ],
+       "id": "dk122-4-1"
+      }
+     ]
+    },
+    {
+     "id": "dk122-5",
+     "label": "5. etkinlik",
+     "rect": [
+      6,
+      48.8,
+      89,
+      16.6
+     ],
+     "items": [
+      {
+       "type": "blank",
+       "line": [
+        13.65,
+        26.67,
+        63.97
+       ],
+       "text": "koleksiyon yapıyor",
+       "id": "dk122-5-1"
+      },
+      {
+       "type": "blank",
+       "line": [
+        35.26,
+        49.62,
+        63.97
+       ],
+       "text": "resim yapıyor",
+       "id": "dk122-5-2"
+      },
+      {
+       "type": "blank",
+       "line": [
+        56.73,
+        72.44,
+        63.97
+       ],
+       "text": "ip atlıyor",
+       "id": "dk122-5-3"
+      }
+     ]
+    },
+    {
+     "id": "dk122-6",
+     "label": "6. etkinlik",
+     "rect": [
+      6,
+      65.4,
+      89,
+      7.0
+     ],
+     "items": [
+      {
+       "type": "ellipse",
+       "rect": [
+        28.0,
+        68.8,
+        3.8,
+        3.2
+       ],
+       "id": "dk122-6-1"
+      }
+     ]
+    },
+    {
+     "id": "dk122-7",
+     "label": "7. etkinlik",
+     "rect": [
+      6,
+      73.0,
+      72,
+      14.0
+     ],
+     "items": [
+      {
+       "type": "blank",
+       "line": [
+        50.1,
+        66.9,
+        81.95
+       ],
+       "text": "basketbol oynamayı",
+       "id": "dk122-7-1",
+       "room": [
+        49.78,
+        67.4
+       ]
+      }
+     ]
+    },
+    {
+     "id": "dk122-8",
+     "label": "8. etkinlik",
+     "rect": [
+      32,
+      87.2,
+      63,
+      8.4
+     ],
+     "items": []
+    }
+   ]
+  },
+  "123": {
+   "img": "img/dk/123.jpg",
+   "activities": [
+    {
+     "id": "dk123-g",
+     "label": "Maarif Türkçe Grubu",
+     "rect": [
+      6,
+      7.6,
+      88,
+      77.0
+     ],
+     "items": [],
+     "parts": [
+      {
+       "page": 123,
+       "r": [
+        6,
+        7.6,
+        45.4,
+        40.8
+       ]
+      },
+      {
+       "page": 123,
+       "r": [
+        6,
+        48.2,
+        45.4,
+        36.0
+       ]
+      },
+      {
+       "page": 123,
+       "r": [
+        50,
+        13.2,
+        45,
+        39.4
+       ]
+      },
+      {
+       "page": 123,
+       "r": [
+        50,
+        52.4,
+        45,
+        32.0
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "124": {
+   "img": "img/dk/124.jpg",
+   "activities": [
+    {
+     "id": "dk124-p",
+     "label": "Proje Zamanı",
+     "rect": [
+      3,
+      2.0,
+      94,
+      94.0
+     ],
+     "items": [],
+     "parts": [
+      {
+       "page": 124,
+       "r": [
+        3,
+        2.0,
+        94,
+        32.0
+       ]
+      },
+      {
+       "page": 124,
+       "r": [
+        3,
+        34.0,
+        94,
+        62.0
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

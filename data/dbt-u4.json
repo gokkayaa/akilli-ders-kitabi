@@ -1,0 +1,4525 @@
+{
+ "id": "dbt-u4",
+ "title": "Dil Bilgisi ve Telaffuz Kitabı",
+ "aspect": 0.6669,
+ "units": [
+  {
+   "no": 4,
+   "title": "Bir Günüm",
+   "from": 55,
+   "to": 73
+  }
+ ],
+ "pages": {
+  "55": {
+   "img": "img/dbt/055.jpg",
+   "activities": []
+  },
+  "56": {
+   "img": "img/dbt/056.jpg",
+   "activities": [
+    {
+     "id": "dbt56-1",
+     "label": "1. etkinlik",
+     "rect": [
+      11,
+      23.6,
+      81,
+      54.0
+     ],
+     "items": [],
+     "audio": [
+      {
+       "code": "S.054",
+       "rect": [
+        52.95,
+        24.3,
+        10.16,
+        2.35
+       ],
+       "src": "audio/dbt/S054.mp3"
+      }
+     ],
+     "role": {
+      "chars": [
+       "İzo",
+       "Temel"
+      ],
+      "lines": [
+       {
+        "sp": "İzo",
+        "t": "Temel, bu senin günlük planın mı?",
+        "page": 56,
+        "r": [
+         14.08,
+         45.78,
+         34.38,
+         1.79
+        ]
+       },
+       {
+        "sp": "Temel",
+        "t": "Evet İzo. O benim günlük planım.",
+        "page": 56,
+        "r": [
+         14.08,
+         47.67,
+         28.88,
+         3.26
+        ]
+       },
+       {
+        "sp": "İzo",
+        "t": "Sen her sabah kaçta kalkarsın?",
+        "page": 56,
+        "r": [
+         14.08,
+         51.03,
+         31.97,
+         1.78
+        ]
+       },
+       {
+        "sp": "Temel",
+        "t": "Ben her sabah 07.00’de kalkarım. Sen uzayda her sabah kaçta kalkarsın?",
+        "page": 56,
+        "r": [
+         14.08,
+         52.91,
+         31.88,
+         4.73
+        ]
+       },
+       {
+        "sp": "İzo",
+        "t": "Ben her sabah 06.00’da kalkarım. Annem 05.00’te kalkar.",
+        "page": 56,
+        "r": [
+         14.08,
+         57.74,
+         33.93,
+         3.26
+        ]
+       },
+       {
+        "sp": "Temel",
+        "t": "Oo! Çok erken kalkıyorsunuz.",
+        "page": 56,
+        "r": [
+         14.08,
+         61.1,
+         32.69,
+         1.96
+        ]
+       },
+       {
+        "sp": "İzo",
+        "t": "Peki, sen her gün neler yaparsın?",
+        "page": 56,
+        "r": [
+         54.39,
+         45.78,
+         33.46,
+         1.79
+        ]
+       },
+       {
+        "sp": "Temel",
+        "t": "Ben her gün kahvaltı ederim, spor yaparım ve kitap okurum. Sen her gün kitap okur musun?",
+        "page": 56,
+        "r": [
+         54.39,
+         47.67,
+         32.18,
+         4.73
+        ]
+       },
+       {
+        "sp": "İzo",
+        "t": "Evet, ben de her gün kitap okurum.",
+        "page": 56,
+        "r": [
+         54.39,
+         52.5,
+         31.75,
+         3.25
+        ]
+       },
+       {
+        "sp": "Temel",
+        "t": "Başka neler yaparsın?",
+        "page": 56,
+        "r": [
+         54.39,
+         55.85,
+         26.51,
+         1.79
+        ]
+       },
+       {
+        "sp": "İzo",
+        "t": "Odamı temizlerim ve spor yaparım.",
+        "page": 56,
+        "r": [
+         54.39,
+         57.74,
+         32.74,
+         3.43
+        ]
+       },
+       {
+        "sp": "Temel",
+        "t": "İzo, sen uzayda her akşam kaçta yatarsın?",
+        "page": 56,
+        "r": [
+         14.08,
+         64.69,
+         44.54,
+         1.79
+        ]
+       },
+       {
+        "sp": "İzo",
+        "t": "Ben her akşam 20.00’de yatarım.",
+        "page": 56,
+        "r": [
+         14.08,
+         66.58,
+         33.49,
+         1.79
+        ]
+       },
+       {
+        "sp": "Temel",
+        "t": "Aa! Çok erken değil mi?",
+        "page": 56,
+        "r": [
+         14.08,
+         68.47,
+         27.64,
+         1.78
+        ]
+       },
+       {
+        "sp": "İzo",
+        "t": "Evet, erken. Çünkü biz erken yatarız, erken kalkarız. Sen kaçta yatarsın?",
+        "page": 56,
+        "r": [
+         14.08,
+         70.35,
+         49.33,
+         3.26
+        ]
+       },
+       {
+        "sp": "Temel",
+        "t": "Ben her gece 22.00’de yatarım.",
+        "page": 56,
+        "r": [
+         14.08,
+         73.71,
+         34.44,
+         1.96
+        ]
+       }
+      ]
+     },
+     "parts": [
+      {
+       "page": 56,
+       "r": [
+        11,
+        27.0,
+        81,
+        36.6
+       ]
+      },
+      {
+       "page": 56,
+       "r": [
+        11,
+        63.6,
+        81,
+        14.0
+       ]
+      }
+     ]
+    },
+    {
+     "id": "dbt56-2",
+     "label": "2. etkinlik",
+     "rect": [
+      11,
+      78.0,
+      81,
+      15.0
+     ],
+     "items": [
+      {
+       "type": "blank",
+       "line": [
+        50.7,
+        85.6,
+        45.92
+       ],
+       "text": "Evet, ben her gün spor yaparım",
+       "page": 57,
+       "id": "dbt56-2-1",
+       "room": [
+        50.7,
+        86.59
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        42.82,
+        63.3,
+        56.9
+       ],
+       "text": "kahvaltı ederim",
+       "page": 57,
+       "id": "dbt56-2-2",
+       "room": [
+        42.49,
+        66.67
+       ]
+      }
+     ],
+     "tiles": [
+      [
+       11,
+       78.0,
+       81,
+       15.0
+      ],
+      {
+       "r": [
+        9,
+        6.8,
+        80,
+        51.4
+       ],
+       "page": 57
+      }
+     ],
+     "parts": [
+      {
+       "page": 56,
+       "r": [
+        11,
+        78.0,
+        81,
+        15.0
+       ]
+      },
+      {
+       "page": 57,
+       "r": [
+        9,
+        6.8,
+        80,
+        30.0
+       ]
+      },
+      {
+       "page": 57,
+       "r": [
+        9,
+        36.8,
+        80,
+        21.4
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "57": {
+   "img": "img/dbt/057.jpg",
+   "activities": [
+    {
+     "id": "dbt57-2",
+     "label": "2. etkinlik",
+     "rect": [
+      9,
+      6.8,
+      80,
+      51.4
+     ],
+     "items": [],
+     "skip": true,
+     "alias": {
+      "page": 56,
+      "act": "dbt56-2"
+     }
+    },
+    {
+     "id": "dbt57-3",
+     "label": "3. etkinlik",
+     "rect": [
+      9,
+      63.0,
+      80,
+      30.0
+     ],
+     "items": []
+    }
+   ]
+  },
+  "58": {
+   "img": "img/dbt/058.jpg",
+   "activities": [
+    {
+     "id": "dbt58-4a",
+     "label": "4. etkinlik (a)",
+     "rect": [
+      11,
+      7.0,
+      81,
+      36.0
+     ],
+     "items": []
+    },
+    {
+     "id": "dbt58-4b",
+     "label": "4. etkinlik (b)",
+     "rect": [
+      11,
+      44.4,
+      81,
+      48.0
+     ],
+     "items": [
+      {
+       "type": "blank",
+       "line": [
+        32.69,
+        47.62,
+        61.08
+       ],
+       "text": "kahvaltı ederim,",
+       "g": "1",
+       "id": "dbt58-4b-1",
+       "room": [
+        31.65,
+        48.7
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        32.69,
+        47.58,
+        62.84
+       ],
+       "text": "servise binerim,",
+       "g": "1",
+       "id": "dbt58-4b-2",
+       "room": [
+        31.65,
+        48.7
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        32.69,
+        47.62,
+        64.6
+       ],
+       "text": "okula giderim.",
+       "g": "1",
+       "id": "dbt58-4b-3",
+       "room": [
+        31.65,
+        48.7
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        72.95,
+        87.89,
+        59.31
+       ],
+       "text": "Öğle yemeği yerim.",
+       "g": "2",
+       "id": "dbt58-4b-4",
+       "room": [
+        71.92,
+        88.97
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        32.69,
+        47.58,
+        71.59
+       ],
+       "text": "Okuldan çıkarım,",
+       "g": "3",
+       "id": "dbt58-4b-5",
+       "room": [
+        31.65,
+        48.7
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        32.69,
+        47.58,
+        73.35
+       ],
+       "text": "eve gelirim.",
+       "g": "3",
+       "id": "dbt58-4b-6",
+       "room": [
+        31.65,
+        48.7
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        72.95,
+        87.89,
+        71.59
+       ],
+       "text": "Akşam yemeği yerim,",
+       "g": "4",
+       "id": "dbt58-4b-7",
+       "room": [
+        71.92,
+        88.97
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        72.95,
+        87.89,
+        73.35
+       ],
+       "text": "kitap okurum.",
+       "g": "4",
+       "id": "dbt58-4b-8",
+       "room": [
+        71.92,
+        88.97
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        32.69,
+        47.58,
+        83.46
+       ],
+       "text": "Yatarım.",
+       "g": "5",
+       "id": "dbt58-4b-9",
+       "room": [
+        31.65,
+        48.7
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "59": {
+   "img": "img/dbt/059.jpg",
+   "activities": [
+    {
+     "id": "dbt59-4c",
+     "label": "4. etkinlik (c)",
+     "rect": [
+      9,
+      7.0,
+      80,
+      16.6
+     ],
+     "items": [
+      {
+       "type": "blank",
+       "line": [
+        21.39,
+        34.36,
+        16.19
+       ],
+       "text": "her sabah",
+       "id": "dbt59-4c-1",
+       "room": [
+        21.39,
+        34.69
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        31.72,
+        39.6,
+        18.13
+       ],
+       "text": "her gün",
+       "id": "dbt59-4c-2",
+       "room": [
+        31.72,
+        39.98
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        25.55,
+        36.26,
+        20.01
+       ],
+       "text": "her gece",
+       "id": "dbt59-4c-3",
+       "room": [
+        24.34,
+        36.63
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        24.63,
+        34.23,
+        21.94
+       ],
+       "text": "her akşam",
+       "id": "dbt59-4c-4",
+       "room": [
+        23.9,
+        34.6
+       ]
+      }
+     ]
+    },
+    {
+     "id": "dbt59-5",
+     "label": "5. etkinlik",
+     "rect": [
+      9,
+      24.0,
+      80,
+      16.6
+     ],
+     "items": [
+      {
+       "type": "blank",
+       "line": [
+        63.96,
+        86.04,
+        29.64
+       ],
+       "text": "her sabah 08.00'de başlar",
+       "id": "dbt59-5-1",
+       "room": [
+        63.63,
+        88.7
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        51.19,
+        85.55,
+        32.76
+       ],
+       "text": "Evet, ben her gün spor yaparım",
+       "id": "dbt59-5-2",
+       "room": [
+        50.42,
+        88.7
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        51.19,
+        84.49,
+        35.87
+       ],
+       "text": "Ben her akşam kitap okurum.",
+       "id": "dbt59-5-3",
+       "room": [
+        50.42,
+        88.7
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        51.19,
+        84.49,
+        38.92
+       ],
+       "text": "Ben her gece 22.00'de yatarım.",
+       "id": "dbt59-5-4",
+       "room": [
+        50.42,
+        88.7
+       ]
+      }
+     ]
+    },
+    {
+     "id": "dbt59-1",
+     "label": "1. etkinlik",
+     "rect": [
+      9,
+      48.6,
+      80,
+      45.6
+     ],
+     "items": [],
+     "audio": [
+      {
+       "code": "S.055",
+       "rect": [
+        50.92,
+        49.16,
+        10.16,
+        2.35
+       ],
+       "src": "audio/dbt/S055.mp3"
+      }
+     ],
+     "role": {
+      "chars": [
+       "İzo",
+       "Temel"
+      ],
+      "lines": [
+       {
+        "sp": "İzo",
+        "t": "Temel, sen sabahları ne yaparsın?",
+        "page": 59,
+        "r": [
+         11.71,
+         56.75,
+         30.6,
+         1.37
+        ]
+       },
+       {
+        "sp": "Temel",
+        "t": "Önce yataktan kalkarım. Sonra elimi ve yüzümü yıkarım. Daha sonra kahvaltı ederim. Peki sen ne yaparsın?",
+        "page": 59,
+        "r": [
+         11.71,
+         58.22,
+         48.18,
+         2.84
+        ]
+       },
+       {
+        "sp": "İzo",
+        "t": "Ben önce spor yaparım. Sonra duş alırım. Daha sonra kahvaltı ederim.",
+        "page": 59,
+        "r": [
+         11.71,
+         61.16,
+         45.96,
+         2.84
+        ]
+       },
+       {
+        "sp": "Temel",
+        "t": "Çok sağlıklı yaşıyorsun İzo. Ne güzel!",
+        "page": 59,
+        "r": [
+         11.71,
+         64.1,
+         35.46,
+         1.77
+        ]
+       },
+       {
+        "sp": "Temel",
+        "t": "İzo, kahvaltıdan sonra ne yaparsın?",
+        "page": 59,
+        "r": [
+         11.71,
+         69.83,
+         34.05,
+         1.37
+        ]
+       },
+       {
+        "sp": "İzo",
+        "t": "Kahvaltıdan sonra uzay aracımı temizlerim.",
+        "page": 59,
+        "r": [
+         11.71,
+         71.3,
+         38.08,
+         1.37
+        ]
+       },
+       {
+        "sp": "Temel",
+        "t": "Oo! Çok da temizsin.",
+        "page": 59,
+        "r": [
+         11.71,
+         72.77,
+         22.53,
+         1.37
+        ]
+       },
+       {
+        "sp": "İzo",
+        "t": "Evet, öyle. Peki sen kahvaltıdan sonra ne yaparsın?",
+        "page": 59,
+        "r": [
+         11.71,
+         74.24,
+         43.91,
+         1.37
+        ]
+       },
+       {
+        "sp": "Temel",
+        "t": "Hafta içi okula giderim. Hafta sonu havuza yüzmeye giderim.",
+        "page": 59,
+        "r": [
+         11.71,
+         75.71,
+         47.35,
+         2.84
+        ]
+       },
+       {
+        "sp": "İzo",
+        "t": "Aa! Ne güzel. Uzayda hiç havuz yok.",
+        "page": 59,
+        "r": [
+         11.71,
+         78.65,
+         32.25,
+         1.77
+        ]
+       },
+       {
+        "sp": "İzo",
+        "t": "Peki, uykudan önce neler yaparsın?",
+        "page": 59,
+        "r": [
+         11.59,
+         83.04,
+         31.6,
+         1.37
+        ]
+       },
+       {
+        "sp": "Temel",
+        "t": "Uykudan önce dişlerimi fırçalarım ve kitap okurum. Sen ne yaparsın?",
+        "page": 59,
+        "r": [
+         11.59,
+         84.51,
+         46.34,
+         2.84
+        ]
+       },
+       {
+        "sp": "İzo",
+        "t": "Ben uykudan önce çizgi film izlerim.",
+        "page": 59,
+        "r": [
+         11.59,
+         87.45,
+         32.24,
+         1.37
+        ]
+       },
+       {
+        "sp": "Temel",
+        "t": "Gerçekten mi?",
+        "page": 59,
+        "r": [
+         11.59,
+         88.92,
+         17.57,
+         1.37
+        ]
+       },
+       {
+        "sp": "İzo",
+        "t": "Evet, gerçekten.",
+        "page": 59,
+        "r": [
+         11.59,
+         90.39,
+         16.34,
+         1.77
+        ]
+       }
+      ]
+     }
+    }
+   ]
+  },
+  "60": {
+   "img": "img/dbt/060.jpg",
+   "activities": [
+    {
+     "id": "dbt60-2",
+     "label": "2. etkinlik",
+     "rect": [
+      11,
+      7.0,
+      81,
+      21.4
+     ],
+     "items": []
+    },
+    {
+     "id": "dbt60-3",
+     "label": "3. etkinlik",
+     "rect": [
+      11,
+      33.0,
+      81,
+      35.6
+     ],
+     "items": [
+      {
+       "type": "blank",
+       "line": [
+        57.27,
+        89.25,
+        45.04
+       ],
+       "text": "kahvaltıdan önce yüzümü yıkarım",
+       "id": "dbt60-3-1",
+       "room": [
+        56.94,
+        89.25
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        57.27,
+        89.25,
+        61.9
+       ],
+       "text": "kahvaltıdan sonra dişlerimi fırçalarım",
+       "id": "dbt60-3-2",
+       "room": [
+        56.94,
+        89.25
+       ]
+      }
+     ]
+    },
+    {
+     "id": "dbt60-4",
+     "label": "4. etkinlik",
+     "rect": [
+      11,
+      69.0,
+      81,
+      24.0
+     ],
+     "items": [
+      {
+       "type": "blank",
+       "line": [
+        21.72,
+        45.37,
+        88.98
+       ],
+       "text": "kahvaltı ederim",
+       "g": "1",
+       "id": "dbt60-4-1",
+       "room": [
+        21.43,
+        49.23
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        61.37,
+        87.14,
+        88.98
+       ],
+       "text": "okula giderim",
+       "g": "1",
+       "id": "dbt60-4-2",
+       "room": [
+        60.99,
+        91.7
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        25.46,
+        49.21,
+        91.57
+       ],
+       "text": "Okuldan",
+       "g": "1",
+       "id": "dbt60-4-3",
+       "room": [
+        11.46,
+        49.49
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        55.02,
+        77.14,
+        91.57
+       ],
+       "text": "kahvaltı ederim.",
+       "g": "1",
+       "id": "dbt60-4-4",
+       "room": [
+        54.74,
+        91.7
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        19.12,
+        42.78,
+        9.2
+       ],
+       "text": "yemek yerim",
+       "g": "2",
+       "page": 61,
+       "id": "dbt60-4-5",
+       "room": [
+        18.79,
+        48.44
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        58.63,
+        84.41,
+        9.2
+       ],
+       "text": "ders çalışırım",
+       "g": "2",
+       "page": 61,
+       "id": "dbt60-4-6",
+       "room": [
+        58.26,
+        88.7
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        22.42,
+        46.17,
+        11.72
+       ],
+       "text": "Yemekten",
+       "g": "2",
+       "page": 61,
+       "id": "dbt60-4-7",
+       "room": [
+        9.3,
+        46.5
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        52.69,
+        74.85,
+        11.72
+       ],
+       "text": "ders çalışırım.",
+       "g": "2",
+       "page": 61,
+       "id": "dbt60-4-8",
+       "room": [
+        52.36,
+        88.7
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        19.12,
+        42.78,
+        14.42
+       ],
+       "text": "ders çalışırım",
+       "g": "3",
+       "page": 61,
+       "id": "dbt60-4-9",
+       "room": [
+        18.79,
+        48.44
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        58.63,
+        84.41,
+        14.42
+       ],
+       "text": "oyun oynarım",
+       "g": "3",
+       "page": 61,
+       "id": "dbt60-4-10",
+       "room": [
+        58.26,
+        88.7
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        22.78,
+        46.52,
+        16.95
+       ],
+       "text": "Oyundan",
+       "g": "3",
+       "page": 61,
+       "id": "dbt60-4-11",
+       "room": [
+        9.3,
+        46.85
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        52.33,
+        74.45,
+        16.95
+       ],
+       "text": "ders çalışırım.",
+       "g": "3",
+       "page": 61,
+       "id": "dbt60-4-12",
+       "room": [
+        52.0,
+        88.7
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        19.12,
+        42.78,
+        19.48
+       ],
+       "text": "okula giderim",
+       "g": "4",
+       "page": 61,
+       "id": "dbt60-4-13",
+       "room": [
+        18.79,
+        48.44
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        58.63,
+        84.41,
+        19.48
+       ],
+       "text": "spor yaparım",
+       "g": "4",
+       "page": 61,
+       "id": "dbt60-4-14",
+       "room": [
+        58.26,
+        88.7
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        22.42,
+        46.17,
+        22.0
+       ],
+       "text": "Okuldan",
+       "g": "4",
+       "page": 61,
+       "id": "dbt60-4-15",
+       "room": [
+        9.3,
+        46.5
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        52.69,
+        74.85,
+        22.0
+       ],
+       "text": "spor yaparım.",
+       "g": "4",
+       "page": 61,
+       "id": "dbt60-4-16",
+       "room": [
+        52.36,
+        88.7
+       ]
+      }
+     ],
+     "tiles": [
+      [
+       11,
+       69.0,
+       81,
+       24.0
+      ],
+      {
+       "r": [
+        9,
+        7.0,
+        80,
+        16.4
+       ],
+       "page": 61
+      }
+     ],
+     "parts": [
+      {
+       "page": 60,
+       "r": [
+        11,
+        69.0,
+        81,
+        24.0
+       ]
+      },
+      {
+       "page": 61,
+       "r": [
+        9,
+        7.0,
+        80,
+        16.4
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "61": {
+   "img": "img/dbt/061.jpg",
+   "activities": [
+    {
+     "id": "dbt61-4",
+     "label": "4. etkinlik",
+     "rect": [
+      9,
+      7.0,
+      80,
+      16.4
+     ],
+     "items": [],
+     "skip": true,
+     "alias": {
+      "page": 60,
+      "act": "dbt60-4"
+     }
+    },
+    {
+     "id": "dbt61-5",
+     "label": "5. etkinlik",
+     "rect": [
+      9,
+      24.0,
+      80,
+      66.0
+     ],
+     "items": [
+      {
+       "type": "blank",
+       "line": [
+        12.64,
+        20.09,
+        46.56
+       ],
+       "text": "pazar",
+       "id": "dbt61-5-1"
+      },
+      {
+       "type": "blank",
+       "line": [
+        19.43,
+        25.02,
+        52.2
+       ],
+       "text": "Rusça ve Tarih",
+       "id": "dbt61-5-2"
+      },
+      {
+       "type": "blank",
+       "line": [
+        29.91,
+        37.4,
+        57.14
+       ],
+       "text": "Müzik",
+       "id": "dbt61-5-3"
+      },
+      {
+       "type": "blank",
+       "line": [
+        31.19,
+        36.78,
+        75.65
+       ],
+       "text": "Tarih",
+       "id": "dbt61-5-4"
+      },
+      {
+       "type": "blank",
+       "line": [
+        18.72,
+        25.73,
+        81.99
+       ],
+       "text": "Türkçe ve Müzik",
+       "id": "dbt61-5-5"
+      },
+      {
+       "type": "blank",
+       "line": [
+        12.29,
+        20.48,
+        87.63
+       ],
+       "text": "salı",
+       "id": "dbt61-5-6"
+      }
+     ],
+     "parts": [
+      {
+       "page": 61,
+       "r": [
+        9,
+        24.0,
+        80,
+        16.8
+       ]
+      },
+      {
+       "page": 61,
+       "r": [
+        9,
+        42.0,
+        80,
+        24.0
+       ]
+      },
+      {
+       "page": 61,
+       "r": [
+        9,
+        65.8,
+        80,
+        24.4
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "62": {
+   "img": "img/dbt/062.jpg",
+   "activities": [
+    {
+     "id": "dbt62-1",
+     "label": "1. etkinlik",
+     "rect": [
+      11,
+      13.0,
+      81,
+      21.0
+     ],
+     "items": [],
+     "audio": [
+      {
+       "code": "S.056",
+       "rect": [
+        35.32,
+        13.56,
+        10.16,
+        2.35
+       ],
+       "src": "audio/dbt/S056.mp3"
+      }
+     ]
+    },
+    {
+     "id": "dbt62-2",
+     "label": "2. etkinlik",
+     "rect": [
+      11,
+      35.4,
+      81,
+      28.8
+     ],
+     "items": [],
+     "audio": [
+      {
+       "code": "S.057",
+       "rect": [
+        40.08,
+        36.0,
+        10.16,
+        2.35
+       ],
+       "src": "audio/dbt/S057.mp3"
+      }
+     ]
+    },
+    {
+     "id": "dbt62-3",
+     "label": "3. etkinlik",
+     "rect": [
+      11,
+      64.8,
+      81,
+      23.0
+     ],
+     "items": [],
+     "audio": [
+      {
+       "code": "S.058",
+       "rect": [
+        55.47,
+        65.41,
+        10.16,
+        2.35
+       ],
+       "src": "audio/dbt/S058.mp3"
+      }
+     ]
+    }
+   ]
+  },
+  "63": {
+   "img": "img/dbt/063.jpg",
+   "activities": [
+    {
+     "id": "dbt63-4",
+     "label": "4. etkinlik",
+     "rect": [
+      9,
+      7.0,
+      80,
+      57.0
+     ],
+     "items": [],
+     "audio": [
+      {
+       "code": "S.059",
+       "rect": [
+        51.0,
+        7.31,
+        10.16,
+        2.35
+       ],
+       "src": "audio/dbt/S059.mp3"
+      }
+     ],
+     "role": {
+      "chars": [
+       "Hacivat",
+       "Karagöz"
+      ],
+      "lines": [
+       {
+        "sp": "Hacivat",
+        "t": "Merhaba Karagöz’üm.",
+        "page": 63,
+        "r": [
+         11.86,
+         15.29,
+         28.09,
+         1.52
+        ]
+       },
+       {
+        "sp": "Karagöz",
+        "t": "Merhaba Hacı Cavcav. Nereye gidiyorsun böyle?",
+        "page": 63,
+        "r": [
+         11.86,
+         16.91,
+         35.41,
+         3.13
+        ]
+       },
+       {
+        "sp": "Hacivat",
+        "t": "Havuza gidiyorum.",
+        "page": 63,
+        "r": [
+         11.86,
+         20.14,
+         25.07,
+         1.52
+        ]
+       },
+       {
+        "sp": "Karagöz",
+        "t": "Yavuz’a mı gidiyorsun? Yavuz kim Hacı Cavcav?",
+        "page": 63,
+        "r": [
+         11.86,
+         21.76,
+         43.58,
+         3.13
+        ]
+       },
+       {
+        "sp": "Hacivat",
+        "t": "Yok Karagöz’üm. Yavuz değil, havuz havuz. Ben her akşam havuzda yüzerim.",
+        "page": 63,
+        "r": [
+         11.86,
+         24.99,
+         40.41,
+         3.14
+        ]
+       },
+       {
+        "sp": "Karagöz",
+        "t": "Hımm, ne güzel!",
+        "page": 63,
+        "r": [
+         11.86,
+         28.23,
+         23.2,
+         1.51
+        ]
+       },
+       {
+        "sp": "Hacivat",
+        "t": "Sağ ol Karagöz’üm. Peki, otobüs kaçta gelir?",
+        "page": 63,
+        "r": [
+         11.86,
+         29.84,
+         42.55,
+         3.14
+        ]
+       },
+       {
+        "sp": "Karagöz",
+        "t": "Otobüs başka mı gelir?",
+        "page": 63,
+        "r": [
+         11.86,
+         33.08,
+         29.32,
+         1.51
+        ]
+       },
+       {
+        "sp": "Hacivat",
+        "t": "Hayır yahu! Kaçta gelir, kaçta? Yani otobüs ne zaman gelir?",
+        "page": 63,
+        "r": [
+         11.86,
+         34.69,
+         60.65,
+         1.52
+        ]
+       },
+       {
+        "sp": "Karagöz",
+        "t": "Hımm! Otobüs her gün beşte gelir Hacı Cavcav.",
+        "page": 63,
+        "r": [
+         11.86,
+         36.31,
+         50.67,
+         1.96
+        ]
+       },
+       {
+        "sp": "Hacivat",
+        "t": "Peki Karagöz’üm, sen işten sonra ne yaparsın?",
+        "page": 63,
+        "r": [
+         11.86,
+         42.33,
+         40.65,
+         3.14
+        ]
+       },
+       {
+        "sp": "Karagöz",
+        "t": "Ben işten sonra eve giderim ve dinlenirim.",
+        "page": 63,
+        "r": [
+         11.86,
+         45.57,
+         36.13,
+         3.13
+        ]
+       },
+       {
+        "sp": "Hacivat",
+        "t": "Uykudan önce kitap okur musun?",
+        "page": 63,
+        "r": [
+         11.86,
+         48.8,
+         38.04,
+         1.52
+        ]
+       },
+       {
+        "sp": "Karagöz",
+        "t": "Kuytudan önce mi?",
+        "page": 63,
+        "r": [
+         11.86,
+         50.42,
+         25.99,
+         1.51
+        ]
+       },
+       {
+        "sp": "Hacivat",
+        "t": "Yok Karagöz’üm. Uyku, uyku. Yani uyumadan önce kitap okur musun?",
+        "page": 63,
+        "r": [
+         11.86,
+         52.03,
+         38.59,
+         3.14
+        ]
+       },
+       {
+        "sp": "Karagöz",
+        "t": "Evet, okurum.",
+        "page": 63,
+        "r": [
+         11.86,
+         55.27,
+         21.0,
+         1.52
+        ]
+       },
+       {
+        "sp": "Hacivat",
+        "t": "Ben de, ben de. Otobüs geliyor. Haydi, hoşça kal!",
+        "page": 63,
+        "r": [
+         11.86,
+         56.89,
+         41.67,
+         3.13
+        ]
+       },
+       {
+        "sp": "Karagöz",
+        "t": "Güle güle Hacı Cavcav.",
+        "page": 63,
+        "r": [
+         11.86,
+         60.12,
+         29.16,
+         1.96
+        ]
+       }
+      ]
+     },
+     "parts": [
+      {
+       "page": 63,
+       "r": [
+        9,
+        7.0,
+        80,
+        32.8
+       ]
+      },
+      {
+       "page": 63,
+       "r": [
+        9,
+        39.8,
+        80,
+        24.2
+       ]
+      }
+     ]
+    },
+    {
+     "id": "dbt63-5a",
+     "label": "5. etkinlik (a)",
+     "rect": [
+      9,
+      66.8,
+      39.6,
+      23.0
+     ],
+     "items": [
+      {
+       "type": "blank",
+       "line": [
+        17.36,
+        40.04,
+        85.34
+       ],
+       "text": "Pazartesi.",
+       "h": 1.6,
+       "id": "dbt63-5a-1",
+       "room": [
+        10.86,
+        46.5
+       ]
+      }
+     ],
+     "audio": [
+      {
+       "code": "S.060",
+       "rect": [
+        34.84,
+        69.83,
+        10.16,
+        2.35
+       ],
+       "src": "audio/dbt/S060.mp3"
+      }
+     ]
+    },
+    {
+     "id": "dbt63-5b",
+     "label": "5. etkinlik (b)",
+     "rect": [
+      49,
+      66.8,
+      40,
+      23.0
+     ],
+     "items": [
+      {
+       "type": "blank",
+       "line": [
+        52.2,
+        86.0,
+        79.1
+       ],
+       "text": "Hafta içi beş gündür,",
+       "g": "b",
+       "id": "dbt63-5b-1",
+       "room": [
+        51.21,
+        86.76
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        52.2,
+        86.0,
+        80.95
+       ],
+       "text": "Beş gün okula giderim.",
+       "g": "b",
+       "id": "dbt63-5b-2",
+       "room": [
+        51.12,
+        86.76
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        52.2,
+        86.0,
+        82.75
+       ],
+       "text": "Son gün hangi gündür?",
+       "g": "b",
+       "id": "dbt63-5b-3",
+       "room": [
+        51.12,
+        86.76
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        52.2,
+        86.0,
+        84.6
+       ],
+       "text": "Bil bakalım arkadaşım!",
+       "g": "b",
+       "id": "dbt63-5b-4",
+       "room": [
+        51.12,
+        86.76
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        52.2,
+        86.0,
+        86.45
+       ],
+       "text": "Cuma.",
+       "g": "b",
+       "id": "dbt63-5b-5",
+       "room": [
+        51.12,
+        86.76
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "64": {
+   "img": "img/dbt/064.jpg",
+   "activities": [
+    {
+     "id": "dbt64-1",
+     "label": "1. etkinlik",
+     "rect": [
+      11,
+      24.6,
+      81,
+      65.0
+     ],
+     "items": [],
+     "audio": [
+      {
+       "code": "S.061",
+       "rect": [
+        53.21,
+        25.21,
+        10.16,
+        2.35
+       ],
+       "src": "audio/dbt/S061.mp3"
+      }
+     ],
+     "role": {
+      "chars": [
+       "Dursun",
+       "İzo",
+       "Temel"
+      ],
+      "lines": [
+       {
+        "sp": "Dursun",
+        "t": "Herkese merhaba.",
+        "page": 64,
+        "r": [
+         14.24,
+         33.25,
+         24.22,
+         1.52
+        ]
+       },
+       {
+        "sp": "İzo",
+        "t": "Oo, merhaba Dursun. Nereden geliyorsun?",
+        "page": 64,
+        "r": [
+         14.24,
+         34.87,
+         38.41,
+         3.13
+        ]
+       },
+       {
+        "sp": "Dursun",
+        "t": "Yüzme havuzundan geliyorum. Ben yüzmeyi çok severim.",
+        "page": 64,
+        "r": [
+         14.24,
+         38.1,
+         39.37,
+         3.14
+        ]
+       },
+       {
+        "sp": "Temel",
+        "t": "Ben de yüzmeyi severim. Peki, İzo sen yüzmeyi sever misin?",
+        "page": 64,
+        "r": [
+         14.24,
+         41.34,
+         36.89,
+         3.13
+        ]
+       },
+       {
+        "sp": "İzo",
+        "t": "Ben yüzme bilmem.",
+        "page": 64,
+        "r": [
+         14.24,
+         44.57,
+         21.84,
+         1.52
+        ]
+       },
+       {
+        "sp": "Dursun",
+        "t": "Öğrenmek ister misin?",
+        "page": 64,
+        "r": [
+         14.24,
+         46.19,
+         27.93,
+         1.51
+        ]
+       },
+       {
+        "sp": "İzo",
+        "t": "Tabii ki isterim.",
+        "page": 64,
+        "r": [
+         14.24,
+         47.8,
+         17.87,
+         1.96
+        ]
+       },
+       {
+        "sp": "Temel",
+        "t": "İzo, sen ne yapmayı seversin?",
+        "page": 64,
+        "r": [
+         14.24,
+         55.78,
+         33.34,
+         1.96
+        ]
+       },
+       {
+        "sp": "İzo",
+        "t": "Oyun oynamayı ve gezmeyi severim.",
+        "page": 64,
+        "r": [
+         14.24,
+         57.77,
+         36.57,
+         1.51
+        ]
+       },
+       {
+        "sp": "Temel",
+        "t": "Peki, kiminle oyun oynarsın?",
+        "page": 64,
+        "r": [
+         14.24,
+         59.38,
+         32.13,
+         1.52
+        ]
+       },
+       {
+        "sp": "İzo",
+        "t": "Uzaylı arkadaşlarımla oynarım.",
+        "page": 64,
+        "r": [
+         14.24,
+         61.0,
+         31.81,
+         1.96
+        ]
+       },
+       {
+        "sp": "Temel",
+        "t": "Spor yapmayı sever misin?",
+        "page": 64,
+        "r": [
+         14.12,
+         73.66,
+         30.81,
+         1.51
+        ]
+       },
+       {
+        "sp": "İzo",
+        "t": "Evet, spor yapmayı çok severim.",
+        "page": 64,
+        "r": [
+         14.12,
+         75.27,
+         32.71,
+         1.52
+        ]
+       },
+       {
+        "sp": "Temel",
+        "t": "Peki, ne yapmayı sevmezsin?",
+        "page": 64,
+        "r": [
+         14.12,
+         76.89,
+         32.83,
+         1.52
+        ]
+       },
+       {
+        "sp": "İzo",
+        "t": "Bisiklet sürmeyi sevmem.",
+        "page": 64,
+        "r": [
+         14.12,
+         78.51,
+         27.09,
+         1.51
+        ]
+       },
+       {
+        "sp": "Temel",
+        "t": "Niçin?",
+        "page": 64,
+        "r": [
+         14.12,
+         80.12,
+         12.54,
+         1.52
+        ]
+       },
+       {
+        "sp": "İzo",
+        "t": "Çünkü uzayda bisiklet sürmek çok zor.",
+        "page": 64,
+        "r": [
+         14.12,
+         81.74,
+         38.33,
+         1.96
+        ]
+       }
+      ]
+     },
+     "parts": [
+      {
+       "page": 64,
+       "r": [
+        11,
+        24.6,
+        81,
+        28.0
+       ]
+      },
+      {
+       "page": 64,
+       "r": [
+        11,
+        53.2,
+        81,
+        36.6
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "65": {
+   "img": "img/dbt/065.jpg",
+   "activities": [
+    {
+     "id": "dbt65-2",
+     "label": "2. etkinlik",
+     "rect": [
+      9,
+      17.4,
+      80,
+      43.0
+     ],
+     "items": [
+      {
+       "type": "blank",
+       "line": [
+        18.77,
+        34.32,
+        52.32
+       ],
+       "text": "kitap okumayı",
+       "id": "dbt65-2-1",
+       "room": [
+        18.44,
+        34.69
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        58.02,
+        75.11,
+        52.32
+       ],
+       "text": "balık tutmayı",
+       "id": "dbt65-2-2",
+       "room": [
+        57.64,
+        75.49
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        22.82,
+        48.15,
+        58.84
+       ],
+       "text": "şarkı söylemeyi severim",
+       "id": "dbt65-2-3",
+       "room": [
+        22.49,
+        48.15
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        58.37,
+        83.7,
+        58.84
+       ],
+       "text": "şarkı söylemeyi sevmem",
+       "id": "dbt65-2-4",
+       "room": [
+        57.99,
+        86.76
+       ]
+      }
+     ]
+    },
+    {
+     "id": "dbt65-3",
+     "label": "3. etkinlik",
+     "rect": [
+      9,
+      60.6,
+      80,
+      32.6
+     ],
+     "items": [
+      {
+       "type": "blank",
+       "line": [
+        69.69,
+        84.63,
+        68.36
+       ],
+       "text": "yüzmek",
+       "g": "b1",
+       "id": "dbt65-3-1",
+       "room": [
+        67.33,
+        86.76
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        51.37,
+        84.85,
+        75.76
+       ],
+       "text": "Beşir yüzmeyi sever.",
+       "g": "b1",
+       "id": "dbt65-3-2",
+       "room": [
+        50.86,
+        86.76
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        30.53,
+        45.46,
+        83.17
+       ],
+       "text": "müzik",
+       "g": "g1",
+       "id": "dbt65-3-3",
+       "room": [
+        27.42,
+        46.94
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        30.53,
+        45.42,
+        84.93
+       ],
+       "text": "dinlemek",
+       "g": "g1",
+       "id": "dbt65-3-4",
+       "room": [
+        27.42,
+        46.94
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        12.16,
+        45.64,
+        90.57
+       ],
+       "text": "Gonca müzik dinlemeyi sever.",
+       "g": "g1",
+       "id": "dbt65-3-5",
+       "room": [
+        10.95,
+        46.94
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        69.69,
+        84.63,
+        83.17
+       ],
+       "text": "gezmek",
+       "g": "a1",
+       "id": "dbt65-3-6",
+       "room": [
+        67.33,
+        86.76
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        51.37,
+        84.85,
+        90.57
+       ],
+       "text": "Ali gezmeyi sever.",
+       "g": "a1",
+       "id": "dbt65-3-7",
+       "room": [
+        50.86,
+        86.76
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        32.82,
+        47.75,
+        11.96
+       ],
+       "text": "futbol",
+       "g": "Hasan futbol oynamayı sever.",
+       "page": 66,
+       "id": "dbt65-3-8",
+       "room": [
+        29.71,
+        49.23
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        32.82,
+        47.71,
+        13.72
+       ],
+       "text": "oynamak",
+       "g": "Hasan futbol oynamayı sever.",
+       "page": 66,
+       "id": "dbt65-3-9",
+       "room": [
+        29.71,
+        49.23
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        14.49,
+        47.93,
+        18.71
+       ],
+       "text": "Hasan futbol oynamayı sever.",
+       "g": "Hasan futbol oynamayı sever.",
+       "page": 66,
+       "id": "dbt65-3-10",
+       "room": [
+        13.24,
+        49.23
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        72.03,
+        86.96,
+        11.96
+       ],
+       "text": "balık",
+       "g": "Beşir balık tutmayı sever.",
+       "page": 66,
+       "id": "dbt65-3-11",
+       "room": [
+        69.62,
+        89.14
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        72.03,
+        86.87,
+        13.72
+       ],
+       "text": "tutmak",
+       "g": "Beşir balık tutmayı sever.",
+       "page": 66,
+       "id": "dbt65-3-12",
+       "room": [
+        69.62,
+        89.14
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        53.66,
+        87.14,
+        18.71
+       ],
+       "text": "Beşir balık tutmayı sever.",
+       "g": "Beşir balık tutmayı sever.",
+       "page": 66,
+       "id": "dbt65-3-13",
+       "room": [
+        53.15,
+        89.14
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        32.82,
+        47.75,
+        25.82
+       ],
+       "text": "şarkı",
+       "g": "Gonca şarkı söylemeyi sever.",
+       "page": 66,
+       "id": "dbt65-3-14",
+       "room": [
+        29.71,
+        49.23
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        32.82,
+        47.71,
+        27.59
+       ],
+       "text": "söylemek",
+       "g": "Gonca şarkı söylemeyi sever.",
+       "page": 66,
+       "id": "dbt65-3-15",
+       "room": [
+        29.71,
+        49.23
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        14.49,
+        47.93,
+        32.58
+       ],
+       "text": "Gonca şarkı söylemeyi sever.",
+       "g": "Gonca şarkı söylemeyi sever.",
+       "page": 66,
+       "id": "dbt65-3-16",
+       "room": [
+        13.24,
+        49.23
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        72.03,
+        86.96,
+        25.82
+       ],
+       "text": "fotoğraf",
+       "g": "Ali fotoğraf çekmeyi sever.",
+       "page": 66,
+       "id": "dbt65-3-17",
+       "room": [
+        69.62,
+        89.14
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        72.03,
+        86.87,
+        27.59
+       ],
+       "text": "çekmek",
+       "g": "Ali fotoğraf çekmeyi sever.",
+       "page": 66,
+       "id": "dbt65-3-18",
+       "room": [
+        69.62,
+        89.14
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        53.66,
+        87.14,
+        32.58
+       ],
+       "text": "Ali fotoğraf çekmeyi sever.",
+       "g": "Ali fotoğraf çekmeyi sever.",
+       "page": 66,
+       "id": "dbt65-3-19",
+       "room": [
+        53.15,
+        89.14
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        32.82,
+        47.75,
+        39.69
+       ],
+       "text": "basketbol",
+       "g": "Hasan basketbol oynamayı sever.",
+       "page": 66,
+       "id": "dbt65-3-20",
+       "room": [
+        29.71,
+        49.23
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        32.82,
+        47.71,
+        41.45
+       ],
+       "text": "oynamak",
+       "g": "Hasan basketbol oynamayı sever.",
+       "page": 66,
+       "id": "dbt65-3-21",
+       "room": [
+        29.71,
+        49.23
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        14.49,
+        47.93,
+        46.39
+       ],
+       "text": "Hasan basketbol oynamayı sever.",
+       "g": "Hasan basketbol oynamayı sever.",
+       "page": 66,
+       "id": "dbt65-3-22",
+       "room": [
+        13.24,
+        49.23
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        72.03,
+        86.96,
+        39.69
+       ],
+       "text": "satranç",
+       "g": "Beşir satranç oynamayı sever.",
+       "page": 66,
+       "id": "dbt65-3-23",
+       "room": [
+        69.62,
+        89.14
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        72.03,
+        86.87,
+        41.45
+       ],
+       "text": "oynamak",
+       "g": "Beşir satranç oynamayı sever.",
+       "page": 66,
+       "id": "dbt65-3-24",
+       "room": [
+        69.62,
+        89.14
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        53.66,
+        87.14,
+        46.39
+       ],
+       "text": "Beşir satranç oynamayı sever.",
+       "g": "Beşir satranç oynamayı sever.",
+       "page": 66,
+       "id": "dbt65-3-25",
+       "room": [
+        53.15,
+        89.14
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        32.82,
+        47.75,
+        53.38
+       ],
+       "text": "dans",
+       "g": "Gonca dans etmeyi sever.",
+       "page": 66,
+       "id": "dbt65-3-26",
+       "room": [
+        29.71,
+        49.23
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        32.82,
+        47.71,
+        55.14
+       ],
+       "text": "etmek",
+       "g": "Gonca dans etmeyi sever.",
+       "page": 66,
+       "id": "dbt65-3-27",
+       "room": [
+        29.71,
+        49.23
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        14.49,
+        47.93,
+        60.25
+       ],
+       "text": "Gonca dans etmeyi sever.",
+       "g": "Gonca dans etmeyi sever.",
+       "page": 66,
+       "id": "dbt65-3-28",
+       "room": [
+        13.24,
+        49.23
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        72.03,
+        86.96,
+        53.38
+       ],
+       "text": "köpeğiyle",
+       "g": "Ali köpeğiyle oynamayı sever.",
+       "page": 66,
+       "id": "dbt65-3-29",
+       "room": [
+        69.62,
+        89.14
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        72.03,
+        86.87,
+        55.14
+       ],
+       "text": "oynamak",
+       "g": "Ali köpeğiyle oynamayı sever.",
+       "page": 66,
+       "id": "dbt65-3-30",
+       "room": [
+        69.62,
+        89.14
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        53.66,
+        87.14,
+        60.25
+       ],
+       "text": "Ali köpeğiyle oynamayı sever.",
+       "g": "Ali köpeğiyle oynamayı sever.",
+       "page": 66,
+       "id": "dbt65-3-31",
+       "room": [
+        53.15,
+        89.14
+       ]
+      }
+     ],
+     "tiles": [
+      [
+       9,
+       60.6,
+       80,
+       32.6
+      ],
+      {
+       "r": [
+        11,
+        6.6,
+        81,
+        55.6
+       ],
+       "page": 66
+      }
+     ],
+     "parts": [
+      {
+       "page": 65,
+       "r": [
+        9,
+        60.6,
+        80,
+        32.6
+       ]
+      },
+      {
+       "page": 66,
+       "r": [
+        11,
+        6.6,
+        81,
+        28.0
+       ]
+      },
+      {
+       "page": 66,
+       "r": [
+        11,
+        34.6,
+        81,
+        27.6
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "66": {
+   "img": "img/dbt/066.jpg",
+   "activities": [
+    {
+     "id": "dbt66-3",
+     "label": "3. etkinlik",
+     "rect": [
+      11,
+      6.6,
+      81,
+      55.6
+     ],
+     "items": [],
+     "skip": true,
+     "alias": {
+      "page": 65,
+      "act": "dbt65-3"
+     }
+    },
+    {
+     "id": "dbt66-4",
+     "label": "4. etkinlik",
+     "rect": [
+      11,
+      62.4,
+      81,
+      31.0
+     ],
+     "items": [
+      {
+       "type": "blank",
+       "line": [
+        53.66,
+        85.02,
+        78.41
+       ],
+       "text": "Evet, Onur bisiklet sürmeyi sever.",
+       "id": "dbt66-4-1",
+       "room": [
+        46.19,
+        89.14
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        53.66,
+        85.02,
+        84.64
+       ],
+       "text": "Onur spor yapmayı ve resim çizmeyi sever.",
+       "id": "dbt66-4-2",
+       "room": [
+        46.01,
+        89.14
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        53.66,
+        85.02,
+        90.86
+       ],
+       "text": "Onur balık tutmayı ve yüzmeyi sevmez.",
+       "id": "dbt66-4-3",
+       "room": [
+        45.75,
+        89.14
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "67": {
+   "img": "img/dbt/067.jpg",
+   "activities": [
+    {
+     "id": "dbt67-5",
+     "label": "5. etkinlik",
+     "rect": [
+      9,
+      7.0,
+      80,
+      24.6
+     ],
+     "items": [
+      {
+       "type": "blank",
+       "line": [
+        11.45,
+        27.93,
+        17.24
+       ],
+       "text": "yüzmek",
+       "g": "yüzmek",
+       "id": "dbt67-5-1",
+       "room": [
+        11.12,
+        28.97
+       ]
+      },
+      {
+       "type": "check",
+       "at": [
+        34.1,
+        16.9
+       ],
+       "s": 2.0,
+       "g": "yüzmek",
+       "id": "dbt67-5-2"
+      },
+      {
+       "type": "blank",
+       "line": [
+        11.45,
+        27.93,
+        20.48
+       ],
+       "text": "kitap okumak",
+       "g": "kitap okumak",
+       "id": "dbt67-5-3",
+       "room": [
+        11.03,
+        29.05
+       ]
+      },
+      {
+       "type": "check",
+       "at": [
+        34.1,
+        20.1
+       ],
+       "s": 2.0,
+       "g": "kitap okumak",
+       "id": "dbt67-5-4"
+      },
+      {
+       "type": "blank",
+       "line": [
+        11.45,
+        27.93,
+        23.65
+       ],
+       "text": "futbol oynamak",
+       "g": "futbol oynamak",
+       "id": "dbt67-5-5",
+       "room": [
+        11.12,
+        28.97
+       ]
+      },
+      {
+       "type": "check",
+       "at": [
+        34.1,
+        23.3
+       ],
+       "s": 2.0,
+       "g": "futbol oynamak",
+       "id": "dbt67-5-6"
+      },
+      {
+       "type": "blank",
+       "line": [
+        11.45,
+        27.93,
+        26.88
+       ],
+       "text": "balık tutmak",
+       "g": "balık tutmak",
+       "id": "dbt67-5-7",
+       "room": [
+        11.03,
+        28.97
+       ]
+      },
+      {
+       "type": "check",
+       "at": [
+        41.3,
+        26.5
+       ],
+       "s": 2.0,
+       "g": "balık tutmak",
+       "id": "dbt67-5-8"
+      },
+      {
+       "type": "blank",
+       "line": [
+        11.45,
+        27.93,
+        30.05
+       ],
+       "text": "dans etmek",
+       "g": "dans etmek",
+       "id": "dbt67-5-9",
+       "room": [
+        11.12,
+        28.88
+       ]
+      },
+      {
+       "type": "check",
+       "at": [
+        41.3,
+        29.7
+       ],
+       "s": 2.0,
+       "g": "dans etmek",
+       "id": "dbt67-5-10"
+      },
+      {
+       "type": "blank",
+       "line": [
+        51.19,
+        82.51,
+        20.71
+       ],
+       "text": "Yüzmeyi ve futbol oynamayı severim.",
+       "id": "dbt67-5-11",
+       "room": [
+        50.86,
+        86.59
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        51.19,
+        82.51,
+        26.94
+       ],
+       "text": "Balık tutmayı ve dans etmeyi sevmem.",
+       "id": "dbt67-5-12",
+       "room": [
+        50.86,
+        86.59
+       ]
+      }
+     ]
+    },
+    {
+     "id": "dbt67-6",
+     "label": "6. etkinlik",
+     "rect": [
+      9,
+      39.6,
+      81,
+      31.0
+     ],
+     "items": [
+      {
+       "type": "blank",
+       "line": [
+        59.38,
+        82.82,
+        68.83
+       ],
+       "text": "kardeşimle oynarım",
+       "id": "dbt67-6-1",
+       "room": [
+        58.96,
+        87.03
+       ]
+      }
+     ]
+    },
+    {
+     "id": "dbt67-7",
+     "label": "7. etkinlik",
+     "rect": [
+      9,
+      70.8,
+      81,
+      22.4
+     ],
+     "items": []
+    }
+   ]
+  },
+  "68": {
+   "img": "img/dbt/068.jpg",
+   "activities": [
+    {
+     "id": "dbt68-8a",
+     "label": "8. etkinlik (a)",
+     "rect": [
+      11,
+      12.0,
+      81,
+      41.4
+     ],
+     "items": [
+      {
+       "type": "blank",
+       "line": [
+        70.53,
+        85.95,
+        47.74
+       ],
+       "text": "arkadaşlarıyla",
+       "id": "dbt68-8a-1",
+       "room": [
+        70.15,
+        89.32
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        68.46,
+        84.93,
+        49.5
+       ],
+       "text": "bizimle",
+       "id": "dbt68-8a-2",
+       "room": [
+        68.04,
+        89.32
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        50.97,
+        66.34,
+        51.26
+       ],
+       "text": "benimle",
+       "id": "dbt68-8a-3",
+       "room": [
+        50.59,
+        66.76
+       ]
+      }
+     ]
+    },
+    {
+     "id": "dbt68-8b",
+     "label": "8. etkinlik (b)",
+     "rect": [
+      11,
+      53.4,
+      81,
+      19.8
+     ],
+     "items": [
+      {
+       "type": "blank",
+       "line": [
+        71.76,
+        88.77,
+        59.25
+       ],
+       "text": "Babamla.",
+       "id": "dbt68-8b-1",
+       "room": [
+        69.8,
+        91.7
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        71.76,
+        88.77,
+        63.48
+       ],
+       "text": "Arkadaşlarıyla.",
+       "id": "dbt68-8b-2",
+       "room": [
+        69.8,
+        91.7
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        71.76,
+        88.77,
+        67.66
+       ],
+       "text": "Bizimle.",
+       "id": "dbt68-8b-3",
+       "room": [
+        69.8,
+        91.7
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        71.76,
+        88.77,
+        71.83
+       ],
+       "text": "Benimle.",
+       "id": "dbt68-8b-4",
+       "room": [
+        69.62,
+        91.7
+       ]
+      }
+     ]
+    },
+    {
+     "id": "dbt68-9",
+     "label": "9. etkinlik",
+     "rect": [
+      11,
+      74.4,
+      81,
+      17.0
+     ],
+     "items": [
+      {
+       "type": "blank",
+       "line": [
+        18.81,
+        79.91,
+        83.99
+       ],
+       "text": "öğle yemeğini arkadaşlarımla yerim.",
+       "id": "dbt68-9-1",
+       "room": [
+        17.91,
+        89.49
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        18.81,
+        79.91,
+        90.22
+       ],
+       "text": "okula kardeşimle giderim.",
+       "id": "dbt68-9-2",
+       "room": [
+        17.91,
+        89.49
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "69": {
+   "img": "img/dbt/069.jpg",
+   "activities": [
+    {
+     "id": "dbt69-1",
+     "label": "1. etkinlik",
+     "rect": [
+      9,
+      15.8,
+      80,
+      42.6
+     ],
+     "items": [],
+     "audio": [
+      {
+       "code": "S.062",
+       "rect": [
+        51.09,
+        16.07,
+        10.16,
+        2.35
+       ],
+       "src": "audio/dbt/S062.mp3"
+      }
+     ],
+     "role": {
+      "chars": [
+       "İzo",
+       "Dursun",
+       "Temel"
+      ],
+      "lines": [
+       {
+        "sp": "İzo",
+        "t": "Dursun, sen her zaman yüzer misin?",
+        "page": 69,
+        "r": [
+         12.02,
+         23.39,
+         36.47,
+         1.52
+        ]
+       },
+       {
+        "sp": "Dursun",
+        "t": "Evet, ben her zaman yüzerim.",
+        "page": 69,
+        "r": [
+         12.02,
+         25.01,
+         33.98,
+         1.51
+        ]
+       },
+       {
+        "sp": "İzo",
+        "t": "Peki hangi günler yüzersin?",
+        "page": 69,
+        "r": [
+         12.02,
+         26.62,
+         28.68,
+         1.52
+        ]
+       },
+       {
+        "sp": "Dursun",
+        "t": "Ben hafta içi her gün yüzerim.",
+        "page": 69,
+        "r": [
+         12.02,
+         28.24,
+         34.47,
+         1.52
+        ]
+       },
+       {
+        "sp": "İzo",
+        "t": "Oo! Harika. Peki, havuza ne zaman gidersin?",
+        "page": 69,
+        "r": [
+         12.02,
+         29.86,
+         34.97,
+         3.13
+        ]
+       },
+       {
+        "sp": "Dursun",
+        "t": "Havuza genellikle saat 16.00’da giderim.",
+        "page": 69,
+        "r": [
+         12.02,
+         33.09,
+         36.16,
+         3.58
+        ]
+       },
+       {
+        "sp": "İzo",
+        "t": "Temel, sen de her zaman yüzer misin?",
+        "page": 69,
+        "r": [
+         12.02,
+         42.9,
+         38.07,
+         1.51
+        ]
+       },
+       {
+        "sp": "Temel",
+        "t": "Hayır, İzo. Ben her zaman yüzmem. Bazen yüzerim, bazen futbol oynarım.",
+        "page": 69,
+        "r": [
+         12.02,
+         44.51,
+         38.13,
+         3.14
+        ]
+       },
+       {
+        "sp": "Temel",
+        "t": "Peki, sen ne sıklıkla spor yaparsın?",
+        "page": 69,
+        "r": [
+         12.02,
+         47.75,
+         37.81,
+         1.52
+        ]
+       },
+       {
+        "sp": "İzo",
+        "t": "Ben de her gün iki saat spor yaparım.",
+        "page": 69,
+        "r": [
+         12.02,
+         49.37,
+         37.3,
+         1.96
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": "dbt69-2",
+     "label": "2. etkinlik",
+     "rect": [
+      9,
+      58.6,
+      81,
+      28.4
+     ],
+     "items": [
+      {
+       "type": "blank",
+       "line": [
+        10.13,
+        42.33,
+        85.58
+       ],
+       "text": "Ben sık sık spor yaparım.",
+       "id": "dbt69-2-1",
+       "room": [
+        9.3,
+        46.41
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        50.66,
+        82.82,
+        85.58
+       ],
+       "text": "Hayır, bazen bisiklet sürerim.",
+       "id": "dbt69-2-2",
+       "room": [
+        47.51,
+        86.94
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "70": {
+   "img": "img/dbt/070.jpg",
+   "activities": [
+    {
+     "id": "dbt70-3",
+     "label": "3. etkinlik",
+     "rect": [
+      11,
+      12.6,
+      81,
+      43.0
+     ],
+     "items": []
+    },
+    {
+     "id": "dbt70-4",
+     "label": "4. etkinlik",
+     "rect": [
+      11,
+      56.8,
+      81,
+      30.0
+     ],
+     "items": [
+      {
+       "type": "blank",
+       "line": [
+        28.94,
+        39.07,
+        75.94
+       ],
+       "text": "Her zaman",
+       "id": "dbt70-4-1",
+       "room": [
+        28.94,
+        39.45
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        33.04,
+        41.85,
+        77.82
+       ],
+       "text": "bazen",
+       "id": "dbt70-4-2",
+       "room": [
+        32.8,
+        42.18
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        72.82,
+        84.27,
+        77.82
+       ],
+       "text": "15.00'te",
+       "id": "dbt70-4-3",
+       "room": [
+        72.53,
+        89.14
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        22.69,
+        32.78,
+        79.76
+       ],
+       "text": "Sık sık",
+       "id": "dbt70-4-4",
+       "room": [
+        22.69,
+        33.19
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        15.37,
+        25.51,
+        81.64
+       ],
+       "text": "Hiçbir zaman",
+       "id": "dbt70-4-5",
+       "room": [
+        13.24,
+        25.88
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        53.04,
+        68.19,
+        81.64
+       ],
+       "text": "21.30'da",
+       "id": "dbt70-4-6",
+       "room": [
+        52.8,
+        68.61
+       ]
+      }
+     ],
+     "audio": [
+      {
+       "code": "S.063",
+       "rect": [
+        66.63,
+        57.19,
+        10.16,
+        2.35
+       ],
+       "src": "audio/dbt/S063.mp3"
+      }
+     ]
+    }
+   ]
+  },
+  "71": {
+   "img": "img/dbt/071.jpg",
+   "activities": [
+    {
+     "id": "dbt71-5",
+     "label": "5. etkinlik",
+     "rect": [
+      9,
+      7.0,
+      80,
+      41.0
+     ],
+     "items": [
+      {
+       "type": "uline",
+       "from": [
+        39.12,
+        21.15
+       ],
+       "to": [
+        39.12,
+        22.03
+       ],
+       "g": "Esma",
+       "blue": true,
+       "id": "dbt71-5-1"
+      },
+      {
+       "type": "uline",
+       "from": [
+        39.12,
+        22.03
+       ],
+       "to": [
+        29.96,
+        22.03
+       ],
+       "g": "Esma",
+       "blue": true,
+       "id": "dbt71-5-2"
+      },
+      {
+       "type": "uline",
+       "from": [
+        29.96,
+        22.03
+       ],
+       "to": [
+        29.96,
+        28.67
+       ],
+       "g": "Esma",
+       "blue": true,
+       "id": "dbt71-5-3"
+      },
+      {
+       "type": "uline",
+       "from": [
+        29.96,
+        28.67
+       ],
+       "to": [
+        39.91,
+        28.67
+       ],
+       "g": "Esma",
+       "blue": true,
+       "id": "dbt71-5-4"
+      },
+      {
+       "type": "uline",
+       "from": [
+        39.91,
+        28.67
+       ],
+       "to": [
+        39.91,
+        33.37
+       ],
+       "g": "Esma",
+       "blue": true,
+       "id": "dbt71-5-5"
+      },
+      {
+       "type": "uline",
+       "from": [
+        39.91,
+        33.37
+       ],
+       "to": [
+        41.59,
+        33.37
+       ],
+       "g": "Esma",
+       "blue": true,
+       "id": "dbt71-5-6"
+      },
+      {
+       "type": "uline",
+       "from": [
+        41.59,
+        33.37
+       ],
+       "to": [
+        41.59,
+        34.84
+       ],
+       "g": "Esma",
+       "blue": true,
+       "id": "dbt71-5-7"
+      },
+      {
+       "type": "blank",
+       "line": [
+        31.15,
+        45.02,
+        46.5
+       ],
+       "text": "yere çöp atmaz.",
+       "g": "Esma",
+       "id": "dbt71-5-8",
+       "room": [
+        30.77,
+        46.5
+       ]
+      },
+      {
+       "type": "uline",
+       "from": [
+        59.56,
+        21.15
+       ],
+       "to": [
+        59.56,
+        21.86
+       ],
+       "g": "Zeynep",
+       "blue": true,
+       "id": "dbt71-5-9"
+      },
+      {
+       "type": "uline",
+       "from": [
+        59.56,
+        21.86
+       ],
+       "to": [
+        65.29,
+        21.86
+       ],
+       "g": "Zeynep",
+       "blue": true,
+       "id": "dbt71-5-10"
+      },
+      {
+       "type": "uline",
+       "from": [
+        65.29,
+        21.86
+       ],
+       "to": [
+        65.29,
+        26.44
+       ],
+       "g": "Zeynep",
+       "blue": true,
+       "id": "dbt71-5-11"
+      },
+      {
+       "type": "uline",
+       "from": [
+        65.29,
+        26.44
+       ],
+       "to": [
+        60.26,
+        26.44
+       ],
+       "g": "Zeynep",
+       "blue": true,
+       "id": "dbt71-5-12"
+      },
+      {
+       "type": "uline",
+       "from": [
+        60.26,
+        26.44
+       ],
+       "to": [
+        60.26,
+        25.03
+       ],
+       "g": "Zeynep",
+       "blue": true,
+       "id": "dbt71-5-13"
+      },
+      {
+       "type": "uline",
+       "from": [
+        60.26,
+        25.03
+       ],
+       "to": [
+        55.77,
+        25.03
+       ],
+       "g": "Zeynep",
+       "blue": true,
+       "id": "dbt71-5-14"
+      },
+      {
+       "type": "uline",
+       "from": [
+        55.77,
+        25.03
+       ],
+       "to": [
+        55.77,
+        26.44
+       ],
+       "g": "Zeynep",
+       "blue": true,
+       "id": "dbt71-5-15"
+      },
+      {
+       "type": "uline",
+       "from": [
+        55.77,
+        26.44
+       ],
+       "to": [
+        49.16,
+        26.44
+       ],
+       "g": "Zeynep",
+       "blue": true,
+       "id": "dbt71-5-16"
+      },
+      {
+       "type": "uline",
+       "from": [
+        49.16,
+        26.44
+       ],
+       "to": [
+        49.16,
+        30.08
+       ],
+       "g": "Zeynep",
+       "blue": true,
+       "id": "dbt71-5-17"
+      },
+      {
+       "type": "uline",
+       "from": [
+        49.16,
+        30.08
+       ],
+       "to": [
+        54.63,
+        30.08
+       ],
+       "g": "Zeynep",
+       "blue": true,
+       "id": "dbt71-5-18"
+      },
+      {
+       "type": "uline",
+       "from": [
+        54.63,
+        30.08
+       ],
+       "to": [
+        54.63,
+        32.08
+       ],
+       "g": "Zeynep",
+       "blue": true,
+       "id": "dbt71-5-19"
+      },
+      {
+       "type": "uline",
+       "from": [
+        54.63,
+        32.08
+       ],
+       "to": [
+        58.5,
+        32.08
+       ],
+       "g": "Zeynep",
+       "blue": true,
+       "id": "dbt71-5-20"
+      },
+      {
+       "type": "uline",
+       "from": [
+        58.5,
+        32.08
+       ],
+       "to": [
+        58.5,
+        28.79
+       ],
+       "g": "Zeynep",
+       "blue": true,
+       "id": "dbt71-5-21"
+      },
+      {
+       "type": "uline",
+       "from": [
+        58.5,
+        28.79
+       ],
+       "to": [
+        61.76,
+        28.79
+       ],
+       "g": "Zeynep",
+       "blue": true,
+       "id": "dbt71-5-22"
+      },
+      {
+       "type": "uline",
+       "from": [
+        61.76,
+        28.79
+       ],
+       "to": [
+        61.76,
+        33.43
+       ],
+       "g": "Zeynep",
+       "blue": true,
+       "id": "dbt71-5-23"
+      },
+      {
+       "type": "uline",
+       "from": [
+        61.76,
+        33.43
+       ],
+       "to": [
+        59.12,
+        33.43
+       ],
+       "g": "Zeynep",
+       "blue": true,
+       "id": "dbt71-5-24"
+      },
+      {
+       "type": "uline",
+       "from": [
+        59.12,
+        33.43
+       ],
+       "to": [
+        59.12,
+        34.84
+       ],
+       "g": "Zeynep",
+       "blue": true,
+       "id": "dbt71-5-25"
+      },
+      {
+       "type": "blank",
+       "line": [
+        67.49,
+        84.27,
+        42.1
+       ],
+       "text": "resim çizer.",
+       "g": "Zeynep",
+       "id": "dbt71-5-26",
+       "room": [
+        66.72,
+        86.59
+       ]
+      },
+      {
+       "type": "uline",
+       "from": [
+        78.94,
+        21.15
+       ],
+       "to": [
+        78.94,
+        21.92
+       ],
+       "g": "Ali",
+       "blue": true,
+       "id": "dbt71-5-27"
+      },
+      {
+       "type": "uline",
+       "from": [
+        78.94,
+        21.92
+       ],
+       "to": [
+        72.16,
+        21.92
+       ],
+       "g": "Ali",
+       "blue": true,
+       "id": "dbt71-5-28"
+      },
+      {
+       "type": "uline",
+       "from": [
+        72.16,
+        21.92
+       ],
+       "to": [
+        72.16,
+        24.5
+       ],
+       "g": "Ali",
+       "blue": true,
+       "id": "dbt71-5-29"
+      },
+      {
+       "type": "uline",
+       "from": [
+        72.16,
+        24.5
+       ],
+       "to": [
+        73.74,
+        24.5
+       ],
+       "g": "Ali",
+       "blue": true,
+       "id": "dbt71-5-30"
+      },
+      {
+       "type": "uline",
+       "from": [
+        73.74,
+        24.5
+       ],
+       "to": [
+        73.74,
+        26.73
+       ],
+       "g": "Ali",
+       "blue": true,
+       "id": "dbt71-5-31"
+      },
+      {
+       "type": "uline",
+       "from": [
+        73.74,
+        26.73
+       ],
+       "to": [
+        81.15,
+        26.73
+       ],
+       "g": "Ali",
+       "blue": true,
+       "id": "dbt71-5-32"
+      },
+      {
+       "type": "uline",
+       "from": [
+        81.15,
+        26.73
+       ],
+       "to": [
+        81.15,
+        28.44
+       ],
+       "g": "Ali",
+       "blue": true,
+       "id": "dbt71-5-33"
+      },
+      {
+       "type": "uline",
+       "from": [
+        81.15,
+        28.44
+       ],
+       "to": [
+        82.03,
+        28.44
+       ],
+       "g": "Ali",
+       "blue": true,
+       "id": "dbt71-5-34"
+      },
+      {
+       "type": "uline",
+       "from": [
+        82.03,
+        28.44
+       ],
+       "to": [
+        82.03,
+        29.67
+       ],
+       "g": "Ali",
+       "blue": true,
+       "id": "dbt71-5-35"
+      },
+      {
+       "type": "uline",
+       "from": [
+        82.03,
+        29.67
+       ],
+       "to": [
+        78.33,
+        29.67
+       ],
+       "g": "Ali",
+       "blue": true,
+       "id": "dbt71-5-36"
+      },
+      {
+       "type": "uline",
+       "from": [
+        78.33,
+        29.67
+       ],
+       "to": [
+        78.33,
+        34.84
+       ],
+       "g": "Ali",
+       "blue": true,
+       "id": "dbt71-5-37"
+      },
+      {
+       "type": "uline",
+       "from": [
+        78.33,
+        34.84
+       ],
+       "to": [
+        77.97,
+        34.84
+       ],
+       "g": "Ali",
+       "blue": true,
+       "id": "dbt71-5-38"
+      },
+      {
+       "type": "blank",
+       "line": [
+        67.05,
+        84.41,
+        46.33
+       ],
+       "text": "müzik dinler.",
+       "g": "Ali",
+       "id": "dbt71-5-39",
+       "room": [
+        66.19,
+        86.59
+       ]
+      }
+     ]
+    },
+    {
+     "id": "dbt71-6",
+     "label": "6. etkinlik",
+     "rect": [
+      9,
+      49.4,
+      80,
+      28.0
+     ],
+     "items": [
+      {
+       "type": "blank",
+       "line": [
+        51.32,
+        84.63,
+        55.79
+       ],
+       "text": "Genellikle futbol oynarım.",
+       "id": "dbt71-6-1",
+       "room": [
+        50.42,
+        88.7
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        51.32,
+        84.63,
+        60.72
+       ],
+       "text": "Evet, her zaman erken kalkarım.",
+       "id": "dbt71-6-2",
+       "room": [
+        50.59,
+        88.7
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        51.32,
+        84.63,
+        65.66
+       ],
+       "text": "Evet, bazen geç yatarım.",
+       "id": "dbt71-6-3",
+       "room": [
+        50.59,
+        88.7
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        51.32,
+        84.63,
+        70.53
+       ],
+       "text": "Evet, sık sık spor yaparım.",
+       "id": "dbt71-6-4",
+       "room": [
+        50.59,
+        88.7
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        51.32,
+        84.63,
+        75.47
+       ],
+       "text": "Hiçbir zaman yere çöp atmam.",
+       "id": "dbt71-6-5",
+       "room": [
+        50.59,
+        88.7
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "72": {
+   "img": "img/dbt/072.jpg",
+   "activities": [
+    {
+     "id": "dbt72-1",
+     "label": "1. etkinlik",
+     "rect": [
+      11,
+      13.0,
+      81,
+      21.0
+     ],
+     "items": [],
+     "audio": [
+      {
+       "code": "S.064",
+       "rect": [
+        34.14,
+        13.48,
+        10.16,
+        2.35
+       ],
+       "src": "audio/dbt/S064.mp3"
+      }
+     ]
+    },
+    {
+     "id": "dbt72-2",
+     "label": "2. etkinlik",
+     "rect": [
+      11,
+      35.4,
+      81,
+      31.4
+     ],
+     "items": [],
+     "audio": [
+      {
+       "code": "S.065",
+       "rect": [
+        40.39,
+        35.91,
+        10.16,
+        2.35
+       ],
+       "src": "audio/dbt/S065.mp3"
+      }
+     ]
+    },
+    {
+     "id": "dbt72-3",
+     "label": "3. etkinlik",
+     "rect": [
+      11,
+      66.8,
+      81,
+      22.4
+     ],
+     "items": [],
+     "audio": [
+      {
+       "code": "S.066",
+       "rect": [
+        55.96,
+        67.43,
+        10.16,
+        2.35
+       ],
+       "src": "audio/dbt/S066.mp3"
+      }
+     ]
+    }
+   ]
+  },
+  "73": {
+   "img": "img/dbt/073.jpg",
+   "activities": [
+    {
+     "id": "dbt73-4",
+     "label": "4. etkinlik",
+     "rect": [
+      9,
+      7.0,
+      80,
+      64.0
+     ],
+     "items": [],
+     "audio": [
+      {
+       "code": "S.067",
+       "rect": [
+        50.95,
+        7.34,
+        10.16,
+        2.35
+       ],
+       "src": "audio/dbt/S067.mp3"
+      }
+     ],
+     "role": {
+      "chars": [
+       "Hacivat",
+       "Karagöz"
+      ],
+      "lines": [
+       {
+        "sp": "Hacivat",
+        "t": "Merhaba Karagöz’üm.",
+        "page": 73,
+        "r": [
+         12.3,
+         16.02,
+         28.09,
+         1.96
+        ]
+       },
+       {
+        "sp": "Karagöz",
+        "t": "Merhaba Hacı Cavcav.",
+        "page": 73,
+        "r": [
+         12.3,
+         18.05,
+         28.76,
+         1.96
+        ]
+       },
+       {
+        "sp": "Hacivat",
+        "t": "Karagöz’üm, senin rutinlerin neler?",
+        "page": 73,
+        "r": [
+         12.3,
+         20.09,
+         39.19,
+         1.96
+        ]
+       },
+       {
+        "sp": "Karagöz",
+        "t": "Benim potinlerim neler mi?",
+        "page": 73,
+        "r": [
+         12.3,
+         22.12,
+         32.73,
+         1.96
+        ]
+       },
+       {
+        "sp": "Hacivat",
+        "t": "Hayır Karagöz’üm, rutin diyorum. Yani her gün neler yaparsın?",
+        "page": 73,
+        "r": [
+         12.3,
+         24.15,
+         42.05,
+         3.58
+        ]
+       },
+       {
+        "sp": "Karagöz",
+        "t": "Hım, anladım. Sabah uyanırım, akşam uyurum. Sonra tekrar uyanırım.",
+        "page": 73,
+        "r": [
+         12.3,
+         27.81,
+         42.46,
+         3.58
+        ]
+       },
+       {
+        "sp": "Hacivat",
+        "t": "Bu kadar mı?",
+        "page": 73,
+        "r": [
+         12.3,
+         31.46,
+         20.01,
+         1.96
+        ]
+       },
+       {
+        "sp": "Karagöz",
+        "t": "Aa! Bir de yemek yerim. Peki, sen neler yaparsın?",
+        "page": 73,
+        "r": [
+         12.3,
+         33.49,
+         52.12,
+         1.96
+        ]
+       },
+       {
+        "sp": "Hacivat",
+        "t": "Ben her sabah 06.00’da kalkarım. Önce abdest alır ve namaz kılarım. Sonra kahvaltı ederim. Kahvaltıdan sonra her zaman dişlerimi fırçalarım. Daha sonra da işe giderim.",
+        "page": 73,
+        "r": [
+         12.3,
+         35.52,
+         73.89,
+         5.2
+        ]
+       },
+       {
+        "sp": "Karagöz",
+        "t": "Bunları ben de yaparım Hacı Cavcav.",
+        "page": 73,
+        "r": [
+         12.3,
+         40.79,
+         41.33,
+         1.96
+        ]
+       },
+       {
+        "sp": "Hacivat",
+        "t": "Peki, hobilerin var mı?",
+        "page": 73,
+        "r": [
+         12.3,
+         47.88,
+         27.8,
+         1.96
+        ]
+       },
+       {
+        "sp": "Karagöz",
+        "t": "Fobilerim mi?",
+        "page": 73,
+        "r": [
+         12.3,
+         49.92,
+         20.96,
+         1.96
+        ]
+       },
+       {
+        "sp": "Hacivat",
+        "t": "Yok Karagöz’üm. Hobi diyorum hobi. Yani ne yapmayı seversin?",
+        "page": 73,
+        "r": [
+         12.3,
+         51.95,
+         35.96,
+         3.58
+        ]
+       },
+       {
+        "sp": "Karagöz",
+        "t": "Ben satranç oynamayı ve bisiklet sürmeyi severim.",
+        "page": 73,
+        "r": [
+         12.3,
+         55.6,
+         38.19,
+         3.58
+        ]
+       },
+       {
+        "sp": "Hacivat",
+        "t": "Peki, yüzmeyi sever misin?",
+        "page": 73,
+        "r": [
+         12.3,
+         59.25,
+         32.12,
+         1.96
+        ]
+       },
+       {
+        "sp": "Karagöz",
+        "t": "Hayır, yüzmeyi sevmem.",
+        "page": 73,
+        "r": [
+         12.3,
+         61.29,
+         30.4,
+         1.96
+        ]
+       },
+       {
+        "sp": "Hacivat",
+        "t": "Kiminle satranç oynarsın?",
+        "page": 73,
+        "r": [
+         12.3,
+         63.32,
+         31.46,
+         1.96
+        ]
+       },
+       {
+        "sp": "Karagöz",
+        "t": "Genellikle arkadaşlarımla oynarım. Haydi! Seninle de oynayalım mı?",
+        "page": 73,
+        "r": [
+         12.3,
+         65.35,
+         68.72,
+         1.96
+        ]
+       },
+       {
+        "sp": "Hacivat",
+        "t": "Olur, Karagöz’üm. Oynayalım.",
+        "page": 73,
+        "r": [
+         12.3,
+         67.39,
+         34.53,
+         1.96
+        ]
+       }
+      ]
+     },
+     "parts": [
+      {
+       "page": 73,
+       "r": [
+        9,
+        7.0,
+        80,
+        37.0
+       ]
+      },
+      {
+       "page": 73,
+       "r": [
+        9,
+        46.0,
+        80,
+        24.8
+       ]
+      }
+     ]
+    },
+    {
+     "id": "dbt73-5a",
+     "label": "5. etkinlik (a)",
+     "rect": [
+      9,
+      70.8,
+      40,
+      21.6
+     ],
+     "items": [],
+     "audio": [
+      {
+       "code": "S.068",
+       "rect": [
+        35.77,
+        73.09,
+        10.16,
+        2.35
+       ],
+       "src": "audio/dbt/S068.mp3"
+      }
+     ]
+    },
+    {
+     "id": "dbt73-5b",
+     "label": "5. etkinlik (b)",
+     "rect": [
+      50,
+      70.8,
+      42,
+      21.6
+     ],
+     "items": [
+      {
+       "type": "blank",
+       "line": [
+        52.0,
+        85.6,
+        80.75
+       ],
+       "text": "Pazartesi yüzerim,",
+       "g": "b",
+       "id": "dbt73-5b-1",
+       "room": [
+        50.95,
+        86.67
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        52.0,
+        85.6,
+        82.6
+       ],
+       "text": "Salı günü gezerim,",
+       "g": "b",
+       "id": "dbt73-5b-2",
+       "room": [
+        50.95,
+        86.67
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        52.0,
+        85.6,
+        84.4
+       ],
+       "text": "Çarşamba top oynarım,",
+       "g": "b",
+       "id": "dbt73-5b-3",
+       "room": [
+        50.95,
+        86.67
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        52.0,
+        85.6,
+        86.25
+       ],
+       "text": "Perşembe resim yaparım,",
+       "g": "b",
+       "id": "dbt73-5b-4",
+       "room": [
+        50.95,
+        86.67
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        52.0,
+        85.6,
+        88.05
+       ],
+       "text": "Cuma şarkı söylerim.",
+       "g": "b",
+       "id": "dbt73-5b-5",
+       "room": [
+        50.95,
+        86.67
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

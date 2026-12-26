@@ -62,6 +62,7 @@ svg.lines .rv.on{opacity:1}
 svg.lines .mk{fill:none;stroke:var(--ink-red);stroke-width:.5;stroke-linecap:round;stroke-linejoin:round}
 svg.lines .fl{fill:rgba(255,206,0,.42);stroke:none;mix-blend-mode:multiply}
 svg.lines path.ul{stroke:var(--ink-red);stroke-width:.45}
+svg.lines path.ul.bl{stroke:#1a6fd6;stroke-width:.6}
 .ans.box{display:flex;align-items:center;justify-content:center}
 .ans.box.l{justify-content:flex-start}
 .aud.miss::after{border-style:dashed;border-color:#9aa3aa}
@@ -469,7 +470,7 @@ const SERIES = {
   dk:  {name:'Ders Kitabı 1', color:'#f07d1a', classes:['7A','7B','7C','7D'], start:16},
   dk2: {name:'Ders Kitabı 2', color:'#8e3fb0', classes:['7E','7F','8A','8B','8C'], start:7}
 };
-const DATA = {dk:['dk', 'dk-u2', 'dk-u3'], dk2:['dk2', 'dk2-u7', 'dk2-u8'], dbt:['dbt', 'dbt-u2', 'dbt-u3', 'dbt-u6', 'dbt-u7', 'dbt-u8']};
+const DATA = {dk:['dk', 'dk-u2', 'dk-u3', 'dk-u4'], dk2:['dk2', 'dk2-u7', 'dk2-u8'], dbt:['dbt', 'dbt-u2', 'dbt-u3', 'dbt-u4', 'dbt-u6', 'dbt-u7', 'dbt-u8']};
 const BOOK_TITLE = {dk:'Ders Kitabı 1', dk2:'Ders Kitabı 2', dbt:'Dil Bilgisi ve Telaffuz'};
 const BOOK_COLOR = {dk:'#f07d1a', dk2:'#8e3fb0', dbt:'#3a9a8f'};
 const allClasses = () => Object.values(SERIES).flatMap(x => x.classes);
@@ -602,7 +603,7 @@ function buildPage(book, n, inZoom){
           const d = it.type === 'line'
             ? `M${x1} ${U(y1).toFixed(2)} Q${((x1+x2)/2+.6).toFixed(2)} ${((U(y1)+U(y2))/2-1).toFixed(2)} ${x2} ${U(y2).toFixed(2)}`
             : `M${x1} ${U(y1).toFixed(2)} L${x2} ${U(y2).toFixed(2)}`;
-          const pe = mk('path', {d, pathLength:100}, g, it.type === 'uline' ? 'ul' : '');
+          const pe = mk('path', {d, pathLength:100}, g, it.type === 'uline' ? (it.blue ? 'ul bl' : 'ul') : '');
           if(it.type === 'line' && col) pe.style.stroke = col;
           if(it.type === 'line'){ keep = true; dotAt = dotAt || it.dot || it.from; }
           else gives = true;
