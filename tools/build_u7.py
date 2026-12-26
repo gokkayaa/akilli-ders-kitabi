@@ -76,7 +76,7 @@ page(D, 'dk2', 46, [
 
 # Gizemli Yolculuk: the şifre is the riddle on s.45; "Bilmecede hangi mevsim var?" → kış; şeftali + Uludağ → Bursa
 page(D, 'dk2', 47, [
-    act('dk2-47-8', '8. etkinlik', [5, 4.4, 91, 16.1]),
+    act('dk2-47-8', '8. etkinlik', [5, 4.4, 91, 16.1], [B2(47, 16.27, 'Ben en çok yaz mevsimini seviyorum.', g='a'), B2(47, 18.42, 'Çünkü yazın hava sıcak ve okul tatil.', g='a'), B2(47, 16.12, 'Issık Göl’de yüzerim.', g='b'), B2(47, 18.27, 'Arkadaşlarımla futbol oynarım.', g='b')]),
     act('dk2-47-gy', 'Gizemli Yolculuk', [5, 22.0, 91, 70.5], [
         B2(47, 78.16, 'Aralık, ocak, şubat.', g='ş'), B2(47, 80.30, 'Bu mevsimin ayları.', g='ş'),
         B2(47, 82.45, 'Lapa lapa kar yağar.', g='ş'), B2(47, 84.60, 'Örter bütün dağları.', g='ş'),
@@ -99,7 +99,7 @@ page(D, 'dk2', 49, [
     act('dk2-49-3b', '3. etkinlik (b)', [8, 53.5, 84, 26.5],
         [CK(M49[m], y, 2.0, g=g) for g, (y, ms) in R49.items() for m in ms]),
     act('dk2-49-3c', '3. etkinlik (c)', [8, 80.5, 86, 15.5], [
-        B2(49, 85.72, 'Ben ilkbaharda çiçek toplarım.'), B2(49, 88.79, 'Ben yazın denizde yüzerim.'),
+        B2(49, 85.72, 'Ben ilkbaharda çiçek toplarım.'), B2(49, 88.79, 'Ben yazın Issık Göl’de yüzerim.'),
         LB(24.0, 82.1, 91.75, 'Ben sonbaharda yaprakları toplarım.'), B2(49, 94.67, 'Ben kışın kayak yaparım.')]),
 ])
 
@@ -149,7 +149,7 @@ page(D, 'dk2', 55, [
 ])
 page(D, 'dk2', 56, [
     act('dk2-56-3a', '3. etkinlik (a)', [5, 2.0, 91, 41.5]),
-    act('dk2-56-3b', '3. etkinlik (b)', [5, 44.0, 91, 35.0]),
+    act('dk2-56-3b', '3. etkinlik (b)', [5, 44.0, 91, 35.0], [B2(56, y, t, g='a') for y, t in ((70.69, 'Merhaba, ben Azamat. Şimdi size Bişkek’in hava durumunu sunuyorum.'), (72.84, 'Bişkek’te bugün hava güneşli. Dün hava yağmurluydu.'), (74.99, 'İki gün önce hava güneşliydi. Yarın hava bulutlu olacak.'))]),
     act('dk2-56-3c', '3. etkinlik (c)', [5, 80.0, 91, 15.5],
         MULTI(B2, 56, (89.09, 91.24, 93.38), 'Trabzon’da iki gün önce hava yağmurluydu. Benim şehrimde ise hava güneşliydi.', x=20, g='a', per=24)
         + MULTI(B2, 56, (89.10, 91.25, 93.39), 'Trabzon’da dün hava bulutluydu. Benim şehrimde dün hava yağmurluydu.', x=50, g='b', per=24)
@@ -202,8 +202,8 @@ page(D, 'dk2', 60, [
 ])
 page(D, 'dk2', 61, [
     dict(act('dk2-61-5', '5. etkinlik', [5, 2.0, 91, 19.0], skip=True), alias={'page': 60, 'act': 'dk2-60-5'}),
-    act('dk2-61-6a', '6. etkinlik (a)', [5, 26.4, 91, 46.1]),
-    act('dk2-61-6b', '6. etkinlik (b)', [5, 74.0, 91, 20.0]),
+    act('dk2-61-6a', '6. etkinlik (a)', [5, 26.4, 91, 46.1], [B2(61, 45.26, 'Bişkek')] + [LB(65.9, 92.1, y, t, g=g) for g, y, t in (('1', 48.52, 'Yazın Bişkek’te hava'), ('1', 50.66, 'sıcaklığı 35 derecedir.'), ('2', 54.45, 'Bişkek’in rengi yeşildir.'), ('3', 59.66, 'Bu mevsimde parka gideriz.'), ('3', 61.81, 'Bisiklet süreriz.'), ('3', 63.95, 'Dondurma yeriz.'), ('4', 67.02, 'Çantanıza şapka, güneş'), ('4', 69.17, 'gözlüğü ve tişört'), ('4', 71.31, 'koymayı unutmayın.'))]),
+    act('dk2-61-6b', '6. etkinlik (b)', [5, 74.0, 91, 20.0], [B2(61, y, t, g='a') for y, t in ((79.64, 'Erzurum’da kışın hava çok soğuk olur. Bişkek’te de kışın kar yağar.'), (81.94, 'Erzurum, Bişkek’ten daha soğuktur.'), (84.24, 'Erzurum’un rengi beyaz, Bişkek’in rengi yeşildir.'), (86.54, 'Erzurum’da kayak yaparız. Bişkek’te bisiklet süreriz.'), (88.83, 'Bence iki şehir de çok güzel.'))]),
 ])
 page(D, 'dk2', 62, [
     act('dk2-62-1', 'Söz Varlığı 1', [5, 8.5, 91, 37.0], audio=AUD('dk2', 62, 'M.020')),

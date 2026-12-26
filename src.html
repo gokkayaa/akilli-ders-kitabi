@@ -618,7 +618,7 @@ function buildPage(book, n, inZoom){
           gives = true;
         } else if(it.type === 'fill'){
           const [x,y,w,h] = it.rect;
-          mk('rect', {x, y:U(y), width:w, height:U(h), rx:.6}, g, 'rv fl');
+          const r = it.round ? mk('ellipse', {cx:x + w/2, cy:U(y + h/2), rx:w/2, ry:U(h/2)}, g, 'rv fl') : mk('rect', {x, y:U(y), width:w, height:U(h), rx:.6}, g, 'rv fl'); if(it.color) r.style.fill = it.color;
           gives = true;
         }
       }
@@ -684,7 +684,7 @@ function fit(root){
       return;
     }
     blanks.push({s, pg, ph, a:s.dataset.a, x0:+s.dataset.x0, x1:+s.dataset.x1, ly:+s.dataset.ly, hh:+s.dataset.h,
-      r0:+(s.dataset.r0 || s.dataset.x0), r1:+(s.dataset.r1 || s.dataset.x1), tx:s.querySelector('.tx')});
+      r0:+(s.dataset.r0 || s.dataset.x0), r1:s.dataset.r1 > +s.dataset.x1 ? +s.dataset.r1 : s.dataset.x1 - .3, tx:s.querySelector('.tx')});
   });
   for(const b of blanks){
     let cap = b.hh;

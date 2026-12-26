@@ -901,7 +901,7 @@
         87.93,
         78.11
        ],
-       "text": "……lıyım.",
+       "text": "Kırgızistanlıyım.",
        "id": "dbt16-2-1",
        "room": [
         58.26,
@@ -915,7 +915,7 @@
         88.11,
         86.34
        ],
-       "text": "Ben ……’da yaşıyorum.",
+       "text": "Ben Bişkek’te yaşıyorum.",
        "id": "dbt16-2-2",
        "room": [
         54.54,
@@ -1091,7 +1091,7 @@
         86.0,
         80.8
        ],
-       "text": "……, sen nerelisin?",
+       "text": "Azamat, sen nerelisin?",
        "id": "dbt17-6-1",
        "room": [
         49.36,
@@ -1105,7 +1105,7 @@
         86.0,
         83.8
        ],
-       "text": "……lıyım.",
+       "text": "Kırgızistanlıyım.",
        "id": "dbt17-6-2",
        "room": [
         49.36,
@@ -1133,7 +1133,7 @@
         86.0,
         89.9
        ],
-       "text": "……’da yaşıyorum.",
+       "text": "Bişkek’te yaşıyorum.",
        "id": "dbt17-6-4",
        "room": [
         49.36,
@@ -1686,7 +1686,7 @@
         74,
         2.4
        ],
-       "text": "Merhaba. Benim adım ……. Ben …… yaşındayım.",
+       "text": "Merhaba. Benim adım Azamat. Ben on iki yaşındayım.",
        "align": "l",
        "g": "kendi",
        "id": "dbt20-4-7"

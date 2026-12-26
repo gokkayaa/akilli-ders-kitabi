@@ -33,9 +33,9 @@ page(D, 'dk', 40, [
         OPT(59.1, 38.9, g='y'), OPT(59.1, 43.3, w=14.5, g='y'),
         OPT(90.3, 38.9, g='p'), OPT(90.3, 43.3, g='p'), OPT(90.3, 47.6, g='p')]),
     act('dk40-4', '4. etkinlik', [4, 51.0, 93, 44.5],
-        [UL([68.1, 90.2], [75.9, 90.2]), UL([66.9, 93.4], [70.9, 93.4]), UL([72.0, 93.4], [76.0, 93.4]), UL([77.1, 93.3], [81.1, 93.3])]
-        + ON(41, UL([22.2, 8.55], [27.4, 8.55]), UL([20.8, 13.05], [26.0, 13.05]), UL([26.7, 13.2], [31.9, 13.2]),
-             UL([33.8, 13.15], [39.0, 13.15]), UL([71.7, 7.15], [76.9, 7.15]), UL([19.1, 41.05], [30.3, 41.05])),
+        [UL([69.0, 90.3], [73.4, 90.3]), UL([66.8, 93.35], [71.3, 93.35]), UL([72.2, 93.35], [75.9, 93.35]), UL([76.8, 93.35], [81.5, 93.35])]
+        + ON(41, UL([22.4, 8.55], [28.8, 8.55]), UL([21.0, 13.15], [25.5, 13.15]), UL([26.4, 13.15], [31.6, 13.15]),
+             UL([34.2, 13.15], [37.2, 13.15]), UL([73.7, 5.55], [81.4, 5.55]), UL([21.7, 41.05], [29.6, 41.05])),
         audio=AUD('dk', 40, 'S.026'), tiles=[[4, 51.0, 93, 44.5], {'r': [6, 2.5, 88, 58.0], 'page': 41}], cols=2, nums=False),
 ])
 page(D, 'dk', 41, [
@@ -79,9 +79,14 @@ page(D, 'dk', 43, [
 
 # ---- Dinleme (listening scripts from the teacher's guide decide the answers)
 C44 = [17.1, 39.4, 61.4, 83.5]
+# s.44-3: the numbered dots of pictures 3 and 4 (pixels of a 1300 px wide crop of the row), joined in order
+D44 = lambda x, y: [round(6 + 89 * x / 1300, 2), round(44 + 15 * (y - 757) / 278, 2)]
+K3 = ((793, 823), (870, 848), (826, 883), (745, 859), (764, 953), (824, 975), (860, 940))
+K4 = ((1184, 836), (1158, 857), (1073, 942), (1054, 981), (1085, 965), (1077, 958), (1160, 868), (1178, 877), (1200, 858))
 page(D, 'dk', 44, [
     act('dk44-1', '1. ve 2. etkinlik', [5, 8.0, 91.0, 32.0], audio=AUD('dk', 44, 'S.029') + AUD('dk', 44, 'S.030')),
-    act('dk44-3', '3. etkinlik', [5, 40.5, 90, 20.5], [B1(44, 59.69, 'sıra', x=15), B1(44, 59.70, 'sandalye', x=40)]),
+    act('dk44-3', '3. etkinlik', [5, 40.5, 90, 20.5], [B1(44, 59.69, 'sıra', x=15), B1(44, 59.70, 'sandalye', x=40), *[dict(UL(D44(*a), D44(*b), g='kutu')) for a, b in ((K3[0], K3[1]), (K3[1], K3[2]), (K3[2], K3[3]), (K3[3], K3[4]), (K3[4], K3[5]), (K3[5], K3[6]))], B1(44, 59.70, 'kutu', x=62, g='kutu'),
+        *[UL(D44(*a), D44(*b), g='kalem') for a, b in ((K4[0], K4[1]), (K4[1], K4[2]), (K4[2], K4[3]), (K4[3], K4[4]), (K4[5], K4[6]), (K4[7], K4[8]))], B1(44, 59.70, 'kalem', x=84, g='kalem')]),
     act('dk44-4', '4. etkinlik', [5, 61.0, 90, 34.5],
         [CK(C44[2], 79.4, 2.4), CK(C44[3], 79.4, 2.4), CK(C44[1], 93.7, 2.4), CK(C44[2], 93.7, 2.4), CK(C44[3], 93.7, 2.4)],
         audio=AUD('dk', 44, 'S.031')),
@@ -105,7 +110,7 @@ page(D, 'dk', 46, [
     act('dk46-sv2', 'Söz Varlığı 2', [4, 61.0, 92, 27.0], [
         B1(46, 69.87, 'bir çanta var'), B1(46, 74.05, 'Sınıfta bir cetvel'),
         B1(46, 78.28, 'Sınıfta bir', x=75), B1(46, 78.27, 'var', x=88),
-        B1(46, 82.46, 'bir kalemtıraş var'), B1(46, 86.64, 'Sınıfta altı defter')]),
+        B1(46, 82.46, 'bir kalemtıraş var'), B1(46, 86.64, 'Sınıfta beş defter')]),
     act('dk46-sv3', 'Söz Varlığı 3', [5, 88.5, 90, 7.5], [B1(46, 93.69, 'on kalemim var')]),
 ])
 page(D, 'dk', 47, [
@@ -124,7 +129,7 @@ page(D, 'dk', 49, [
         B1(49, 66.34, 'nerede', x=30, g='n'), B1(49, 69.11, 'sınıfta', x=30, g='n'),
         B1(49, 66.34, 'öğrenci', x=75, g='ö'), B1(49, 69.12, 'Evet', x=70, g='ö'), B1(49, 69.11, 'o öğrenci', x=80, g='ö'),
         B1(49, 75.51, 'defter', x=32, g='d'), LB(20.9, 38.6, 78.33, 'Sınıfta beş defter var', g='d'),
-        B1(49, 75.51, 'kaç sıra', x=78)]),
+        B1(49, 75.51, 'kaç sıra', x=78, g='s'), LB(68.2, 88.1, 78.33, 'Sınıfta dokuz sıra var', g='s')]),
     act('dk49-1b', 'Yazma 1 (b)', [5, 81.0, 90, 15.0], [
         B1(49, 88.60, 'Sınıfta kaç tahta var', x=30, g='t'), B1(49, 91.42, 'Sınıfta bir tahta var', x=30, g='t'),
         B1(49, 88.60, 'Sınıfta kaç öğretmen var', x=75, g='ö'), B1(49, 91.42, 'Sınıfta bir öğretmen var', x=75, g='ö')]),
@@ -191,7 +196,7 @@ page(D, 'dk', 56, [
         TX([62.6, 33.6, 25.4, 2.8], 'Okulda kaç sınıf var?', g='b'), CK(57.4, 45.6, 2.4, g='b'),
         TX([62.2, 49.1, 25.2, 2.8], 'Okulda kaç öğretmen var?', g='c'), CK(94.0, 61.9, 2.4, g='c')]),
     act('dk56-6', '6. etkinlik', [5, 73.0, 90, 23.0], [
-        B1(56, 85.12, 'beş', x=26), B1(56, 85.12, 'elli', x=46), B1(56, 85.12, 'doksan', x=70),
+        B1(56, 85.12, 'üç', x=26), B1(56, 85.12, 'yirmi', x=46), B1(56, 85.12, 'kırk', x=70),
         B1(56, 87.64, 'sınıflar ve tuvalet', x=35), B1(56, 87.64, 'katta kütüphane ve', x=70), B1(56, 90.16, 'laboratuvar var', x=15),
         B1(56, 90.16, 'yüzme havuzu', x=45)]),
 ])
@@ -215,9 +220,8 @@ page(D, 'dk', 60, [
         B1(60, 82.95, '20.', x=33), B1(60, 85.93, 'otuzuncu', x=49), B1(60, 82.94, '40.', x=66), B1(60, 85.93, 'ellinci', x=82)]),
 ])
 C61 = [69.4, 77.7, 86.1]; R61 = [13.6, 16.5, 19.4, 22.2, 25.1]
-ECE = ['Merhaba! Ben Ece. Benim okulum dört katlı. Bahçede basket sahası var.', 'Birinci katta spor salonu, yüzme havuzu ve kantin var.',
-       'İkinci katta müdür odası, sınıflar, tuvalet ve kütüphane var.', 'Üçüncü katta öğretmenler odası, sınıflar, tuvalet ve müzik odası var.',
-       'Dördüncü katta kantin, tuvalet ve konferans salonu var.']
+ECE = ['Merhaba! Ben Azamat. Benim okulum üç katlı. Bahçede futbol sahası var.', 'Birinci katta spor salonu, kantin ve tuvalet var.',
+       'İkinci katta müdür odası, sınıflar, tuvalet ve kütüphane var.', 'Üçüncü katta sınıflar, laboratuvar ve müzik odası var.']
 page(D, 'dk', 61, [
     act('dk61-2a', 'Yazma 2 (a)', [5, 4.0, 90, 23.5],
         [CK(C61[0], R61[0], 2.2), CK(C61[1], R61[1], 2.2), CK(C61[2], R61[1], 2.2), CK(C61[1], R61[2], 2.2), CK(C61[0], R61[3], 2.2), CK(C61[2], R61[4], 2.2)]),

@@ -46,7 +46,7 @@ page(D, 'dk', 97, [
 ])
 page(D, 'dk', 98, [
     act('dk98-5', '5. etkinlik', [5, 3.6, 90, 25.6], [CIRC('dk', 98, w, p) for w, p in (('okula', (40, 13.3)), ('servisle', (57.5, 20.2)), ('zarf', (32.5, 23.6)))]
-        + [ELC(31.2, 16.95, 14.4, 2.7), ELC(26.2, 27.1, 8.2, 2.7)]),
+        + [ELC(31.6, 16.95, 13.2, 2.7), ELC(26.4, 27.1, 7.0, 2.7)]),
     act('dk98-6', '6. etkinlik', [5, 31.4, 90, 23.2], [B1(98, 44.66, 'yatmak', x=14), B1(98, 44.67, 'servise binmek', x=50), B1(98, 52.97, 'eve gelmek', x=20), B1(98, 52.97, 'okuldan çıkmak', x=45)]),
     act('dk98-7a', '7. etkinlik (a)', [5, 55.4, 91, 17.8], [it for x, a, b in ((28, 'yemek', 'yemek'), (42, 'servise', 'binmek'), (57, 'dinlenmek', ''), (71, 'el, yüz', 'yıkamak'), (86, 'ders', 'çalışmak'))
         for it in [B1(98, 69.7, a, x=x, g=str(x))] + ([B1(98, 71.85, b, x=x, g=str(x))] if b else [])]),

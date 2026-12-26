@@ -96,7 +96,12 @@ page(DK, 'dk', 16, [
 # ---- s.17
 page(DK, 'dk', 17, [
     dict(act('dk17-3', '3. etkinlik', [3.5, 3.0, 93.5, 55.7], skip=True), alias={'page': 16, 'act': 'dk16-3'}),
-    act('dk17-4', '4. etkinlik', [4, 61.7, 93, 33.6], [
+    # 4a: every word in the colour of its box, one circle per letter; the letters left over give the question
+    act('dk17-4', '4. etkinlik', [4, 61.7, 93, 33.6], [{'type': 'fill', 'rect': [round(x - 1.65, 2), round(y - 1.3, 2), 3.3, 2.6], 'round': True, 'color': c, 'g': w}
+        for w, c, pts in (('m', 'rgba(247,220,60,.55)', ((41.8, 74.8), (41.5, 77.0), (41.6, 79.1), (41.6, 81.4), (41.6, 83.9), (44.6, 84.4), (47.5, 83.5))),
+            ('h', 'rgba(245,150,80,.5)', ((47.2, 78.7), (47.4, 76.3), (47.3, 74.3), (47.8, 72.4), (49.6, 70.5), (52.3, 71.1), (53.0, 73.2), (53.3, 75.5), (53.6, 77.6))),
+            ('b', 'rgba(90,190,130,.5)', ((54.1, 81.7), (54.0, 83.9), (57.0, 84.9), (57.8, 82.8), (57.9, 80.9), (58.0, 79.0), (58.3, 77.2), (58.6, 75.2), (59.2, 73.1), (60.0, 71.4), (62.8, 70.7), (63.4, 72.8))),
+            ('o', 'rgba(95,130,215,.5)', ((64.3, 76.8), (64.2, 78.9), (64.2, 80.9), (64.1, 82.6), (65.8, 84.1), (68.3, 82.8), (68.6, 80.9), (69.0, 78.9), (69.5, 77.0), (70.2, 75.0), (71.0, 73.2)))) for x, y in pts] + [
         NUM(32.9, 93.6, 'A', 3, 2.6), NUM(38.3, 93.6, 'D', 3, 2.6), NUM(43.6, 93.6, 'I', 3, 2.6),
         NUM(49.0, 93.6, 'N', 3, 2.6), NUM(56.4, 93.6, 'N', 3, 2.6), NUM(61.8, 93.6, 'E', 3, 2.6)]),
 ])
@@ -106,15 +111,15 @@ page(DK, 'dk', 18, [
         LN([42.6, 13.3], [51.4, 22.6], dot=[43.6, 13.3]), LN([42.6, 18.0], [51.4, 8.7], dot=[43.6, 18.0]),
         LN([42.6, 22.6], [51.4, 18.0], dot=[43.6, 22.6])]),
     act('dk18-6', '6. etkinlik', [4, 25.2, 92, 30.6], [
-        BL('dk18', 42.6, 'Merhaba'), BL('dk18', 44.9, 'adın ne', x=60), BL('dk18', 47.4, 'Benim adım ……'),
+        BL('dk18', 42.6, 'Merhaba'), BL('dk18', 44.9, 'Azamat', x=35, g='2'), BL('dk18', 44.9, 'adın ne', x=60, g='2'), BL('dk18', 47.4, 'Benim adım Nurlan'),
         BL('dk18', 49.7, 'Memnun'), BL('dk18', 52.1, 'Ben', x=30), BL('dk18', 52.1, 'memnun oldum', x=50)]),
-    act('dk18-gy', 'Gizemli Yolculuk', [7, 55.9, 90, 39.7], [BL('dk18', 70.1, 'Benim adım ……')]),
+    act('dk18-gy', 'Gizemli Yolculuk', [7, 55.9, 90, 39.7], [BL('dk18', 70.1, 'Benim adım Azamat.')]),
 ])
 # ---- s.19 (+ s.20 üst: Dinleme 1'in devamı)
 din19 = dict(head=[0, 63.2, 100, 10.5], tiles=[[7.5, 73.9, 86, 17.4], {'r': [7.5, 3.4, 85, 18.5], 'page': 20}, {'r': [4, 23.6, 88.5, 18.6], 'page': 20}], cols=1)
 page(DK, 'dk', 19, [
     act('dk19-sv', 'Söz Varlığı 1', [0, 1.2, 100, 52.1], [
-        BL('dk19', 18.9, 'Merhaba', h=1.9), BL('dk19', 26.5, 'Benim adım ……', h=1.9),
+        BL('dk19', 18.9, 'Merhaba', h=1.9), BL('dk19', 26.5, 'Benim adım Ali.', h=1.9),
         BL('dk19', 34.0, 'öğrenciyim', h=1.9), BL('dk19', 41.3, 'Ben de memnun oldum.', h=1.9)]),
     act('dk19-din', 'Dinleme 1', [0, 62.8, 100, 30.0], audio=AUD('dk', 19, 'S.012'), **din19),
 ], [link([30.0, 58.3, 31.6, 2.3], 'dbt', 8, 'Dil Bilgisi ve Telaffuz Kitabı s.8', {'act': 'dbt11-4'})])
@@ -164,9 +169,9 @@ page(DK, 'dk', 24, [
     act('dk24-1', 'Konuşma 1', [3, 2.6, 92, 54.8]),
     act('dk24-2', '2. etkinlik', [3, 57.8, 49, 35.2], audio=AUD('dk', 24, 'S.015')),
     act('dk24-3', '3. etkinlik', [52, 57.8, 45, 36.0], [
-        BL('dk24', 78.7, 'Merhaba. Benim adım ……. ', h=1.8), BL('dk24', 80.8, 'Ben öğrenciyim.', h=1.8),
-        BL('dk24', 83.0, '…… yaşındayım.', h=1.8), BL('dk24', 85.1, 'Ben ……lıyım.', h=1.8),
-        BL('dk24', 87.2, 'Ben …… ve Türkçe konuşuyorum.', h=1.8)]),
+        BL('dk24', 78.7, 'Merhaba. Benim adım Azamat.', h=1.8), BL('dk24', 80.8, 'Ben öğrenciyim.', h=1.8),
+        BL('dk24', 83.0, 'On iki yaşındayım.', h=1.8), BL('dk24', 85.1, 'Ben Kırgızistanlıyım.', h=1.8),
+        BL('dk24', 87.2, 'Kırgızca ve Türkçe konuşuyorum.', h=1.8)]),
 ])
 # ---- s.25 alfabe
 LET = [  # (x0, x1, y, letter, row)
@@ -182,7 +187,7 @@ page(DK, 'dk', 26, [
     act('dk26-2', '2. etkinlik', [4, 2.2, 92, 36.4],
         R26(60.5, 16.3, 'ıspanak', 16.8) + R26(47.0, 22.4, 'okul', 22.8) + R26(33.4, 28.5, 'üzüm', 28.9) + R26(60.5, 34.6, 'öğretmen', 35.0),
         audio=AUD('dk', 26, 'S.016')),
-    act('dk26-3', '3. etkinlik', [4, 39.2, 92, 20.0], audio=AUD('dk', 26, 'S.017')),
+    act('dk26-3', '3. etkinlik', [4, 39.2, 92, 20.0], [BL('dk26', 51.6, 'adım', x=30, g='a'), BL('dk26', 51.6, '15 yaşındayım. Türkiyeliyim', x=60, g='b'), BL('dk26', 54.2, 'Ankara’da', x=25), BL('dk26', 54.2, 'Türkçe', x=60)], audio=AUD('dk', 26, 'S.017')),
     act('dk26-4', '4. etkinlik', [4, 62.0, 92, 29.6], [
         LB(44.9, 65.7, 71.1, 'Senin adın ne'), BL('dk26', 73.6, 'Merhaba'), LB(33.2, 51.8, 78.6, 'öğrenciyim'),
         BL('dk26', 81.2, 'Memnun oldum.'), BL('dk26', 88.7, 'Güle güle.')]),
@@ -203,11 +208,11 @@ page(DK, 'dk', 28, [
         BL('dk28', 29.0, 'Nerelisin'), BL('dk28', 38.1, 'Merhaba', x=35), BL('dk28', 39.6, 'Nerelisin', x=30),
         BL('dk28', 41.1, 'Somaliliyim', x=35), BL('dk28', 35.1, 'Benim adım'), BL('dk28', 38.1, 'Merhaba Vilora.', x=80),
         BL('dk28', 39.6, 'Nerelisin', x=70), BL('dk28', 41.1, 'Kosovalıyım', x=75)]),
-    act('dk28-6', '6. etkinlik', [3, 43.8, 94, 15.6], [BL('dk28', 56.2, '……lıyım', x=50), BL('dk28', 56.2, 'Türkiyeli', x=85)]),
+    act('dk28-6', '6. etkinlik', [3, 43.8, 94, 15.6], [BL('dk28', 56.2, 'Azamat', x=25), LB(45.6, 57.0, 56.2, 'Kırgızistanlıyım'), BL('dk28', 56.2, 'Türkiyeli', x=85)]),
     act('dk28-sv1', 'Söz Varlığı 1', [3, 59.6, 94, 22.8], [
         BL('dk28', 71.6, 'Ben Senegalliyim.', x=30), BL('dk28', 71.6, 'Ben Romanyalıyım.', x=50),
         BL('dk28', 71.6, 'Ben Kosovalıyım.', x=65), BL('dk28', 71.6, 'Ben Tunusluyum.', x=85)]),
-    act('dk28-sv2', 'Söz Varlığı 2', [3, 82.6, 94, 12.0], [BL('dk28', 93.1, '……lı')]),
+    act('dk28-sv2', 'Söz Varlığı 2', [3, 82.6, 94, 12.0], [BL('dk28', 88.7, 'Nurlan'), BL('dk28', 93.1, 'Kırgızistanlı')]),
 ])
 # ---- s.29
 CK29 = {'Beşir': [(19.6, 51.0), (23.6, 53.3), (40.1, 55.7)], 'Asiya': [(74.9, 51.0), (68.0, 53.3), (91.6, 55.7)],
@@ -227,12 +232,12 @@ page(DK, 'dk', 30, [
         BL('dk30', 44.9, 'Benim adım', g='efe'), BL('dk30', 46.6, 'On üç', g='efe'), BL('dk30', 48.4, 'Türkiyeliyim', g='efe'), BL('dk30', 50.2, 'Türkçe', g='efe'),
         BL('dk30', 61.0, 'on üç', x=35, g='asiya'), BL('dk30', 63.4, 'Bosna-Hersekli', x=35, g='asiya'), BL('dk30', 65.8, 'Boşnakça', x=35, g='asiya'),
         BL('dk30', 58.4, 'Onun adı', g='besir'), BL('dk30', 60.9, 'on bir', x=78, g='besir'), BL('dk30', 63.2, 'Sudanlı', x=78, g='besir'), BL('dk30', 65.6, 'Arapça konuşuyor', x=78, g='besir')]),
-    act('dk30-6', '6. etkinlik', [3, 70.0, 92, 25.0]),
+    act('dk30-6', '6. etkinlik', [3, 70.0, 92, 25.0], [BL('dk30', 85.12, 'adım Azamat', x=30), BL('dk30', 85.13, 'on iki', x=60), BL('dk30', 87.64, 'Kırgızistanlıyım', x=40), BL('dk30', 87.64, 'Bişkek’te', x=70), BL('dk30', 90.16, 'Kırgızca ve Türkçe', x=40)]),
 ])
 # ---- s.31
 page(DK, 'dk', 31, [
     act('dk31-1', 'Söz Varlığı 1', [3, 1.8, 94, 51.4], audio=AUD('dk', 31, 'S.022')),
-    act('dk31-2', '2. etkinlik', [3, 53.6, 94, 13.4], audio=AUD('dk', 31, 'S.023')),
+    act('dk31-2', '2. etkinlik', [3, 53.6, 94, 13.4], [CK(x, y, 2.2) for x, y in ((31.0, 60.9), (45.7, 60.9), (60.4, 64.4), (75.1, 60.8), (89.7, 64.3))], audio=AUD('dk', 31, 'S.023')),
     act('dk31-3', '3. etkinlik', [3, 71.2, 94, 14.2], [
         BL('dk31', 83.9, 'dokuz', x=30), BL('dk31', 81.6, '17', x=50, h=3.4), BL('dk31', 83.9, 'on üç', x=65), BL('dk31', 81.6, '19', x=85, h=3.4)]),
 ])
@@ -251,8 +256,8 @@ page(DK, 'dk', 32, [
         BL('dk32', 64.6, 'İngiltere', x=88, g='c6'), CELL(90.6, 66.4, 'li', 'c6'), CELL(89.3, 69.7, 'ce', 'c6'),
         LB(26.0, 83.5, 80.5, 'Almanyalı. O Almanya’da yaşıyor. Hanna Almanca konuşuyor.'),
         LB(24.5, 83.5, 84.3, 'Sudanlı. O Sudan’da yaşıyor. Beşir Arapça konuşuyor.'),
-        LB(23.3, 83.5, 88.1, '……lıyım. ……’da yaşıyorum. …… konuşuyorum.'),
-        LB(29.5, 83.5, 91.8, '……lı. O ……’da yaşıyor. …… konuşuyor.')]),
+        LB(23.3, 83.5, 88.1, 'Kırgızistanlıyım. Kırgızistan’da yaşıyorum. Kırgızca konuşuyorum.'),
+        LB(29.5, 83.5, 91.8, 'Kırgızistanlı. O Bişkek’te yaşıyor. Kırgızca konuşuyor.')]),
 ])
 # ---- s.33
 page(DK, 'dk', 33, [
@@ -263,9 +268,9 @@ page(DK, 'dk', 33, [
 page(DK, 'dk', 34, [
     act('dk34-1', 'Konuşma 1', [3, 2.0, 94, 47.4]),
     act('dk34-2', '2. etkinlik', [3, 49.8, 94, 26.0], [
-        BL('dk34', 58.0, 'Merhaba. Benim adım ……. ', h=1.8), BL('dk34', 60.1, '…… yaşındayım. ……lıyım.', h=1.8),
-        BL('dk34', 62.2, '……’da yaşıyorum.', h=1.8), BL('dk34', 64.3, '…… konuşuyorum.', h=1.8)]),
-    act('dk34-y1', 'Yazma 1', [3, 76.6, 94, 18.2]),
+        BL('dk34', 58.0, 'Merhaba. Benim adım Azamat.', h=1.8), BL('dk34', 60.1, 'On iki yaşındayım. Kırgızistanlıyım.', h=1.8),
+        BL('dk34', 62.2, 'Bişkek’te yaşıyorum.', h=1.8), BL('dk34', 64.3, 'Kırgızca konuşuyorum', h=1.8)]),
+    act('dk34-y1', 'Yazma 1', [3, 76.6, 94, 18.2], [BL('dk34', y, t, x=80) for y, t in ((81.56, 'Azamat'), (83.67, 'ASANOV'), (85.79, '12'), (87.9, 'Erkek'), (90.02, 'Kırgızistan'), (92.13, 'Kırgızca'))]),
 ])
 # ---- s.35
 HG = [  # (cx, y_dots, text, row)  — numbers in the top triangles, words in the bottom ones
@@ -276,10 +281,10 @@ HG = [  # (cx, y_dots, text, row)  — numbers in the top triangles, words in th
     (40.4, 94.8, 'on dokuz', 5), (59.6, 87.5, '20', 5)]
 page(DK, 'dk', 35, [
     act('dk35-2', '2. etkinlik', [52, 2.0, 46, 25.0], [
-        BL('dk35', 11.2, 'Merhaba. Benim adım ……. ', h=1.8), BL('dk35', 13.3, '……lıyım.', h=1.8), BL('dk35', 15.4, '…… yaşındayım.', h=1.8),
-        BL('dk35', 17.6, '……’da yaşıyorum.', h=1.8), BL('dk35', 19.7, '…… konuşuyorum.', h=1.8)]),
+        BL('dk35', 11.2, 'Merhaba. Benim adım Azamat.', h=1.8), BL('dk35', 13.3, 'Kırgızistanlıyım.', h=1.8), BL('dk35', 15.4, 'On iki yaşındayım.', h=1.8),
+        BL('dk35', 17.6, 'Bişkek’te yaşıyorum.', h=1.8), BL('dk35', 19.7, 'Kırgızca ve Türkçe konuşuyorum.', h=1.8)]),
     act('dk35-3', '3. etkinlik', [3, 26.4, 94, 69.6],
-        [LB(round(cx - (2.6 if t.isdigit() else 5.5), 2), round(cx + (2.6 if t.isdigit() else 5.5), 2), y, t, h=(2.4 if t.isdigit() else 2.0), g=f'r{r}') for cx, y, t, r in HG]),
+        [dict(NUM(cx, y - (.95 if t.isdigit() else .85), t, 6 if t.isdigit() else 9, 2.3 if t.isdigit() else 1.8, g=f'r{r}'), color='#123a7a') for cx, y, t, r in HG]),
 ])
 # ---- s.36 TRT
 page(DK, 'dk', 36, [
@@ -349,7 +354,7 @@ page(DBT, 'dbt', 15, [
 ])
 page(DBT, 'dbt', 16, [
     act('dbt16-1', '1. etkinlik', [8, 20.8, 88, 28.4], audio=AUD('dbt', 16, 'S.010')),
-    act('dbt16-2', '2. etkinlik', [8, 49.6, 88, 39.6], [BL('dbt16', 78.1, '……lıyım.'), BL('dbt16', 86.3, 'Ben ……’da yaşıyorum.')]),
+    act('dbt16-2', '2. etkinlik', [8, 49.6, 88, 39.6], [BL('dbt16', 78.1, 'Kırgızistanlıyım.'), BL('dbt16', 86.3, 'Ben Bişkek’te yaşıyorum.')]),
 ])
 page(DBT, 'dbt', 17, [
     act('dbt17-3', '3. etkinlik', [8, 11.4, 82, 21.4]),
@@ -359,8 +364,8 @@ page(DBT, 'dbt', 17, [
         BL('dbt17', 57.8, 'Sen Kongolusun.'), BL('dbt17', 61.6, 'Biz Gineliyiz.'), BL('dbt17', 65.4, 'Ben Suriyeliyim.'),
         BL('dbt17', 69.1, 'O Tunuslu.'), BL('dbt17', 72.9, 'Biz Faslıyız.')]),
     act('dbt17-6', '6. etkinlik', [8, 75.4, 82, 16.0], [
-        LB(53.2, 86.0, 80.8, '……, sen nerelisin?'), LB(53.2, 86.0, 83.8, '……lıyım.'),
-        LB(53.2, 86.0, 86.9, 'Nerede yaşıyorsun?'), LB(53.2, 86.0, 89.9, '……’da yaşıyorum.')]),
+        LB(53.2, 86.0, 80.8, 'Azamat, sen nerelisin?'), LB(53.2, 86.0, 83.8, 'Kırgızistanlıyım.'),
+        LB(53.2, 86.0, 86.9, 'Nerede yaşıyorsun?'), LB(53.2, 86.0, 89.9, 'Bişkek’te yaşıyorum.')]),
 ])
 page(DBT, 'dbt', 18, [
     act('dbt18-7', '7. ve 8. etkinlik', [8, 11.6, 86, 21.2]),
@@ -384,7 +389,7 @@ page(DBT, 'dbt', 20, [
         LN([21.0, 24.3], [41.0, 30.3], g='b', dot=[21.0, 24.3]), BL('dbt20', 37.5, 'on bir yaşındayım.', x=40, g='b'),
         LN([61.2, 24.3], [81.4, 30.3], g='e', dot=[61.2, 24.3]), BL('dbt20', 37.5, 'on üç yaşındayım.', x=80, g='e'),
         LN([81.3, 24.3], [61.4, 30.3], g='h', dot=[81.3, 24.3]), BL('dbt20', 37.5, 'on iki yaşındayım.', x=60, g='h'),
-        TX([15.2, 43.2, 74, 2.4], 'Merhaba. Benim adım ……. Ben …… yaşındayım.', 'l', g='kendi')]),
+        TX([15.2, 43.2, 74, 2.4], 'Merhaba. Benim adım Azamat. Ben on iki yaşındayım.', 'l', g='kendi')]),
     act('dbt20-t1', 'Telaffuz 1', [8, 48.4, 84, 27.6], audio=AUD('dbt', 20, 'S.013')),
     act('dbt20-t2', 'Telaffuz 2', [8, 76.4, 84, 16.4], audio=AUD('dbt', 20, 'S.014')),
 ])
@@ -393,12 +398,10 @@ page(DBT, 'dbt', 21, [
     act('dbt21-4', '4. etkinlik', [8, 65.6, 84, 26.0], audio=AUD('dbt', 21, 'S.016')),
 ])
 
-# ---- underlines on s.27 come from the slide images (thin strokes): pick them from the mapped slide data
-SL = json.load(open(sys.argv[2]))
-ul = [a for a in SL if a['page'] == ['dk', 27] and a['kind'] == 'line' and abs(a['from'][1] - a['to'][1]) < 0.5]
-ul.sort(key=lambda a: (a['from'][0] > 50, a['from'][1]))
+# ---- underlines on s.27 (taken from the slide images)
+UL27 = [([15.68, 67.04], [24.43, 67.04]), ([13.55, 78.12], [20.73, 78.12]), ([15.68, 88.85], [23.29, 88.85]), ([83.54, 66.08], [90.71, 66.08]), ([56.69, 78.79], [64.56, 78.79])]
 A27 = DK['27']['activities'][2]
-A27['items'] = [dict(UL(a['from'], a['to']), id=f'dk27-3-{k+1}') for k, a in enumerate(ul)]
+A27['items'] = [dict(UL(a, b), id=f'dk27-3-{k+1}') for k, (a, b) in enumerate(UL27)]
 
 U1 = lambda a, b: [{'no': 1, 'title': 'Merhaba', 'from': a, 'to': b}]
 for name, store, aspect, title, units in (('dk', DK, 0.7855, 'Ders Kitabı 1', U1(15, 38)), ('dbt', DBT, 0.6669, 'Dil Bilgisi ve Telaffuz Kitabı', U1(7, 21))):

@@ -793,7 +793,68 @@
       91,
       16.1
      ],
-     "items": []
+     "items": [
+      {
+       "type": "blank",
+       "line": [
+        7.23,
+        47.44,
+        16.27
+       ],
+       "text": "Ben en çok yaz mevsimini seviyorum.",
+       "g": "a",
+       "id": "dk2-47-8-1",
+       "room": [
+        7.01,
+        48.01
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        7.23,
+        47.44,
+        18.42
+       ],
+       "text": "Çünkü yazın hava sıcak ve okul tatil.",
+       "g": "a",
+       "id": "dk2-47-8-2",
+       "room": [
+        6.75,
+        48.34
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        51.87,
+        92.08,
+        16.12
+       ],
+       "text": "Issık Göl’de yüzerim.",
+       "g": "b",
+       "id": "dk2-47-8-3",
+       "room": [
+        51.66,
+        92.66
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        51.87,
+        92.08,
+        18.27
+       ],
+       "text": "Arkadaşlarımla futbol oynarım.",
+       "g": "b",
+       "id": "dk2-47-8-4",
+       "room": [
+        51.4,
+        92.92
+       ]
+      }
+     ]
     },
     {
      "id": "dk2-47-gy",
@@ -1227,7 +1288,7 @@
         82.1,
         88.79
        ],
-       "text": "Ben yazın denizde yüzerim.",
+       "text": "Ben yazın Issık Göl’de yüzerim.",
        "id": "dk2-49-3c-2",
        "room": [
         23.85,
@@ -2174,7 +2235,53 @@
       91,
       35.0
      ],
-     "items": []
+     "items": [
+      {
+       "type": "blank",
+       "line": [
+        10.23,
+        88.82,
+        70.69
+       ],
+       "text": "Merhaba, ben Azamat. Şimdi size Bişkek’in hava durumunu sunuyorum.",
+       "g": "a",
+       "id": "dk2-56-3b-1",
+       "room": [
+        8.51,
+        91.42
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        10.23,
+        88.82,
+        72.84
+       ],
+       "text": "Bişkek’te bugün hava güneşli. Dün hava yağmurluydu.",
+       "g": "a",
+       "id": "dk2-56-3b-2",
+       "room": [
+        8.51,
+        91.42
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        10.23,
+        88.82,
+        74.99
+       ],
+       "text": "İki gün önce hava güneşliydi. Yarın hava bulutlu olacak.",
+       "g": "a",
+       "id": "dk2-56-3b-3",
+       "room": [
+        8.51,
+        91.42
+       ]
+      }
+     ]
     },
     {
      "id": "dk2-56-3c",
@@ -3340,7 +3447,141 @@
       91,
       46.1
      ],
-     "items": []
+     "items": [
+      {
+       "type": "blank",
+       "line": [
+        61.98,
+        77.97,
+        45.26
+       ],
+       "text": "Bişkek",
+       "id": "dk2-61-6a-1",
+       "room": [
+        60.93,
+        79.08
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        65.9,
+        92.1,
+        48.52
+       ],
+       "text": "Yazın Bişkek’te hava",
+       "g": "1",
+       "id": "dk2-61-6a-2"
+      },
+      {
+       "type": "blank",
+       "line": [
+        65.9,
+        92.1,
+        50.66
+       ],
+       "text": "sıcaklığı 35 derecedir.",
+       "g": "1",
+       "id": "dk2-61-6a-3",
+       "room": [
+        65.9,
+        92.47
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        65.9,
+        92.1,
+        54.45
+       ],
+       "text": "Bişkek’in rengi yeşildir.",
+       "g": "2",
+       "id": "dk2-61-6a-4"
+      },
+      {
+       "type": "blank",
+       "line": [
+        65.9,
+        92.1,
+        59.66
+       ],
+       "text": "Bu mevsimde parka gideriz.",
+       "g": "3",
+       "id": "dk2-61-6a-5"
+      },
+      {
+       "type": "blank",
+       "line": [
+        65.9,
+        92.1,
+        61.81
+       ],
+       "text": "Bisiklet süreriz.",
+       "g": "3",
+       "id": "dk2-61-6a-6",
+       "room": [
+        65.9,
+        92.47
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        65.9,
+        92.1,
+        63.95
+       ],
+       "text": "Dondurma yeriz.",
+       "g": "3",
+       "id": "dk2-61-6a-7",
+       "room": [
+        65.9,
+        92.47
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        65.9,
+        92.1,
+        67.02
+       ],
+       "text": "Çantanıza şapka, güneş",
+       "g": "4",
+       "id": "dk2-61-6a-8"
+      },
+      {
+       "type": "blank",
+       "line": [
+        65.9,
+        92.1,
+        69.17
+       ],
+       "text": "gözlüğü ve tişört",
+       "g": "4",
+       "id": "dk2-61-6a-9",
+       "room": [
+        65.9,
+        92.47
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        65.9,
+        92.1,
+        71.31
+       ],
+       "text": "koymayı unutmayın.",
+       "g": "4",
+       "id": "dk2-61-6a-10",
+       "room": [
+        65.9,
+        92.47
+       ]
+      }
+     ]
     },
     {
      "id": "dk2-61-6b",
@@ -3351,7 +3592,83 @@
       91,
       20.0
      ],
-     "items": []
+     "items": [
+      {
+       "type": "blank",
+       "line": [
+        9.97,
+        90.39,
+        79.64
+       ],
+       "text": "Erzurum’da kışın hava çok soğuk olur. Bişkek’te de kışın kar yağar.",
+       "g": "a",
+       "id": "dk2-61-6b-1",
+       "room": [
+        5.3,
+        95.7
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        9.97,
+        90.39,
+        81.94
+       ],
+       "text": "Erzurum, Bişkek’ten daha soğuktur.",
+       "g": "a",
+       "id": "dk2-61-6b-2",
+       "room": [
+        5.3,
+        95.7
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        9.97,
+        90.39,
+        84.24
+       ],
+       "text": "Erzurum’un rengi beyaz, Bişkek’in rengi yeşildir.",
+       "g": "a",
+       "id": "dk2-61-6b-3",
+       "room": [
+        5.3,
+        95.7
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        9.97,
+        90.39,
+        86.54
+       ],
+       "text": "Erzurum’da kayak yaparız. Bişkek’te bisiklet süreriz.",
+       "g": "a",
+       "id": "dk2-61-6b-4",
+       "room": [
+        5.3,
+        95.7
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        9.97,
+        90.39,
+        88.83
+       ],
+       "text": "Bence iki şehir de çok güzel.",
+       "g": "a",
+       "id": "dk2-61-6b-5",
+       "room": [
+        5.3,
+        95.7
+       ]
+      }
+     ]
     }
    ]
   },

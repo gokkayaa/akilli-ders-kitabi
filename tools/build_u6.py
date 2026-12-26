@@ -54,19 +54,21 @@ page(D, 'dk2', 11, [
 
 page(D, 'dk2', 12, [
     act('dk2-12-8b', '8. etkinlik (b)', [8, 3.0, 85, 45.5], [
-        B2(12, 16.28, 'Hayırlı işler.'), B2(12, 20.57, 'Hoş geldin.'), B2(12, 22.72, 'buldum'),
+        B2(12, 16.28, 'Hayırlı işler.'), B2(12, 20.57, 'Hoş geldin.'), B2(12, 22.72, 'bulduk'),
         B2(12, 31.30, 'kaç lira'), B2(12, 37.74, 'ne kadar'), B2(12, 44.18, 'Hoşça kal.'), B2(12, 46.33, 'Yine beklerim.')]),
-    act('dk2-12-9', '9. etkinlik', [5, 49.0, 90, 43.5], tiles=[[5, 56.5, 90, 36.0], {'r': [6, 2.5, 88, 21.5], 'page': 13}], cols=1, nums=False),
+    act('dk2-12-9', '9. etkinlik', [5, 49.0, 90, 43.5], ON(13, *[B2(13, y, t) for y, t in ((8.51, 'Bir kilo elma: 10 lira'), (10.66, 'İki kilo armut: 24 lira'), (12.81, 'Bir kilo domates: 16 lira'), (14.95, 'İki kilo patates: 18 lira'), (17.1, 'Hepsi 68 lira.'))]), tiles=[[5, 56.5, 90, 36.0], {'r': [6, 2.5, 88, 21.5], 'page': 13}], cols=1, nums=False),
 ])
 page(D, 'dk2', 13, [
     dict(act('dk2-13-9', '9. etkinlik', [6, 2.5, 88, 21.5], skip=True), alias={'page': 12, 'act': 'dk2-12-9'}),
-    act('dk2-13-gy', 'Gizemli Yolculuk', [5, 25.0, 90, 70.0]),
+    act('dk2-13-gy', 'Gizemli Yolculuk', [5, 25.0, 90, 70.0], [B2(13, 83.78, 'Şeftalisi sulu sulu,', g='ş'), B2(13, 85.72, 'bir dağı var adı Ulu.', g='ş'), B2(13, 93.75, 'Bursa')]),
 ])
 
 # İzo's list, priced from the Manav Rıza list on s.14 (the slide had older prices)
 I15 = [(10.20, '22 lira'), (11.83, '24 lira'), (13.52, '15 lira'), (15.15, '6 lira'), (16.84, '6 lira'), (18.47, '5 lira'), (20.16, '1,50 lira')]
-ROWS15 = [(44.79, 46.1, 'Elli lira', [89.0]), (51.85, 53.2, 'Elli lira', [89.0]), (58.85, 60.2, 'Elli lira', [89.0]), (65.90, 67.3, 'Yirmi lira', [78.8]),
-          (72.95, 74.3, 'Otuz lira', [68.5, 78.8]), (79.95, 81.4, 'Beş lira', [58.3]), (87.00, 88.4, 'On lira', [68.5])]
+# b: an own list with the prices of s.14; the notes and coins that make up each price are ticked (50 kuruş, 1, 5, 10, 20, 50 lira)
+C15 = {'.5': 37.75, '1': 48.0, '5': 58.3, '10': 68.5, '20': 78.8, '50': 89.0}
+ROWS15 = [(44.79, 46.1, 'bir kilo|11 lira', ('1', '10')), (51.85, 53.2, 'iki kilo|16 lira', ('1', '5', '10')), (58.85, 60.2, 'iki kilo|30 lira', ('10', '20')), (65.90, 67.3, 'bir kilo|6 lira', ('1', '5')),
+          (72.95, 74.3, 'iki kilo|6 lira', ('1', '5')), (79.95, 81.4, 'bir demet|1,50 lira', ('.5', '1')), (87.00, 88.4, 'iki tane|5 lira', ('5',))]
 page(D, 'dk2', 14, [
     act('dk2-14-1', '1. etkinlik', [5, 9.0, 90, 27.2], audio=AUD('dk2', 14, 'S.095')),
     act('dk2-14-2', '2. etkinlik', [5, 36.0, 90, 27.5], audio=AUD('dk2', 14, 'S.096')),
@@ -75,8 +77,8 @@ page(D, 'dk2', 14, [
 page(D, 'dk2', 15, [
     dict(act('dk2-15-3a', '3. etkinlik (a)', [5, 1.5, 90, 28.5], skip=True), alias={'page': 14, 'act': 'dk2-14-3'}),
     act('dk2-15-3b', '3. etkinlik (b)', [5, 30.0, 90, 66.0],
-        [it for k, (by, cy, t, xs) in enumerate(ROWS15) for it in [LB(16.7, 30.9, by, t, g=f'r{k}')] + [CK(x, cy, 2.6, g=f'r{k}') for x in xs]]
-        + [B2(15, 94.72, '215 lira')]),
+        [it for k, (by, cy, t, xs) in enumerate(ROWS15) for it in [LB(16.7, 30.9, round(by + 2.55 * i, 2), s, g=f'r{k}') for i, s in enumerate(t.split('|'))] + [CK(C15[x], cy, 2.6, g=f'r{k}') for x in xs]]
+        + [B2(15, 94.72, '75,50 lira')]),
 ])
 
 # ---- s.16: Dil Bilgisi → telaffuz s.93–95, then Dinleme
@@ -101,17 +103,18 @@ page(D, 'dk2', 17, [
 ])
 
 page(D, 'dk2', 18, [
-    act('dk2-18-5', '5. etkinlik', [5, 3.0, 90, 45.0], [OPT(36.5, 11.65), OPT(65.6, 25.85), OPT(36.5, 32.1), OPT(65.6, 38.1)]),
+    act('dk2-18-5', '5. etkinlik', [5, 3.0, 90, 45.0], [OPT(36.5, 11.65), OPT(7.3, 19.4), OPT(65.6, 25.85), OPT(36.5, 32.1), OPT(65.6, 38.1), B2(18, 46.22, 'yüz on üç')]),
     act('dk2-18-6a', '6. etkinlik (a)', [5, 49.0, 90, 44.0], [
         B2(18, 66.41, 'ıspanak', x=30, g='a'), B2(18, 69.22, '7 lira', x=30, g='a'), B2(18, 66.41, 'fasulye', x=50, g='b'), B2(18, 69.22, '5 lira', x=50, g='b'),
         B2(18, 66.41, 'peynir', x=66, g='c'), B2(18, 69.22, '30 lira', x=66, g='c'), B2(18, 66.41, 'makarna', x=85, g='d'), B2(18, 69.22, '4 lira', x=85, g='d'),
-        B2(18, 84.45, 'yumurta', x=30, g='e'), B2(18, 87.26, '30 lira', x=30, g='e'), B2(18, 84.45, 'muz', x=85, g='f'), B2(18, 87.26, '12 lira', x=85, g='f')]),
+        B2(18, 84.45, 'yumurta', x=30, g='e'), B2(18, 87.26, '30 lira', x=30, g='e'), B2(18, 91.6, '60')]),
 ])
 page(D, 'dk2', 19, [
-    act('dk2-19-6bc', '6. etkinlik (b, c)', [5, 2.5, 90, 29.0]),
+    act('dk2-19-6bc', '6. etkinlik (b, c)', [5, 2.5, 90, 29.0], [B2(19, y, t, x=x, g=str(k)) for k, (y, m, u, h, f) in enumerate(((16.51, 'iki kilo', 'ıspanak', 'Ezgi iki kilo ıspanak alıyor.', 'iki kilo ıspanak: 14 lira'), (19.78, 'bir kilo', 'fasulye', 'Ezgi bir kilo fasulye alıyor.', 'bir kilo fasulye: 5 lira'),
+        (23.1, 'bir paket', 'makarna', 'Ezgi bir paket makarna alıyor.', 'bir paket makarna: 4 lira'), (26.37, 'bir koli', 'yumurta', 'Ezgi bir koli yumurta alıyor.', 'bir koli yumurta: 30 lira'), (29.69, 'bir kilo', 'peynir', 'Ezgi bir kilo peynir alıyor.', 'bir kilo peynir: 30 lira'))) for x, t in ((10, m), (22, u), (45, h), (75, f))]),
     act('dk2-19-7', '7. etkinlik', [5, 38.5, 90, 56.5], [
         B2(19, 71.62, 'Merhaba', x=20), B2(19, 74.02, 'Yardımcı'), B2(19, 78.88, 'Tabii ki', x=25), B2(19, 86.18, 'Rica ederim.', x=25),
-        B2(19, 71.62, 'nasıl', x=80), B2(19, 76.47, 'kolay'), B2(19, 78.88, 'peynir', x=65), B2(19, 86.18, 'koli', x=65),
+        B2(19, 71.62, 'nasıl', x=80), B2(19, 76.47, 'Kolay'), B2(19, 78.88, 'peynir', x=65), B2(19, 86.18, 'koli', x=65),
         B2(19, 91.04, 'Hayırlı'), B2(19, 93.44, 'teşekkür ederim.')]),
 ])
 
@@ -161,7 +164,7 @@ page(D, 'dk2', 23, [
         B2(23, 85.77, 'Sağ olun. Ne almak istersiniz?', x=70), B2(23, 87.92, 'Bir litre süt almak istiyorum.', x=70),
         B2(23, 90.07, 'Buyurun, 3 lira.', x=70), B2(23, 92.21, 'Teşekkür ederim. Hayırlı işler.', x=70)]),
 ])
-page(D, 'dk2', 24, [act('dk2-24-3', '3. etkinlik', [5, 2.0, 90, 90.5])])
+page(D, 'dk2', 24, [act('dk2-24-3', '3. etkinlik', [5, 2.0, 90, 90.5], [B2(24, 47.4, 'süt', g='a'), B2(24, 50.01, 'bisküvi', g='a'), B2(24, 52.61, 'patates', g='a')])])
 
 M25 = [((17.0, 15.5), (25.5, 24.3), '2 adet ekmek', 19.45), ((17.0, 22.7), (25.5, 14.7), '500 gram un', 22.41), ((17.0, 29.3), (25.5, 17.9), '3 demet maydanoz', 25.38),
        ((17.0, 36.2), (25.5, 34.0), '5 paket makarna', 28.29), ((47.3, 15.5), (38.7, 37.2), '2 litre süt', 31.25), ((47.3, 22.5), (38.7, 27.5), '1 kutu meyve suyu', 34.22),
@@ -199,9 +202,9 @@ page(D, 'dk2', 28, [
         + [CK(CX28[i], 24.4, 2.2, g='c2') for i in (1, 3, 4, 5, 7, 8, 9)]
         + [CK(CX28[i], 29.6, 2.2, g='c3') for i in (3, 4, 5, 6, 9, 10)]),
     act('dk2-28-4c', '4. etkinlik (c)', [5, 32.3, 90, 63.2], [
-        B2(28, 84.24, 'menemen,', x=31, g='g'), B2(28, 86.39, 'peynir ve çay', x=20, g='g'), B2(28, 90.68, 'Zeytin ve tost', x=20, g='gy'),
-        B2(28, 82.10, 'Klasik kahvaltı ikinci menü.', x=50, g='k'), B2(28, 84.24, 'Bu menüde zeytin, peynir,', x=50, g='k'), B2(28, 86.39, 'yumurta, çay ve tost', x=50, g='k'),
-        B2(28, 90.68, 'Domates ve salatalık', x=50, g='ky'),
+        B2(28, 84.24, 'menemen,', x=31, g='g'), B2(28, 86.39, 'peynir ve çay', x=20, g='g'), B2(28, 90.68, 'Zeytin ve domates', x=20, g='gy'),
+        B2(28, 82.10, 'Klasik kahvaltı ikinci menü.', x=50, g='k'), B2(28, 84.24, 'Bu menüde yumurta, peynir,', x=50, g='k'), B2(28, 86.39, 'zeytin, domates, reçel,', x=50, g='k'), B2(28, 88.53, 'su böreği ve çay', x=50, g='k'),
+        B2(28, 90.68, 'Simit ve salatalık', x=50, g='ky'),
         B2(28, 82.10, 'Hızlı kahvaltı üçüncü menü.', x=80, g='h'), B2(28, 84.24, 'Bu menüde zeytin, peynir,', x=80, g='h'), B2(28, 86.39, 'domates, salatalık, çay', x=80, g='h'),
         B2(28, 88.53, 've meyve suyu', x=80, g='h'), B2(28, 90.68, 'Yumurta ve simit', x=80, g='hy')]),
 ])
@@ -231,7 +234,7 @@ page(D, 'dk2', 31, [
 
 # ---- s.32: 5. etkinlik, Dil Bilgisi → s.101–103, Dinleme
 page(D, 'dk2', 32, [
-    act('dk2-32-5', '5. etkinlik', [5, 3.0, 90, 13.0], [B2(32, 8.00, 'Ben sütü soğuk içerim.')]),
+    act('dk2-32-5', '5. etkinlik', [5, 3.0, 90, 13.0], [B2(32, 8.00, 'Ben sütü soğuk içerim.'), B2(32, 11.48, 'Çak çak ve baklava meşhurdur.'), B2(32, 14.65, 'en lezzetlisi beşbarmak.')]),
     act('dk2-32-d', 'Dinleme 1–2', [5, 30.0, 90, 34.0], audio=AUD('dk2', 32, 'S.106', 'S.107')),
     act('dk2-32-3', 'Dinleme 3', [5, 64.5, 90, 31.0], [
         B2(32, 87.36, 'Sarı masada kurabiye ve simit var.'), B2(32, 90.22, 'Mavi masada tavuk ve börek var.', x=20), B2(32, 93.08, 'Beyaz masada köfte ve kek var.', x=20),
@@ -253,7 +256,7 @@ page(D, 'dk2', 34, [
         + [CK(CX34[i], 42.6, 2.2, g='by') for i in (2, 4, 8, 9)] + [CK(CX34[i], 47.3, 2.2, g='sr') for i in (5, 10)]
         + [B2(34, 17.81, '60')]),
     act('dk2-34-5c', '5. etkinlik (c)', [5, 50.0, 90, 21.5], [
-        B2(34, 58.33, 'Baklava ve havuçlu kek.'), B2(34, 61.35, 'Kurabiye ve simit.'), B2(34, 64.31, 'Meyve suyu mavi masada var.'),
+        B2(34, 58.33, 'Baklava ve havuçlu kek.'), B2(34, 61.35, 'Kurabiye ve simit.'), B2(34, 64.31, 'Meyve suyu mavi masada.'),
         B2(34, 67.28, 'Limon ekşi.'), B2(34, 70.29, 'Biber acı.')]),
     act('dk2-34-6', '6. etkinlik', [5, 72.0, 90, 23.5], [
         LN([47.65, 79.36], [72.57, 86.74], dot=[47.65, 79.36]), LN([22.28, 79.76], [41.84, 88.55], dot=[22.28, 79.76]), LN([67.79, 79.77], [28.54, 88.55], dot=[67.79, 79.77])]),
@@ -266,7 +269,7 @@ page(D, 'dk2', 35, [
         CK(57.6, 23.3, 2.2, g='d'), B2(35, 24.09, 'Pıtır, mavi masadaki yiyeceklerden almak istiyor.', g='d'),
         CK(54.0, 26.2, 2.2, g='e')]),
     act('dk2-35-8', '8. etkinlik', [5, 35.5, 90, 20.0], [
-        B2(35, 44.84, 'baklava'), B2(35, 47.40, 'börek', x=45), B2(35, 47.40, 'baklavadan', x=55), B2(35, 47.40, 'lezzetli', x=75),
+        B2(35, 44.84, 'baklava'), B2(35, 47.40, 'tavuk', x=45), B2(35, 47.40, 'börekten', x=55), B2(35, 47.40, 'lezzetli', x=75),
         B2(35, 49.95, 'tavuk, domates ve', x=50), B2(35, 49.95, 'biber', x=72)]),
     act('dk2-35-sv', 'Söz Varlığı 1', [5, 64.0, 90, 27.5], audio=AUD('dk2', 35, 'S.109')),
 ])
@@ -311,7 +314,7 @@ page(D, 'dk2', 38, [
 page(D, 'dk2', 39, [
     act('dk2-39-1', '1. etkinlik', [5, 8.0, 90, 17.5], [CK(67.5, 23.7, 2.6)], audio=AUD('dk2', 39, 'V.006')),
     act('dk2-39-2', '2. etkinlik', [5, 26.0, 90, 46.0],
-        [it for k, ((x, y), t, ly) in enumerate(zip(((43.3, 38.1), (13.2, 49.1), (28.2, 49.1), (43.3, 59.4), (58.3, 59.6)), ('ekmek', 'tuz', 'domates', 'biber', 'yağ'),
+        [CK(28.2, 38.1, 2.4)] + [it for k, ((x, y), t, ly) in enumerate(zip(((43.3, 38.1), (13.2, 49.1), (28.2, 49.1), (43.3, 59.4), (58.3, 59.6)), ('ekmek', 'tuz', 'domates', 'biber', 'yağ'),
                                                        (35.44, 38.36, 41.22, 44.13, 46.99))) for it in (CK(x, y, 2.4, g=f'i{k}'), CK(69.7, ly - 0.55, 2.2, g=f'i{k}'), LB(72.0, 92.1, ly, t, g=f'i{k}'))]),
     act('dk2-39-3', '3. etkinlik', [5, 74.0, 90, 12.5], [NUM(x, 84.9, n, 2.6, 2.4) for x, n in ((13.2, '3'), (42.6, '5'), (57.4, '4'), (72.0, '6'), (86.9, '2'))]),
     act('dk2-39-4', '4. etkinlik', [5, 87.0, 62, 8.5]),
@@ -321,7 +324,7 @@ page(D, 'dk2', 40, [
 ])
 page(D, 'dk2', 41, [
     dict(act('dk2-41-g', 'Maarif Türkçe Grubu', [5, 2.0, 90, 73.6], skip=True), alias={'page': 40, 'act': 'dk2-40-g'}),
-    act('dk2-41-1', '1. etkinlik', [5, 75.6, 90, 19.4]),
+    act('dk2-41-1', '1. etkinlik', [5, 75.6, 90, 19.4], [B2(41, y, t, g='a') for y, t in ((82.35, 'Kırgızistan’da elma, kayısı, kiraz ve karpuz çok meşhurdur.'), (84.5, 'Issık Göl’ün kayısısı çok lezzetlidir.'), (86.64, 'En meşhur sebzeler patates, havuç ve soğandır.'), (88.79, 'Ben en çok karpuzu severim. Çünkü karpuz çok tatlıdır.'))]),
 ])
 page(D, 'dk2', 42, [act('dk2-42-p', 'Proje Zamanı', [3, 2.0, 94, 94.0])])
 
