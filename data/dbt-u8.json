@@ -1,0 +1,2222 @@
+{
+ "id": "dbt-u8",
+ "title": "Dil Bilgisi ve Telaffuz Kitabı",
+ "aspect": 0.6669,
+ "units": [
+  {
+   "no": 8,
+   "title": "Geçmiş Olsun",
+   "from": 121,
+   "to": 132
+  }
+ ],
+ "pages": {
+  "121": {
+   "img": "img/dbt/121.jpg",
+   "activities": []
+  },
+  "122": {
+   "img": "img/dbt/122.jpg",
+   "activities": [
+    {
+     "id": "dbt122-1",
+     "label": "1. etkinlik",
+     "rect": [
+      10,
+      21.0,
+      82,
+      49.0
+     ],
+     "items": [],
+     "audio": [
+      {
+       "code": "S.111",
+       "rect": [
+        52.65,
+        22.1,
+        10.16,
+        2.35
+       ]
+      }
+     ],
+     "role": {
+      "chars": [
+       "Temel",
+       "İzo",
+       "Dursun"
+      ],
+      "lines": [
+       {
+        "sp": "Temel",
+        "t": "İzo, neyin var?",
+        "page": 122,
+        "r": [
+         13.45,
+         29.69,
+         19.58,
+         1.52
+        ]
+       },
+       {
+        "sp": "İzo",
+        "t": "Başım çok ağrıyor.",
+        "page": 122,
+        "r": [
+         13.45,
+         31.31,
+         20.78,
+         1.52
+        ]
+       },
+       {
+        "sp": "Temel",
+        "t": "Ne zamandan beri başın ağrıyor, İzo?",
+        "page": 122,
+        "r": [
+         13.45,
+         32.93,
+         35.56,
+         3.13
+        ]
+       },
+       {
+        "sp": "İzo",
+        "t": "Dünden beri ağrıyor. Öhö öhö öhö.",
+        "page": 122,
+        "r": [
+         13.45,
+         36.16,
+         34.61,
+         1.52
+        ]
+       },
+       {
+        "sp": "Dursun",
+        "t": "Oo İzo, kaç gündür böyle öksürüyorsun?",
+        "page": 122,
+        "r": [
+         13.45,
+         37.78,
+         37.35,
+         3.13
+        ]
+       },
+       {
+        "sp": "İzo",
+        "t": "İki gündür öksürüyorum.",
+        "page": 122,
+        "r": [
+         13.45,
+         41.01,
+         26.09,
+         1.52
+        ]
+       },
+       {
+        "sp": "Temel",
+        "t": "Haydi kalk! Seni doktora götürelim.",
+        "page": 122,
+        "r": [
+         13.45,
+         42.63,
+         38.01,
+         1.52
+        ]
+       },
+       {
+        "sp": "İzo",
+        "t": "Hayır, ben doktora gitmem!",
+        "page": 122,
+        "r": [
+         13.45,
+         44.25,
+         28.25,
+         1.96
+        ]
+       },
+       {
+        "sp": "Dursun",
+        "t": "İzo senin ateşin de var. Ne zamandan beri ateşin var?",
+        "page": 122,
+        "r": [
+         51.03,
+         50.53,
+         31.27,
+         3.58
+        ]
+       },
+       {
+        "sp": "İzo",
+        "t": "Sabahtan beri ateşim var.",
+        "page": 122,
+        "r": [
+         51.03,
+         54.18,
+         26.99,
+         1.96
+        ]
+       },
+       {
+        "sp": "Dursun",
+        "t": "Miden de bulanıyor mu?",
+        "page": 122,
+        "r": [
+         51.03,
+         56.22,
+         29.3,
+         1.96
+        ]
+       },
+       {
+        "sp": "İzo",
+        "t": "Evet. Dünden beri midem bulanıyor. İki gündür de burnum akıyor.",
+        "page": 122,
+        "r": [
+         51.03,
+         58.25,
+         35.71,
+         3.58
+        ]
+       },
+       {
+        "sp": "Dursun",
+        "t": "Sen çok hastasın İzo. Doktora gidelim. Doktor seni muayene etsin.",
+        "page": 122,
+        "r": [
+         51.03,
+         61.9,
+         34.54,
+         3.58
+        ]
+       },
+       {
+        "sp": "İzo",
+        "t": "Olmaz. Ben gitmek istemiyorum!",
+        "page": 122,
+        "r": [
+         51.03,
+         65.55,
+         33.23,
+         1.96
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": "dbt122-2",
+     "label": "2. etkinlik",
+     "rect": [
+      10,
+      70.5,
+      82,
+      21.0
+     ],
+     "items": []
+    }
+   ]
+  },
+  "123": {
+   "img": "img/dbt/123.jpg",
+   "activities": [
+    {
+     "id": "dbt123-3",
+     "label": "3. etkinlik",
+     "rect": [
+      9,
+      11.5,
+      83,
+      43.5
+     ],
+     "items": [
+      {
+       "type": "blank",
+       "line": [
+        57.89,
+        64.8,
+        15.13
+       ],
+       "text": "hastayım",
+       "g": "15.13",
+       "id": "dbt123-3-1",
+       "h": 1.4
+      },
+      {
+       "type": "blank",
+       "line": [
+        75.95,
+        83.66,
+        15.13
+       ],
+       "text": "hastayım",
+       "g": "15.13",
+       "id": "dbt123-3-2",
+       "h": 1.4
+      },
+      {
+       "type": "blank",
+       "line": [
+        58.11,
+        65.77,
+        17.54
+       ],
+       "text": "hastayım",
+       "g": "17.54",
+       "id": "dbt123-3-3",
+       "h": 1.4
+      },
+      {
+       "type": "blank",
+       "line": [
+        79.47,
+        85.64,
+        17.54
+       ],
+       "text": "hastayım",
+       "g": "17.54",
+       "id": "dbt123-3-4",
+       "h": 1.4
+      },
+      {
+       "type": "blank",
+       "line": [
+        55.51,
+        62.91,
+        20.01
+       ],
+       "text": "hastayım",
+       "g": "20.01",
+       "id": "dbt123-3-5",
+       "h": 1.4
+      },
+      {
+       "type": "blank",
+       "line": [
+        57.84,
+        67.67,
+        22.47
+       ],
+       "text": "hastayım",
+       "g": "22.47",
+       "id": "dbt123-3-6",
+       "h": 1.4
+      },
+      {
+       "type": "blank",
+       "line": [
+        78.9,
+        85.9,
+        22.47
+       ],
+       "text": "hastayım",
+       "g": "22.47",
+       "id": "dbt123-3-7",
+       "h": 1.4
+      },
+      {
+       "type": "blank",
+       "line": [
+        59.16,
+        65.51,
+        24.94
+       ],
+       "text": "hastayım",
+       "g": "24.94",
+       "id": "dbt123-3-8",
+       "h": 1.4
+      },
+      {
+       "type": "blank",
+       "line": [
+        77.89,
+        86.12,
+        24.94
+       ],
+       "text": "hastayım",
+       "g": "24.94",
+       "id": "dbt123-3-9",
+       "h": 1.4
+      },
+      {
+       "type": "blank",
+       "line": [
+        56.56,
+        64.01,
+        27.41
+       ],
+       "text": "hastayım",
+       "g": "27.41",
+       "id": "dbt123-3-10",
+       "h": 1.4
+      },
+      {
+       "type": "blank",
+       "line": [
+        73.79,
+        80.97,
+        27.41
+       ],
+       "text": "hastayım",
+       "g": "27.41",
+       "id": "dbt123-3-11",
+       "h": 1.4
+      },
+      {
+       "type": "blank",
+       "line": [
+        56.52,
+        63.7,
+        29.88
+       ],
+       "text": "hastayım",
+       "g": "29.88",
+       "id": "dbt123-3-12",
+       "h": 1.4
+      },
+      {
+       "type": "blank",
+       "line": [
+        73.39,
+        80.57,
+        29.88
+       ],
+       "text": "hastayım",
+       "g": "29.88",
+       "id": "dbt123-3-13",
+       "h": 1.4
+      }
+     ]
+    },
+    {
+     "id": "dbt123-4",
+     "label": "4. etkinlik",
+     "rect": [
+      9,
+      55.8,
+      83,
+      37.0
+     ],
+     "items": [
+      {
+       "type": "blank",
+       "line": [
+        12.16,
+        39.43,
+        70.3
+       ],
+       "text": "Ne zamandır kulağın ağrıyor",
+       "id": "dbt123-4-1"
+      },
+      {
+       "type": "blank",
+       "line": [
+        52.29,
+        81.54,
+        76.88
+       ],
+       "text": "Bir aydan beri dişim ağrıyor.",
+       "id": "dbt123-4-2"
+      },
+      {
+       "type": "blank",
+       "line": [
+        13.22,
+        39.43,
+        83.81
+       ],
+       "text": "Ne zamandan beri göğsün ağrıyor",
+       "id": "dbt123-4-3"
+      },
+      {
+       "type": "blank",
+       "line": [
+        52.29,
+        81.54,
+        90.39
+       ],
+       "text": "Üç gündür burnum akıyor.",
+       "id": "dbt123-4-4"
+      }
+     ]
+    }
+   ]
+  },
+  "124": {
+   "img": "img/dbt/124.jpg",
+   "activities": [
+    {
+     "id": "dbt124-5",
+     "label": "5. etkinlik",
+     "rect": [
+      10,
+      7.0,
+      82,
+      23.0
+     ],
+     "items": []
+    },
+    {
+     "id": "dbt124-b1",
+     "label": "1. etkinlik",
+     "rect": [
+      10,
+      39.8,
+      82,
+      42.0
+     ],
+     "items": [],
+     "audio": [
+      {
+       "code": "S.112",
+       "rect": [
+        53.04,
+        40.42,
+        10.16,
+        2.35
+       ]
+      }
+     ],
+     "role": {
+      "chars": [
+       "Doktor",
+       "İzo"
+      ],
+      "lines": [
+       {
+        "sp": "Doktor",
+        "t": "Hoş geldin İzo. Şikâyetin ne?",
+        "page": 124,
+        "r": [
+         14.08,
+         62.51,
+         32.89,
+         1.52
+        ]
+       },
+       {
+        "sp": "İzo",
+        "t": "Başım ağrıyor, midem bulanıyor, öksürüyorum.",
+        "page": 124,
+        "r": [
+         14.08,
+         64.13,
+         32.64,
+         3.13
+        ]
+       },
+       {
+        "sp": "Doktor",
+        "t": "Ne zamandır öksürüyorsun?",
+        "page": 124,
+        "r": [
+         14.08,
+         67.36,
+         32.46,
+         1.52
+        ]
+       },
+       {
+        "sp": "İzo",
+        "t": "Üç gündür öksürüyorum.",
+        "page": 124,
+        "r": [
+         14.08,
+         68.98,
+         26.39,
+         1.52
+        ]
+       },
+       {
+        "sp": "Doktor",
+        "t": "Peki, niçin üç gündür hastaneye gelmedin?",
+        "page": 124,
+        "r": [
+         14.08,
+         70.6,
+         32.37,
+         3.13
+        ]
+       },
+       {
+        "sp": "İzo",
+        "t": "Çünkü ben uzaylıyım. İlk defa hasta oldum.",
+        "page": 124,
+        "r": [
+         14.08,
+         73.83,
+         30.23,
+         3.13
+        ]
+       },
+       {
+        "sp": "Doktor",
+        "t": "Anladım. Hiç merak etme. Ben şimdi seni muayene edeceğim.",
+        "page": 124,
+        "r": [
+         14.08,
+         77.06,
+         34.28,
+         3.58
+        ]
+       },
+       {
+        "sp": "Doktor",
+        "t": "İzo, ağzını aç. Aa de.",
+        "page": 124,
+        "r": [
+         54.39,
+         62.51,
+         25.58,
+         1.52
+        ]
+       },
+       {
+        "sp": "İzo",
+        "t": "Aaa.",
+        "page": 124,
+        "r": [
+         54.39,
+         64.13,
+         8.33,
+         1.52
+        ]
+       },
+       {
+        "sp": "Doktor",
+        "t": "Hmm senin boğazın şiş. Soğuk su mu içtin?",
+        "page": 124,
+        "r": [
+         54.39,
+         65.75,
+         32.61,
+         3.13
+        ]
+       },
+       {
+        "sp": "İzo",
+        "t": "Evet, terli terli soğuk su içtim.",
+        "page": 124,
+        "r": [
+         54.39,
+         68.98,
+         30.36,
+         1.52
+        ]
+       },
+       {
+        "sp": "Doktor",
+        "t": "Şimdi sana ilaç yazıyorum. Bu ilacı tok karınla günde üç defa iç.",
+        "page": 124,
+        "r": [
+         54.39,
+         70.6,
+         34.18,
+         3.13
+        ]
+       },
+       {
+        "sp": "İzo",
+        "t": "Teşekkür ederim.",
+        "page": 124,
+        "r": [
+         54.39,
+         73.83,
+         19.58,
+         1.52
+        ]
+       },
+       {
+        "sp": "Doktor",
+        "t": "Geçmiş olsun. Bir daha terli terli soğuk su içme.",
+        "page": 124,
+        "r": [
+         54.39,
+         75.45,
+         31.91,
+         3.13
+        ]
+       },
+       {
+        "sp": "İzo",
+        "t": "Tamam. Dikkat ederim.",
+        "page": 124,
+        "r": [
+         54.39,
+         78.68,
+         24.91,
+         1.96
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": "dbt124-b2",
+     "label": "2. etkinlik",
+     "rect": [
+      10,
+      82.0,
+      82,
+      10.8
+     ],
+     "items": []
+    }
+   ]
+  },
+  "125": {
+   "img": "img/dbt/125.jpg",
+   "activities": [
+    {
+     "id": "dbt125-3",
+     "label": "3. etkinlik",
+     "rect": [
+      9,
+      7.0,
+      81,
+      20.0
+     ],
+     "items": []
+    },
+    {
+     "id": "dbt125-4",
+     "label": "4. etkinlik",
+     "rect": [
+      9,
+      27.8,
+      81,
+      20.2
+     ],
+     "items": [
+      {
+       "type": "blank",
+       "line": [
+        57.44,
+        85.02,
+        38.04
+       ],
+       "text": "öksürüyorsun",
+       "id": "dbt125-4-1",
+       "h": 1.9
+      },
+      {
+       "type": "blank",
+       "line": [
+        18.41,
+        46.52,
+        42.74
+       ],
+       "text": "hasta oldun",
+       "g": "a",
+       "id": "dbt125-4-2",
+       "h": 1.9
+      },
+      {
+       "type": "blank",
+       "line": [
+        27.27,
+        46.65,
+        45.09
+       ],
+       "text": "soğuk su içtim",
+       "g": "a",
+       "id": "dbt125-4-3",
+       "h": 1.9
+      },
+      {
+       "type": "blank",
+       "line": [
+        57.44,
+        84.76,
+        42.74
+       ],
+       "text": "soğuk su içiyorsun",
+       "g": "b",
+       "id": "dbt125-4-4",
+       "h": 1.9
+      },
+      {
+       "type": "blank",
+       "line": [
+        67.0,
+        85.59,
+        45.09
+       ],
+       "text": "sıcak",
+       "g": "b",
+       "id": "dbt125-4-5",
+       "h": 1.9
+      }
+     ]
+    },
+    {
+     "id": "dbt125-5a",
+     "label": "5. etkinlik (a)",
+     "rect": [
+      9,
+      48.6,
+      81,
+      21.0
+     ],
+     "items": [
+      {
+       "type": "blank",
+       "line": [
+        40.44,
+        84.01,
+        55.49
+       ],
+       "text": "geç kalktım.",
+       "id": "dbt125-5a-1"
+      },
+      {
+       "type": "blank",
+       "line": [
+        34.8,
+        84.23,
+        59.49
+       ],
+       "text": "annem hasta.",
+       "id": "dbt125-5a-2"
+      },
+      {
+       "type": "blank",
+       "line": [
+        42.38,
+        83.3,
+        63.48
+       ],
+       "text": "çok ödevim var.",
+       "id": "dbt125-5a-3"
+      },
+      {
+       "type": "blank",
+       "line": [
+        40.31,
+        84.41,
+        67.48
+       ],
+       "text": "spor sağlığım için çok faydalı.",
+       "id": "dbt125-5a-4"
+      }
+     ]
+    },
+    {
+     "id": "dbt125-5b",
+     "label": "5. etkinlik (b)",
+     "rect": [
+      9,
+      70.6,
+      81,
+      20.6
+     ],
+     "items": [
+      {
+       "type": "blank",
+       "line": [
+        13.39,
+        60.31,
+        76.94
+       ],
+       "text": "Niçin eve geç geldin",
+       "id": "dbt125-5b-1"
+      },
+      {
+       "type": "blank",
+       "line": [
+        13.39,
+        60.31,
+        80.93
+       ],
+       "text": "Niçin Türkçe öğreniyorsun",
+       "id": "dbt125-5b-2"
+      },
+      {
+       "type": "blank",
+       "line": [
+        13.39,
+        58.68,
+        84.93
+       ],
+       "text": "Niçin hayvanat bahçesine gidiyorsun",
+       "id": "dbt125-5b-3"
+      },
+      {
+       "type": "blank",
+       "line": [
+        13.39,
+        61.37,
+        88.92
+       ],
+       "text": "Niçin okula otobüsle geldin",
+       "id": "dbt125-5b-4"
+      }
+     ]
+    }
+   ]
+  },
+  "126": {
+   "img": "img/dbt/126.jpg",
+   "activities": [
+    {
+     "id": "dbt126-1",
+     "label": "1. etkinlik",
+     "rect": [
+      10,
+      12.8,
+      82,
+      9.2
+     ],
+     "items": [],
+     "audio": [
+      {
+       "code": "S.113",
+       "rect": [
+        34.84,
+        13.65,
+        10.16,
+        2.35
+       ]
+      }
+     ]
+    },
+    {
+     "id": "dbt126-2",
+     "label": "2. etkinlik",
+     "rect": [
+      10,
+      22.0,
+      83,
+      14.8
+     ],
+     "items": [],
+     "audio": [
+      {
+       "code": "S.114",
+       "rect": [
+        55.54,
+        22.61,
+        10.16,
+        2.35
+       ]
+      }
+     ]
+    },
+    {
+     "id": "dbt126-3",
+     "label": "3. etkinlik",
+     "rect": [
+      10,
+      37.0,
+      82,
+      30.6
+     ],
+     "items": [],
+     "audio": [
+      {
+       "code": "S.115",
+       "rect": [
+        53.04,
+        37.87,
+        10.16,
+        2.35
+       ]
+      }
+     ],
+     "role": {
+      "chars": [
+       "Hacivat",
+       "Karagöz"
+      ],
+      "lines": [
+       {
+        "sp": "Hacivat",
+        "t": "Karagöz’üm, nereye gidiyorsun?",
+        "page": 126,
+        "r": [
+         14.36,
+         46.23,
+         36.74,
+         1.52
+        ]
+       },
+       {
+        "sp": "Karagöz",
+        "t": "Hastaneye gidiyorum, Hacı Cavcav.",
+        "page": 126,
+        "r": [
+         14.36,
+         47.85,
+         40.13,
+         1.51
+        ]
+       },
+       {
+        "sp": "Hacivat",
+        "t": "Neyin var Karagöz’üm?",
+        "page": 126,
+        "r": [
+         14.36,
+         49.46,
+         28.92,
+         1.52
+        ]
+       },
+       {
+        "sp": "Karagöz",
+        "t": "Karnım ağrıyor. Midem bulanıyor.",
+        "page": 126,
+        "r": [
+         14.36,
+         51.08,
+         38.33,
+         1.52
+        ]
+       },
+       {
+        "sp": "Hacivat",
+        "t": "Ne zamandır karnın ağrıyor?",
+        "page": 126,
+        "r": [
+         14.36,
+         52.7,
+         33.43,
+         1.52
+        ]
+       },
+       {
+        "sp": "Karagöz",
+        "t": "Kim mi bağırıyor?",
+        "page": 126,
+        "r": [
+         14.36,
+         54.32,
+         24.5,
+         1.51
+        ]
+       },
+       {
+        "sp": "Hacivat",
+        "t": "Kimse bağırmıyor Karagöz’üm. Karnın ne zamandır ağrıyor?",
+        "page": 126,
+        "r": [
+         14.36,
+         55.93,
+         42.14,
+         3.14
+        ]
+       },
+       {
+        "sp": "Karagöz",
+        "t": "Dün akşamdan beri ağrıyor.",
+        "page": 126,
+        "r": [
+         14.36,
+         59.17,
+         33.38,
+         1.51
+        ]
+       },
+       {
+        "sp": "Hacivat",
+        "t": "Geçmiş olsun, Karagöz’üm. Seninle hastaneye geleyim mi?",
+        "page": 126,
+        "r": [
+         14.36,
+         60.78,
+         39.73,
+         3.14
+        ]
+       },
+       {
+        "sp": "Karagöz",
+        "t": "Sağ ol, Hacı Cavcav. Çok iyi olur.",
+        "page": 126,
+        "r": [
+         14.36,
+         64.02,
+         37.55,
+         1.96
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": "dbt126-4a",
+     "label": "4. etkinlik (a)",
+     "rect": [
+      10,
+      71.5,
+      40.5,
+      20.8
+     ],
+     "items": [
+      {
+       "type": "blank",
+       "line": [
+        19.52,
+        42.73,
+        90.33
+       ],
+       "text": "İlaç.",
+       "h": 1.7,
+       "id": "dbt126-4a-1"
+      }
+     ],
+     "audio": [
+      {
+       "code": "S.116",
+       "rect": [
+        37.02,
+        74.28,
+        10.16,
+        2.35
+       ]
+      }
+     ]
+    },
+    {
+     "id": "dbt126-4b",
+     "label": "4. etkinlik (b)",
+     "rect": [
+      51,
+      71.5,
+      41,
+      20.8
+     ],
+     "items": [
+      {
+       "type": "blank",
+       "line": [
+        54.6,
+        88.1,
+        82.5
+       ],
+       "text": "Beyaz önlük giyerim,",
+       "g": "b",
+       "id": "dbt126-4b-1"
+      },
+      {
+       "type": "blank",
+       "line": [
+        54.6,
+        88.1,
+        84.4
+       ],
+       "text": "Seni muayene ederim,",
+       "g": "b",
+       "id": "dbt126-4b-2"
+      },
+      {
+       "type": "blank",
+       "line": [
+        54.6,
+        88.1,
+        86.2
+       ],
+       "text": "Sana ilaç yazarım,",
+       "g": "b",
+       "id": "dbt126-4b-3"
+      },
+      {
+       "type": "blank",
+       "line": [
+        54.6,
+        88.1,
+        88.1
+       ],
+       "text": "Bil bakalım, ben kimim?",
+       "g": "b",
+       "id": "dbt126-4b-4"
+      },
+      {
+       "type": "blank",
+       "line": [
+        54.6,
+        88.1,
+        89.9
+       ],
+       "text": "Doktor.",
+       "id": "dbt126-4b-5"
+      }
+     ]
+    }
+   ]
+  },
+  "127": {
+   "img": "img/dbt/127.jpg",
+   "activities": [
+    {
+     "id": "dbt127-1",
+     "label": "1. etkinlik",
+     "rect": [
+      9,
+      19.8,
+      82,
+      54.6
+     ],
+     "items": [],
+     "audio": [
+      {
+       "code": "S.117",
+       "rect": [
+        50.46,
+        20.75,
+        10.16,
+        2.35
+       ]
+      }
+     ],
+     "role": {
+      "chars": [
+       "Hacivat",
+       "Temel",
+       "Dursun",
+       "İzo"
+      ],
+      "lines": [
+       {
+        "sp": "Hacivat",
+        "t": "Temel, sağlıklı olmak için neler yaparsın?",
+        "page": 127,
+        "r": [
+         10.81,
+         30.35,
+         35.5,
+         3.13
+        ]
+       },
+       {
+        "sp": "Temel",
+        "t": "Sabah erken kalkarım. Önce spor yaparım. Spor yaptıktan sonra duş alırım. Sonra kahvaltı ederim. Kahvaltıdan sonra ellerimi yıkarım. Öğle ve akşam yemeklerini zamanında yerim.",
+        "page": 127,
+        "r": [
+         10.81,
+         33.58,
+         42.2,
+         7.99
+        ]
+       },
+       {
+        "sp": "Hacivat",
+        "t": "Aferin sana Temel.",
+        "page": 127,
+        "r": [
+         10.81,
+         41.67,
+         24.95,
+         1.96
+        ]
+       },
+       {
+        "sp": "Hacivat",
+        "t": "Dursun, sen sağlıklı olmak için neler yaparsın?",
+        "page": 127,
+        "r": [
+         43.83,
+         46.03,
+         40.26,
+         3.13
+        ]
+       },
+       {
+        "sp": "Dursun",
+        "t": "Yemekten önce ve yemek yedikten sonra ellerimi yıkarım. Temizliğe çok dikkat ederim.",
+        "page": 127,
+        "r": [
+         43.83,
+         49.26,
+         38.85,
+         4.75
+        ]
+       },
+       {
+        "sp": "Hacivat",
+        "t": "Dursun tebrik ederim.",
+        "page": 127,
+        "r": [
+         43.83,
+         54.11,
+         27.59,
+         1.96
+        ]
+       },
+       {
+        "sp": "Hacivat",
+        "t": "Peki, İzo sen sağlıklı olmak için neler yaparsın?",
+        "page": 127,
+        "r": [
+         10.97,
+         59.59,
+         35.88,
+         3.14
+        ]
+       },
+       {
+        "sp": "İzo",
+        "t": "Sabah erken kalkarım. Akşam erken yatarım. Yatmadan önce dişlerimi fırçalarım. Günde en az sekiz saat uyurum.",
+        "page": 127,
+        "r": [
+         10.97,
+         62.83,
+         42.38,
+         4.75
+        ]
+       },
+       {
+        "sp": "Hacivat",
+        "t": "Sana da aferin İzo. Ben şimdi gideyim bu soruları Karagöz’e de sorayım.",
+        "page": 127,
+        "r": [
+         10.97,
+         67.68,
+         41.76,
+         3.58
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": "dbt127-2",
+     "label": "2. etkinlik",
+     "rect": [
+      9,
+      74.0,
+      82,
+      18.8
+     ],
+     "items": [
+      {
+       "type": "blank",
+       "line": [
+        14.1,
+        84.23,
+        91.27
+       ],
+       "text": "Sabah erken kalkar. Yatmadan önce dişlerini fırçalar.",
+       "id": "dbt127-2-1",
+       "h": 1.6
+      }
+     ]
+    }
+   ]
+  },
+  "128": {
+   "img": "img/dbt/128.jpg",
+   "activities": [
+    {
+     "id": "dbt128-3",
+     "label": "3. etkinlik",
+     "rect": [
+      10,
+      5.0,
+      82,
+      52.5
+     ],
+     "items": [
+      {
+       "type": "blank",
+       "line": [
+        20.13,
+        46.21,
+        48.21
+       ],
+       "text": "ellerimi yıkarım.",
+       "id": "dbt128-3-1"
+      },
+      {
+       "type": "blank",
+       "line": [
+        60.31,
+        86.43,
+        48.21
+       ],
+       "text": "dişlerimi fırçalarım.",
+       "id": "dbt128-3-2"
+      },
+      {
+       "type": "blank",
+       "line": [
+        20.13,
+        46.21,
+        55.73
+       ],
+       "text": "kahvaltı ederim.",
+       "id": "dbt128-3-3"
+      },
+      {
+       "type": "blank",
+       "line": [
+        60.31,
+        86.43,
+        55.73
+       ],
+       "text": "ödevimi yaparım.",
+       "id": "dbt128-3-4"
+      }
+     ]
+    },
+    {
+     "id": "dbt128-4",
+     "label": "4. etkinlik",
+     "rect": [
+      10,
+      57.8,
+      82,
+      24.8
+     ],
+     "items": [
+      {
+       "type": "blank",
+       "line": [
+        53.92,
+        87.18,
+        67.95
+       ],
+       "text": "Eşofmanlarını giydikten sonra spor yaptı.",
+       "id": "dbt128-4-1"
+      },
+      {
+       "type": "blank",
+       "line": [
+        53.92,
+        87.18,
+        72.12
+       ],
+       "text": "Dişlerini fırçaladıktan sonra yattı.",
+       "id": "dbt128-4-2"
+      },
+      {
+       "type": "blank",
+       "line": [
+        53.92,
+        87.18,
+        76.29
+       ],
+       "text": "Kahvaltı ettikten sonra ilaçlarını içti.",
+       "id": "dbt128-4-3"
+      },
+      {
+       "type": "blank",
+       "line": [
+        53.92,
+        87.18,
+        80.41
+       ],
+       "text": "Resim çizdikten sonra resmi boyadı.",
+       "id": "dbt128-4-4"
+      }
+     ]
+    },
+    {
+     "id": "dbt128-5",
+     "label": "5. etkinlik",
+     "rect": [
+      10,
+      82.5,
+      82,
+      11.4
+     ],
+     "items": [
+      {
+       "type": "blank",
+       "line": [
+        53.96,
+        87.93,
+        92.04
+       ],
+       "text": "Uyumadan önce ne yaparsın?",
+       "id": "dbt128-5-1"
+      }
+     ]
+    }
+   ]
+  },
+  "129": {
+   "img": "img/dbt/129.jpg",
+   "activities": [
+    {
+     "id": "dbt129-1",
+     "label": "1. etkinlik",
+     "rect": [
+      9,
+      15.0,
+      83,
+      45.3
+     ],
+     "items": [],
+     "audio": [
+      {
+       "code": "S.118",
+       "rect": [
+        50.77,
+        15.85,
+        10.16,
+        2.35
+       ]
+      }
+     ],
+     "role": {
+      "chars": [
+       "İzo",
+       "Temel",
+       "Dursun"
+      ],
+      "lines": [
+       {
+        "sp": "İzo",
+        "t": "Temel, sağlıklı olmak için ne yaparsın?",
+        "page": 129,
+        "r": [
+         11.62,
+         22.76,
+         38.29,
+         1.52
+        ]
+       },
+       {
+        "sp": "Temel",
+        "t": "Sağlıklı olmak için spor yaparım. Sağlıklı beslenirim. Ellerimi sık sık yıkarım.",
+        "page": 129,
+        "r": [
+         11.62,
+         24.38,
+         42.77,
+         3.13
+        ]
+       },
+       {
+        "sp": "İzo",
+        "t": "Peki, sağlıklı beslenmek için ne yersin?",
+        "page": 129,
+        "r": [
+         11.62,
+         27.61,
+         38.61,
+         1.52
+        ]
+       },
+       {
+        "sp": "Temel",
+        "t": "Sağlıklı beslenmek için her sabah kahvaltı ederim. Sebze ve meyve yerim. Süt içerim.",
+        "page": 129,
+        "r": [
+         11.62,
+         29.23,
+         42.18,
+         3.14
+        ]
+       },
+       {
+        "sp": "İzo",
+        "t": "Sen sağlıklı beslenmek için ne yersin, ne içersin Dursun?",
+        "page": 129,
+        "r": [
+         11.62,
+         32.47,
+         39.9,
+         3.13
+        ]
+       },
+       {
+        "sp": "Dursun",
+        "t": "Sebze yerim. Et yerim. Ayran içerim. Gazlı içecek içmem. Çok fazla cips yemem.",
+        "page": 129,
+        "r": [
+         11.62,
+         35.7,
+         39.79,
+         3.58
+        ]
+       },
+       {
+        "sp": "Dursun",
+        "t": "Peki İzo. Uzaylılar sağlıklı olmak için neler yaparlar?",
+        "page": 129,
+        "r": [
+         43.58,
+         42.73,
+         40.14,
+         3.13
+        ]
+       },
+       {
+        "sp": "İzo",
+        "t": "Biz sağlıklı olmak için her sabah spor yaparız. Sonra kahvaltı ederiz. Düzenli besleniriz. Düzenli uyuruz. Haftada en az iki defa banyo yaparız.",
+        "page": 129,
+        "r": [
+         43.58,
+         45.96,
+         41.88,
+         6.37
+        ]
+       },
+       {
+        "sp": "Dursun",
+        "t": "Oo İzo, anladım. Uzaylılar çok sağlıklı yaşıyor.",
+        "page": 129,
+        "r": [
+         43.58,
+         52.43,
+         40.92,
+         3.13
+        ]
+       },
+       {
+        "sp": "İzo",
+        "t": "Elbette, biz uzaylılar sağlığımıza çok dikkat ederiz.",
+        "page": 129,
+        "r": [
+         43.58,
+         55.66,
+         42.27,
+         3.58
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": "dbt129-2",
+     "label": "2. etkinlik",
+     "rect": [
+      9,
+      61.0,
+      83,
+      12.2
+     ],
+     "items": []
+    },
+    {
+     "id": "dbt129-3",
+     "label": "3. etkinlik",
+     "rect": [
+      9,
+      73.8,
+      83,
+      20.0
+     ],
+     "items": [
+      {
+       "type": "blank",
+       "line": [
+        17.97,
+        48.28,
+        25.53
+       ],
+       "text": "sağlıklı olmak için",
+       "g": "a",
+       "page": 130,
+       "id": "dbt129-3-1"
+      },
+      {
+       "type": "blank",
+       "line": [
+        13.92,
+        48.46,
+        27.59
+       ],
+       "text": "her gün spor yaparım.",
+       "g": "a",
+       "page": 130,
+       "id": "dbt129-3-2"
+      },
+      {
+       "type": "blank",
+       "line": [
+        58.28,
+        88.55,
+        25.53
+       ],
+       "text": "sağlıklı beslenmek için",
+       "g": "b",
+       "page": 130,
+       "id": "dbt129-3-3"
+      },
+      {
+       "type": "blank",
+       "line": [
+        54.19,
+        88.72,
+        27.59
+       ],
+       "text": "sebze ve meyve yerim.",
+       "g": "b",
+       "page": 130,
+       "id": "dbt129-3-4"
+      }
+     ],
+     "tiles": [
+      [
+       9,
+       73.8,
+       83,
+       20.0
+      ],
+      {
+       "r": [
+        10,
+        6.8,
+        83,
+        23.2
+       ],
+       "page": 130
+      }
+     ],
+     "parts": [
+      {
+       "page": 129,
+       "r": [
+        9,
+        73.8,
+        83,
+        20.0
+       ]
+      },
+      {
+       "page": 130,
+       "r": [
+        10,
+        6.8,
+        83,
+        23.2
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "130": {
+   "img": "img/dbt/130.jpg",
+   "activities": [
+    {
+     "id": "dbt130-3",
+     "label": "3. etkinlik",
+     "rect": [
+      10,
+      6.8,
+      83,
+      23.2
+     ],
+     "items": [],
+     "skip": true,
+     "alias": {
+      "page": 129,
+      "act": "dbt129-3"
+     }
+    },
+    {
+     "id": "dbt130-4",
+     "label": "4. etkinlik",
+     "rect": [
+      10,
+      32.0,
+      82,
+      54.4
+     ],
+     "items": [
+      {
+       "type": "blank",
+       "line": [
+        54.49,
+        87.97,
+        59.43
+       ],
+       "text": "İstanbul'a gitmek için",
+       "g": "b",
+       "id": "dbt130-4-1"
+      },
+      {
+       "type": "blank",
+       "line": [
+        54.49,
+        87.97,
+        61.19
+       ],
+       "text": "uçak bileti alıyor.",
+       "g": "b",
+       "id": "dbt130-4-2"
+      },
+      {
+       "type": "blank",
+       "line": [
+        14.27,
+        47.75,
+        70.95
+       ],
+       "text": "Sağlıklı olmak için",
+       "g": "c",
+       "id": "dbt130-4-3"
+      },
+      {
+       "type": "blank",
+       "line": [
+        14.27,
+        47.75,
+        72.71
+       ],
+       "text": "spor yapıyor.",
+       "g": "c",
+       "id": "dbt130-4-4"
+      },
+      {
+       "type": "blank",
+       "line": [
+        54.49,
+        87.97,
+        70.95
+       ],
+       "text": "İyileşmek için ilaçlarını",
+       "g": "d",
+       "id": "dbt130-4-5"
+      },
+      {
+       "type": "blank",
+       "line": [
+        54.49,
+        87.97,
+        72.71
+       ],
+       "text": "düzenli kullanıyor.",
+       "g": "d",
+       "id": "dbt130-4-6"
+      },
+      {
+       "type": "blank",
+       "line": [
+        34.45,
+        67.93,
+        82.34
+       ],
+       "text": "Her gün spor yapmak için",
+       "g": "e",
+       "id": "dbt130-4-7"
+      },
+      {
+       "type": "blank",
+       "line": [
+        34.45,
+        67.93,
+        84.11
+       ],
+       "text": "parka gidiyor.",
+       "g": "e",
+       "id": "dbt130-4-8"
+      }
+     ]
+    }
+   ]
+  },
+  "131": {
+   "img": "img/dbt/131.jpg",
+   "activities": [
+    {
+     "id": "dbt131-5",
+     "label": "5. etkinlik",
+     "rect": [
+      4,
+      7.0,
+      86,
+      71.0
+     ],
+     "items": [
+      {
+       "type": "check",
+       "at": [
+        12.6,
+        34.5
+       ],
+       "id": "dbt131-5-1"
+      },
+      {
+       "type": "check",
+       "at": [
+        39.7,
+        43.7
+       ],
+       "id": "dbt131-5-2"
+      },
+      {
+       "type": "check",
+       "at": [
+        66.8,
+        34.5
+       ],
+       "id": "dbt131-5-3"
+      },
+      {
+       "type": "check",
+       "at": [
+        54.7,
+        61.5
+       ],
+       "id": "dbt131-5-4"
+      },
+      {
+       "type": "check",
+       "at": [
+        27.4,
+        61.5
+       ],
+       "g": "y",
+       "id": "dbt131-5-5"
+      },
+      {
+       "type": "check",
+       "at": [
+        27.4,
+        70.6
+       ],
+       "g": "y",
+       "id": "dbt131-5-6"
+      },
+      {
+       "type": "blank",
+       "line": [
+        13.6,
+        19.6,
+        55.4
+       ],
+       "text": "75",
+       "id": "dbt131-5-7"
+      }
+     ]
+    },
+    {
+     "id": "dbt131-1",
+     "label": "1. etkinlik",
+     "rect": [
+      9,
+      82.5,
+      81,
+      8.2
+     ],
+     "items": [],
+     "audio": [
+      {
+       "code": "S.119",
+       "rect": [
+        32.03,
+        83.05,
+        10.16,
+        2.35
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "132": {
+   "img": "img/dbt/132.jpg",
+   "activities": [
+    {
+     "id": "dbt132-2",
+     "label": "2. etkinlik",
+     "rect": [
+      10,
+      7.0,
+      83,
+      14.3
+     ],
+     "items": [],
+     "audio": [
+      {
+       "code": "S.120",
+       "rect": [
+        55.86,
+        7.39,
+        10.16,
+        2.35
+       ]
+      }
+     ]
+    },
+    {
+     "id": "dbt132-3",
+     "label": "3. etkinlik",
+     "rect": [
+      10,
+      22.0,
+      82,
+      49.4
+     ],
+     "items": [],
+     "audio": [
+      {
+       "code": "S.121",
+       "rect": [
+        53.59,
+        22.43,
+        10.16,
+        2.35
+       ]
+      }
+     ],
+     "role": {
+      "chars": [
+       "Hacivat",
+       "Karagöz"
+      ],
+      "lines": [
+       {
+        "sp": "Hacivat",
+        "t": "Kolay gelsin Karagöz’üm. Nereye gidiyorsun?",
+        "page": 132,
+        "r": [
+         13.97,
+         29.41,
+         37.61,
+         3.58
+        ]
+       },
+       {
+        "sp": "Karagöz",
+        "t": "Pazara gidiyorum, Hacı Cavcav.",
+        "page": 132,
+        "r": [
+         13.97,
+         33.06,
+         36.89,
+         1.96
+        ]
+       },
+       {
+        "sp": "Hacivat",
+        "t": "Dur, ben de seninle geleyim. Neler almak istiyorsun?",
+        "page": 132,
+        "r": [
+         13.97,
+         35.1,
+         44.22,
+         3.58
+        ]
+       },
+       {
+        "sp": "Karagöz",
+        "t": "Nerede mi kalmak istiyorum?",
+        "page": 132,
+        "r": [
+         13.97,
+         38.75,
+         34.79,
+         1.96
+        ]
+       },
+       {
+        "sp": "Hacivat",
+        "t": "Öyle demedim Karagöz’üm. Pazardan neler almak istiyorsun?",
+        "page": 132,
+        "r": [
+         13.97,
+         40.78,
+         41.83,
+         3.58
+        ]
+       },
+       {
+        "sp": "Karagöz",
+        "t": "Tabii ki sebze ve meyve. Başka ne olabilir ki!",
+        "page": 132,
+        "r": [
+         13.97,
+         44.43,
+         48.05,
+         1.96
+        ]
+       },
+       {
+        "sp": "Hacivat",
+        "t": "Aferin Karagöz’üm. Demek ki sağlıklı besleniyorsun.",
+        "page": 132,
+        "r": [
+         13.97,
+         46.46,
+         54.38,
+         1.96
+        ]
+       },
+       {
+        "sp": "Hacivat",
+        "t": "Peki, Karagöz’üm sana bir sorum var.",
+        "page": 132,
+        "r": [
+         13.97,
+         52.0,
+         41.41,
+         1.96
+        ]
+       },
+       {
+        "sp": "Karagöz",
+        "t": "Benim de çok işim var. Haydi, çabuk sor.",
+        "page": 132,
+        "r": [
+         13.97,
+         54.04,
+         44.56,
+         1.96
+        ]
+       },
+       {
+        "sp": "Hacivat",
+        "t": "Sağlıklı olmak için neler yaparsın?",
+        "page": 132,
+        "r": [
+         13.97,
+         56.07,
+         38.48,
+         1.96
+        ]
+       },
+       {
+        "sp": "Karagöz",
+        "t": "Bu da soru mu Hacı Cavcav. Temizliğe dikkat ederim. Sağlıklı beslenirim. Spor yaparım.",
+        "page": 132,
+        "r": [
+         13.97,
+         58.11,
+         43.35,
+         3.58
+        ]
+       },
+       {
+        "sp": "Hacivat",
+        "t": "Sağlıklı beslenmek için neler yaparsın?",
+        "page": 132,
+        "r": [
+         13.97,
+         61.76,
+         42.68,
+         1.96
+        ]
+       },
+       {
+        "sp": "Karagöz",
+        "t": "Bol bol sebze ve meyve yerim. Bir de arada bir seni döverim. (Çat!)",
+        "page": 132,
+        "r": [
+         13.97,
+         63.79,
+         41.21,
+         3.58
+        ]
+       },
+       {
+        "sp": "Hacivat",
+        "t": "Tamam Karagöz’üm. Şaka yaptım. Haydi pazara gidelim. Sağlıklı beslenelim.",
+        "page": 132,
+        "r": [
+         13.97,
+         67.44,
+         65.61,
+         3.58
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": "dbt132-4a",
+     "label": "4. etkinlik (a)",
+     "rect": [
+      10,
+      72.6,
+      40.5,
+      21.0
+     ],
+     "items": [
+      {
+       "type": "blank",
+       "line": [
+        20.57,
+        41.19,
+        91.33
+       ],
+       "text": "Dişler.",
+       "h": 1.7,
+       "id": "dbt132-4a-1"
+      }
+     ],
+     "audio": [
+      {
+       "code": "S.122",
+       "rect": [
+        37.34,
+        75.79,
+        10.16,
+        2.35
+       ]
+      }
+     ]
+    },
+    {
+     "id": "dbt132-4b",
+     "label": "4. etkinlik (b)",
+     "rect": [
+      51,
+      72.6,
+      41,
+      21.0
+     ],
+     "items": [
+      {
+       "type": "blank",
+       "line": [
+        54.5,
+        87.6,
+        84.2
+       ],
+       "text": "Küçücük bir fırçayım,",
+       "g": "b",
+       "id": "dbt132-4b-1"
+      },
+      {
+       "type": "blank",
+       "line": [
+        54.5,
+        87.6,
+        86.1
+       ],
+       "text": "Banyoda dururum,",
+       "g": "b",
+       "id": "dbt132-4b-2"
+      },
+      {
+       "type": "blank",
+       "line": [
+        54.5,
+        87.6,
+        87.9
+       ],
+       "text": "Sabah akşam gelirim,",
+       "g": "b",
+       "id": "dbt132-4b-3"
+      },
+      {
+       "type": "blank",
+       "line": [
+        54.5,
+        87.6,
+        89.8
+       ],
+       "text": "Dişini temizlerim.",
+       "g": "b",
+       "id": "dbt132-4b-4"
+      },
+      {
+       "type": "blank",
+       "line": [
+        54.5,
+        87.6,
+        91.6
+       ],
+       "text": "Diş fırçası.",
+       "id": "dbt132-4b-5"
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

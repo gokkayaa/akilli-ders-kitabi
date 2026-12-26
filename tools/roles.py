@@ -3,15 +3,29 @@
 # Within each region the speech boxes (columns of labels) are read panel by panel: top to bottom, then left to right.
 import re
 from words import words
-LABEL = re.compile(r"^[A-ZÇĞİÖŞÜ][a-zçğıöşüâ]+:$")
+LABEL = re.compile(r"^[A-ZÇĞİÖŞÜ][a-zçğıöşüâ]+(?:[-– ][A-ZÇĞİÖŞÜ][a-zçğıöşüâ]+)*:$")
+CAP = re.compile(r"^[A-ZÇĞİÖŞÜ][a-zçğıöşüâ]+$")
+def join_names(W):
+    """"Hatice" + "Hanım:" → one label "Hatice Hanım:" (only at the start of a line)"""
+    out = []
+    for q in W:
+        p = out[-1] if out else None
+        if p and q[0] == ':' and CAP.match(p[0]) and abs(p[2] - q[2]) < .4:   # "Hacivat :"
+            out[-1] = (p[0] + ':', p[1], p[2], q[3], p[4]); continue
+        first = p and not any(abs(v[2] - p[2]) < .4 and 0 < p[1] - v[3] < 3 for v in W)
+        if p and first and LABEL.match(q[0]) and CAP.match(p[0]) and abs(p[2] - q[2]) < .4 and 0 <= q[1] - p[3] < 1.5:
+            out[-1] = (p[0] + " " + q[0], p[1], min(p[2], q[2]), q[3], max(p[4], q[4]))
+        else: out.append(q)
+    return out
 def _region(book, n, rect):
     x, y, w, h = rect
     W = [q for q in words(book, n) if x <= q[1] and q[3] <= x + w + .5 and y <= q[2] and q[4] <= y + h + .5]
+    W = join_names(W)
     labs = [q for q in W if LABEL.match(q[0])]
     # columns: labels sharing (about) the same left edge and following each other closely
     cols = []
     for q in sorted(labs, key=lambda q: q[2]):
-        c = next((c for c in cols if abs(c[-1][1] - q[1]) < 1.2 and 0 < q[2] - c[-1][2] < 6), None)
+        c = next((c for c in cols if abs(c[-1][1] - q[1]) < 1.2 and 0 < q[2] - c[-1][2] < 6.6), None)
         (c.append(q) if c else cols.append([q]))
     # reading order: speech boxes side by side (overlapping in height) form a row; rows top to bottom, boxes left to right
     rows = []

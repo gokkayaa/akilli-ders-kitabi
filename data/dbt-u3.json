@@ -1,0 +1,2482 @@
+{
+ "id": "dbt-u3",
+ "title": "Dil Bilgisi ve Telaffuz Kitabı",
+ "aspect": 0.6669,
+ "units": [
+  {
+   "no": 3,
+   "title": "Canım Ailem Güzel Evim",
+   "from": 39,
+   "to": 54
+  }
+ ],
+ "pages": {
+  "39": {
+   "img": "img/dbt/039.jpg",
+   "activities": []
+  },
+  "40": {
+   "img": "img/dbt/040.jpg",
+   "activities": [
+    {
+     "id": "dbt40-1",
+     "label": "1. etkinlik",
+     "rect": [
+      10,
+      23.6,
+      82,
+      48.4
+     ],
+     "items": [],
+     "audio": [
+      {
+       "code": "S.039",
+       "rect": [
+        52.94,
+        24.38,
+        10.16,
+        2.35
+       ],
+       "src": "audio/dbt/S039.mp3"
+      }
+     ],
+     "role": {
+      "chars": [
+       "İzo",
+       "Temel",
+       "Dursun"
+      ],
+      "lines": [
+       {
+        "sp": "İzo",
+        "t": "Merhaba Temel. Ne yapıyorsun?",
+        "page": 40,
+        "r": [
+         14.08,
+         45.78,
+         32.85,
+         1.79
+        ]
+       },
+       {
+        "sp": "Temel",
+        "t": "Kitap okuyorum.",
+        "page": 40,
+        "r": [
+         14.08,
+         47.67,
+         21.65,
+         1.79
+        ]
+       },
+       {
+        "sp": "İzo",
+        "t": "Aa! Ne güzel.",
+        "page": 40,
+        "r": [
+         14.08,
+         49.56,
+         15.96,
+         1.96
+        ]
+       },
+       {
+        "sp": "Temel",
+        "t": "Haydi, sen de otur ve dinle.",
+        "page": 40,
+        "r": [
+         54.39,
+         45.78,
+         30.81,
+         1.79
+        ]
+       },
+       {
+        "sp": "İzo",
+        "t": "Tamam. Oturuyorum ve seni dinliyorum. Haydi oku!",
+        "page": 40,
+        "r": [
+         54.39,
+         47.67,
+         29.46,
+         3.43
+        ]
+       },
+       {
+        "sp": "İzo",
+        "t": "Aa, bak! Dursun geliyor.",
+        "page": 40,
+        "r": [
+         14.08,
+         55.87,
+         25.18,
+         1.96
+        ]
+       },
+       {
+        "sp": "Temel",
+        "t": "Hoş geldin Dursun.",
+        "page": 40,
+        "r": [
+         14.08,
+         57.9,
+         23.99,
+         1.96
+        ]
+       },
+       {
+        "sp": "Dursun",
+        "t": "Hoş bulduk. Ne yapıyorsunuz?",
+        "page": 40,
+        "r": [
+         14.08,
+         59.94,
+         21.6,
+         3.43
+        ]
+       },
+       {
+        "sp": "Temel",
+        "t": "Ben kitap okuyorum. İzo dinliyor. Sen nereye gidiyorsun?",
+        "page": 40,
+        "r": [
+         14.08,
+         63.44,
+         28.62,
+         3.43
+        ]
+       },
+       {
+        "sp": "Dursun",
+        "t": "Bakkala gidiyorum.",
+        "page": 40,
+        "r": [
+         14.08,
+         66.95,
+         25.07,
+         1.96
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": "dbt40-2",
+     "label": "2. etkinlik",
+     "rect": [
+      10,
+      72.6,
+      82,
+      19.4
+     ],
+     "items": []
+    }
+   ]
+  },
+  "41": {
+   "img": "img/dbt/041.jpg",
+   "activities": [
+    {
+     "id": "dbt41-3",
+     "label": "3. etkinlik",
+     "rect": [
+      9,
+      15.4,
+      83,
+      22.0
+     ],
+     "items": []
+    },
+    {
+     "id": "dbt41-4",
+     "label": "4. etkinlik",
+     "rect": [
+      9,
+      39.2,
+      84,
+      51.6
+     ],
+     "items": [
+      {
+       "type": "blank",
+       "line": [
+        55.7,
+        86.6,
+        72.65
+       ],
+       "text": "Canan oyun oynuyor.",
+       "id": "dbt41-4-1"
+      },
+      {
+       "type": "blank",
+       "line": [
+        55.7,
+        86.6,
+        76.05
+       ],
+       "text": "Hayır, Tekir uyuyor.",
+       "id": "dbt41-4-2"
+      },
+      {
+       "type": "blank",
+       "line": [
+        55.7,
+        86.6,
+        79.4
+       ],
+       "text": "Dede televizyon izliyor.",
+       "id": "dbt41-4-3"
+      },
+      {
+       "type": "blank",
+       "line": [
+        55.7,
+        86.6,
+        82.75
+       ],
+       "text": "Evet, onlar ders çalışıyorlar.",
+       "id": "dbt41-4-4"
+      },
+      {
+       "type": "blank",
+       "line": [
+        55.7,
+        86.6,
+        86.1
+       ],
+       "text": "Baba gazete okuyor.",
+       "id": "dbt41-4-5"
+      },
+      {
+       "type": "blank",
+       "line": [
+        55.7,
+        86.6,
+        89.45
+       ],
+       "text": "Nine kazak örüyor.",
+       "id": "dbt41-4-6"
+      }
+     ]
+    }
+   ]
+  },
+  "42": {
+   "img": "img/dbt/042.jpg",
+   "activities": [
+    {
+     "id": "dbt42-5",
+     "label": "5. etkinlik",
+     "rect": [
+      10,
+      16.8,
+      82,
+      33.0
+     ],
+     "items": []
+    },
+    {
+     "id": "dbt42-6",
+     "label": "6. etkinlik",
+     "rect": [
+      10,
+      50.0,
+      82,
+      30.4
+     ],
+     "items": [
+      {
+       "type": "blank",
+       "line": [
+        45.81,
+        58.33,
+        61.43
+       ],
+       "text": "nereden",
+       "g": "1",
+       "id": "dbt42-6-1"
+      },
+      {
+       "type": "blank",
+       "line": [
+        45.77,
+        66.26,
+        64.6
+       ],
+       "text": "kütüphaneden çıkıyor.",
+       "g": "1",
+       "id": "dbt42-6-2"
+      },
+      {
+       "type": "blank",
+       "line": [
+        39.43,
+        52.78,
+        69.71
+       ],
+       "text": "nereye",
+       "g": "2",
+       "id": "dbt42-6-3"
+      },
+      {
+       "type": "blank",
+       "line": [
+        42.6,
+        59.1,
+        72.88
+       ],
+       "text": "a gidiyor.",
+       "g": "2",
+       "id": "dbt42-6-4"
+      },
+      {
+       "type": "blank",
+       "line": [
+        45.77,
+        58.59,
+        76.06
+       ],
+       "text": "nereden",
+       "g": "3",
+       "id": "dbt42-6-5"
+      },
+      {
+       "type": "blank",
+       "line": [
+        45.77,
+        58.59,
+        79.29
+       ],
+       "text": "parktan",
+       "g": "3",
+       "id": "dbt42-6-6"
+      }
+     ]
+    },
+    {
+     "id": "dbt42-7",
+     "label": "7. etkinlik",
+     "rect": [
+      10,
+      80.4,
+      82,
+      13.4
+     ],
+     "items": [
+      {
+       "type": "blank",
+       "line": [
+        24.36,
+        48.94,
+        88.28
+       ],
+       "text": "Gölde yüzüyorum.",
+       "id": "dbt42-7-1"
+      },
+      {
+       "type": "blank",
+       "line": [
+        54.8,
+        79.38,
+        88.28
+       ],
+       "text": "Issık Göl'e gidiyorum.",
+       "id": "dbt42-7-2"
+      },
+      {
+       "type": "blank",
+       "line": [
+        38.85,
+        63.44,
+        92.33
+       ],
+       "text": "Bişkek'ten geliyorum.",
+       "id": "dbt42-7-3"
+      }
+     ]
+    }
+   ]
+  },
+  "43": {
+   "img": "img/dbt/043.jpg",
+   "activities": [
+    {
+     "id": "dbt43-1",
+     "label": "1. etkinlik",
+     "rect": [
+      9,
+      17.0,
+      81,
+      50.0
+     ],
+     "items": [],
+     "audio": [
+      {
+       "code": "S.040",
+       "rect": [
+        50.96,
+        17.33,
+        10.16,
+        2.35
+       ],
+       "src": "audio/dbt/S040.mp3"
+      }
+     ],
+     "role": {
+      "chars": [
+       "İzo",
+       "Temel"
+      ],
+      "lines": [
+       {
+        "sp": "İzo",
+        "t": "Merhaba Temel. Ne yapıyorsun?",
+        "page": 43,
+        "r": [
+         11.76,
+         40.48,
+         32.85,
+         1.78
+        ]
+       },
+       {
+        "sp": "Temel",
+        "t": "Merhaba İzo. Balık tutuyorum.",
+        "page": 43,
+        "r": [
+         11.76,
+         42.36,
+         33.77,
+         1.79
+        ]
+       },
+       {
+        "sp": "İzo",
+        "t": "Aa! Ne güzel. Ben de balık tutmak istiyorum.",
+        "page": 43,
+        "r": [
+         11.76,
+         44.25,
+         34.01,
+         3.26
+        ]
+       },
+       {
+        "sp": "Temel",
+        "t": "Haydi, gel. Birlikte tutalım.",
+        "page": 43,
+        "r": [
+         11.76,
+         47.61,
+         30.19,
+         1.96
+        ]
+       },
+       {
+        "sp": "İzo",
+        "t": "Temel, şu kim?",
+        "page": 43,
+        "r": [
+         51.6,
+         37.88,
+         17.5,
+         1.79
+        ]
+       },
+       {
+        "sp": "Temel",
+        "t": "O benim babam. Onun adı İdris.",
+        "page": 43,
+        "r": [
+         51.6,
+         39.77,
+         34.99,
+         1.78
+        ]
+       },
+       {
+        "sp": "İzo",
+        "t": "Baban ne iş yapıyor?",
+        "page": 43,
+        "r": [
+         51.6,
+         41.65,
+         22.69,
+         1.79
+        ]
+       },
+       {
+        "sp": "Temel",
+        "t": "O balıkçıdır.",
+        "page": 43,
+        "r": [
+         51.6,
+         43.54,
+         17.37,
+         1.79
+        ]
+       },
+       {
+        "sp": "İzo",
+        "t": "Peki baban nerede çalışıyor?",
+        "page": 43,
+        "r": [
+         51.6,
+         45.43,
+         29.67,
+         1.78
+        ]
+       },
+       {
+        "sp": "Temel",
+        "t": "Babam balıkçıda çalışıyor. Balık tutuyor ve balık satıyor.",
+        "page": 43,
+        "r": [
+         51.6,
+         47.31,
+         30.18,
+         3.43
+        ]
+       },
+       {
+        "sp": "İzo",
+        "t": "Annen ne iş yapıyor?",
+        "page": 43,
+        "r": [
+         11.76,
+         51.84,
+         22.67,
+         1.79
+        ]
+       },
+       {
+        "sp": "Temel",
+        "t": "Annem ev hanımı.",
+        "page": 43,
+        "r": [
+         11.76,
+         53.73,
+         22.94,
+         1.79
+        ]
+       },
+       {
+        "sp": "İzo",
+        "t": "Ev hanımı nerede çalışıyor?",
+        "page": 43,
+        "r": [
+         11.76,
+         55.62,
+         28.45,
+         1.78
+        ]
+       },
+       {
+        "sp": "Temel",
+        "t": "Ev hanımı evde çalışıyor. Peki senin annen ne iş yapıyor?",
+        "page": 43,
+        "r": [
+         11.76,
+         57.5,
+         38.34,
+         3.26
+        ]
+       },
+       {
+        "sp": "İzo",
+        "t": "Benim annem de uzay hanımı. O uzayda çalışıyor.",
+        "page": 43,
+        "r": [
+         11.76,
+         60.86,
+         39.83,
+         3.25
+        ]
+       },
+       {
+        "sp": "Temel",
+        "t": "Haha! Çok akıllısın İzo. Aferin!",
+        "page": 43,
+        "r": [
+         11.76,
+         64.21,
+         33.37,
+         1.96
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": "dbt43-2",
+     "label": "2. etkinlik",
+     "rect": [
+      9,
+      67.2,
+      81,
+      26.4
+     ],
+     "items": []
+    }
+   ]
+  },
+  "44": {
+   "img": "img/dbt/044.jpg",
+   "activities": [
+    {
+     "id": "dbt44-3",
+     "label": "3. etkinlik",
+     "rect": [
+      10,
+      15.4,
+      83,
+      25.0
+     ],
+     "items": []
+    },
+    {
+     "id": "dbt44-4",
+     "label": "4. etkinlik",
+     "rect": [
+      10,
+      47.8,
+      83,
+      44.4
+     ],
+     "items": []
+    }
+   ]
+  },
+  "45": {
+   "img": "img/dbt/045.jpg",
+   "activities": [
+    {
+     "id": "dbt45-5",
+     "label": "5. etkinlik",
+     "rect": [
+      9,
+      7.4,
+      81,
+      86.0
+     ],
+     "items": [
+      {
+       "type": "blank",
+       "line": [
+        53.99,
+        84.98,
+        62.43
+       ],
+       "text": "hemşire. / O, hemşiredir",
+       "id": "dbt45-5-1"
+      },
+      {
+       "type": "blank",
+       "line": [
+        60.48,
+        76.78,
+        65.36
+       ],
+       "text": "hastanede",
+       "id": "dbt45-5-2"
+      },
+      {
+       "type": "blank",
+       "line": [
+        78.5,
+        86.4,
+        68.24
+       ],
+       "text": "ilaç veriyor",
+       "id": "dbt45-5-3"
+      },
+      {
+       "type": "blank",
+       "line": [
+        48.15,
+        51.89,
+        72.18
+       ],
+       "text": "C2",
+       "g": "3",
+       "id": "dbt45-5-4"
+      },
+      {
+       "type": "blank",
+       "line": [
+        13.66,
+        43.44,
+        74.24
+       ],
+       "text": "O, kim?",
+       "g": "3",
+       "id": "dbt45-5-5"
+      },
+      {
+       "type": "blank",
+       "line": [
+        54.01,
+        83.74,
+        74.24
+       ],
+       "text": "O, aşçı. / O, aşçıdır.",
+       "g": "3",
+       "id": "dbt45-5-6"
+      },
+      {
+       "type": "blank",
+       "line": [
+        13.66,
+        43.44,
+        77.12
+       ],
+       "text": "Aşçı nerede çalışıyor?",
+       "g": "3",
+       "id": "dbt45-5-7"
+      },
+      {
+       "type": "blank",
+       "line": [
+        54.01,
+        83.74,
+        77.12
+       ],
+       "text": "Aşçı lokantada çalışıyor.",
+       "g": "3",
+       "id": "dbt45-5-8"
+      },
+      {
+       "type": "blank",
+       "line": [
+        13.66,
+        43.44,
+        79.99
+       ],
+       "text": "Aşçı ne iş yapıyor?",
+       "g": "3",
+       "id": "dbt45-5-9"
+      },
+      {
+       "type": "blank",
+       "line": [
+        54.01,
+        83.74,
+        79.99
+       ],
+       "text": "Aşçı yemek pişiriyor.",
+       "g": "3",
+       "id": "dbt45-5-10"
+      },
+      {
+       "type": "blank",
+       "line": [
+        48.15,
+        51.89,
+        83.75
+       ],
+       "text": "F1",
+       "g": "4",
+       "id": "dbt45-5-11"
+      },
+      {
+       "type": "blank",
+       "line": [
+        13.66,
+        43.44,
+        86.05
+       ],
+       "text": "O, kim?",
+       "g": "4",
+       "id": "dbt45-5-12"
+      },
+      {
+       "type": "blank",
+       "line": [
+        54.01,
+        83.74,
+        86.05
+       ],
+       "text": "O, kuaför. / O, kuafördür.",
+       "g": "4",
+       "id": "dbt45-5-13"
+      },
+      {
+       "type": "blank",
+       "line": [
+        13.66,
+        43.44,
+        88.92
+       ],
+       "text": "Kuaför nerede çalışıyor?",
+       "g": "4",
+       "id": "dbt45-5-14"
+      },
+      {
+       "type": "blank",
+       "line": [
+        54.01,
+        83.74,
+        88.92
+       ],
+       "text": "Kuaför salonunda çalışıyor.",
+       "g": "4",
+       "id": "dbt45-5-15"
+      },
+      {
+       "type": "blank",
+       "line": [
+        13.66,
+        43.44,
+        91.8
+       ],
+       "text": "Kuaför ne iş yapıyor?",
+       "g": "4",
+       "id": "dbt45-5-16"
+      },
+      {
+       "type": "blank",
+       "line": [
+        54.01,
+        83.74,
+        91.8
+       ],
+       "text": "Kuaför saç kesiyor.",
+       "g": "4",
+       "id": "dbt45-5-17"
+      }
+     ],
+     "parts": [
+      {
+       "page": 45,
+       "r": [
+        9,
+        7.4,
+        81,
+        40.0
+       ]
+      },
+      {
+       "page": 45,
+       "r": [
+        9,
+        47.4,
+        81,
+        46.0
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "46": {
+   "img": "img/dbt/046.jpg",
+   "activities": [
+    {
+     "id": "dbt46-1",
+     "label": "1. etkinlik",
+     "rect": [
+      10,
+      12.8,
+      82,
+      20.6
+     ],
+     "items": [],
+     "audio": [
+      {
+       "code": "S.041",
+       "rect": [
+        35.01,
+        13.6,
+        10.16,
+        2.35
+       ],
+       "src": "audio/dbt/S041.mp3"
+      }
+     ]
+    },
+    {
+     "id": "dbt46-2",
+     "label": "2. etkinlik",
+     "rect": [
+      10,
+      35.0,
+      82,
+      30.4
+     ],
+     "items": [],
+     "audio": [
+      {
+       "code": "S.042",
+       "rect": [
+        39.7,
+        36.08,
+        10.16,
+        2.35
+       ],
+       "src": "audio/dbt/S042.mp3"
+      }
+     ]
+    },
+    {
+     "id": "dbt46-3",
+     "label": "3. etkinlik",
+     "rect": [
+      10,
+      66.4,
+      83,
+      25.8
+     ],
+     "items": [],
+     "audio": [
+      {
+       "code": "S.043",
+       "rect": [
+        55.63,
+        67.35,
+        10.16,
+        2.35
+       ],
+       "src": "audio/dbt/S043.mp3"
+      }
+     ]
+    }
+   ]
+  },
+  "47": {
+   "img": "img/dbt/047.jpg",
+   "activities": [
+    {
+     "id": "dbt47-4",
+     "label": "4. etkinlik",
+     "rect": [
+      9,
+      7.0,
+      82,
+      59.2
+     ],
+     "items": [],
+     "audio": [
+      {
+       "code": "S.044",
+       "rect": [
+        51.21,
+        7.46,
+        10.16,
+        2.35
+       ],
+       "src": "audio/dbt/S044.mp3"
+      }
+     ],
+     "role": {
+      "chars": [
+       "Hacivat",
+       "Karagöz"
+      ],
+      "lines": [
+       {
+        "sp": "Hacivat",
+        "t": "Hayırdır Karagöz’üm, nereye gidiyorsun?",
+        "page": 47,
+        "r": [
+         14.96,
+         37.4,
+         44.2,
+         1.51
+        ]
+       },
+       {
+        "sp": "Karagöz",
+        "t": "Hastaneye gidiyorum, Hacı Cavcav.",
+        "page": 47,
+        "r": [
+         14.96,
+         39.01,
+         40.13,
+         1.52
+        ]
+       },
+       {
+        "sp": "Hacivat",
+        "t": "Pastaneye mi?",
+        "page": 47,
+        "r": [
+         14.96,
+         40.63,
+         21.42,
+         1.52
+        ]
+       },
+       {
+        "sp": "Karagöz",
+        "t": "Ne pastanesi, hastaneye gidiyorum.",
+        "page": 47,
+        "r": [
+         14.96,
+         42.25,
+         40.66,
+         1.51
+        ]
+       },
+       {
+        "sp": "Hacivat",
+        "t": "Geçmiş olsun. Hasta mısın?",
+        "page": 47,
+        "r": [
+         14.96,
+         43.86,
+         33.18,
+         1.52
+        ]
+       },
+       {
+        "sp": "Karagöz",
+        "t": "Hasta değilim. Kız kardeşimin yanına gidiyorum.",
+        "page": 47,
+        "r": [
+         14.96,
+         45.48,
+         51.78,
+         1.52
+        ]
+       },
+       {
+        "sp": "Hacivat",
+        "t": "Senin kız kardeşin doktor mu?",
+        "page": 47,
+        "r": [
+         14.96,
+         47.1,
+         35.11,
+         1.51
+        ]
+       },
+       {
+        "sp": "Karagöz",
+        "t": "Evet, benim kız kardeşim doktor. O, hastanede çalışıyor.",
+        "page": 47,
+        "r": [
+         14.96,
+         48.71,
+         57.92,
+         1.52
+        ]
+       },
+       {
+        "sp": "Karagöz",
+        "t": "Peki, sen nereden geliyorsun Hacı Cavcav?",
+        "page": 47,
+        "r": [
+         14.96,
+         50.33,
+         46.7,
+         1.52
+        ]
+       },
+       {
+        "sp": "Hacivat",
+        "t": "Okuldan geliyorum.",
+        "page": 47,
+        "r": [
+         14.96,
+         51.95,
+         25.63,
+         1.51
+        ]
+       },
+       {
+        "sp": "Karagöz",
+        "t": "İlkokula mı başlıyorsun Hacı Cavcav?",
+        "page": 47,
+        "r": [
+         14.96,
+         53.56,
+         41.89,
+         1.52
+        ]
+       },
+       {
+        "sp": "Hacivat",
+        "t": "Çok komiksin Karagöz’üm. Benim oğlum öğretmen. Onun yanından geliyorum.",
+        "page": 47,
+        "r": [
+         14.96,
+         55.18,
+         67.88,
+         3.11
+        ]
+       },
+       {
+        "sp": "Karagöz",
+        "t": "Maşallah Hacı Cavcav.",
+        "page": 47,
+        "r": [
+         14.96,
+         58.39,
+         29.02,
+         1.51
+        ]
+       },
+       {
+        "sp": "Hacivat",
+        "t": "Sağ ol Karagöz’üm. Görüşmek üzere. Hoşça kal!",
+        "page": 47,
+        "r": [
+         14.96,
+         60.0,
+         51.56,
+         1.52
+        ]
+       },
+       {
+        "sp": "Karagöz",
+        "t": "Güle güle Hacı Cavcav. Sen de dostça kal!",
+        "page": 47,
+        "r": [
+         14.96,
+         61.62,
+         45.9,
+         1.96
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": "dbt47-5a",
+     "label": "5. etkinlik (a)",
+     "rect": [
+      9,
+      67.2,
+      41,
+      22.6
+     ],
+     "items": [
+      {
+       "type": "blank",
+       "line": [
+        17.36,
+        40.04,
+        86.93
+       ],
+       "text": "Öğretmen.",
+       "h": 1.7,
+       "id": "dbt47-5a-1"
+      }
+     ],
+     "audio": [
+      {
+       "code": "S.045",
+       "rect": [
+        35.09,
+        69.42,
+        10.16,
+        2.35
+       ],
+       "src": "audio/dbt/S045.mp3"
+      }
+     ]
+    },
+    {
+     "id": "dbt47-5b",
+     "label": "5. etkinlik (b)",
+     "rect": [
+      50,
+      67.2,
+      41,
+      22.6
+     ],
+     "items": [
+      {
+       "type": "blank",
+       "line": [
+        52.2,
+        85.8,
+        79.0
+       ],
+       "text": "Yemek yapar, çay yapar,",
+       "g": "b",
+       "id": "dbt47-5b-1"
+      },
+      {
+       "type": "blank",
+       "line": [
+        52.2,
+        85.8,
+        80.9
+       ],
+       "text": "Beni her gün çok sever,",
+       "g": "b",
+       "id": "dbt47-5b-2"
+      },
+      {
+       "type": "blank",
+       "line": [
+        52.2,
+        85.8,
+        82.7
+       ],
+       "text": "O, evimizin güneşi,",
+       "g": "b",
+       "id": "dbt47-5b-3"
+      },
+      {
+       "type": "blank",
+       "line": [
+        52.2,
+        85.8,
+        84.5
+       ],
+       "text": "Bil bakalım, o kim?",
+       "g": "b",
+       "id": "dbt47-5b-4"
+      },
+      {
+       "type": "blank",
+       "line": [
+        52.2,
+        85.8,
+        86.4
+       ],
+       "text": "Annem.",
+       "id": "dbt47-5b-5"
+      }
+     ]
+    }
+   ]
+  },
+  "48": {
+   "img": "img/dbt/048.jpg",
+   "activities": [
+    {
+     "id": "dbt48-1",
+     "label": "1. etkinlik",
+     "rect": [
+      10,
+      19.4,
+      82,
+      56.4
+     ],
+     "items": [],
+     "audio": [
+      {
+       "code": "S.046",
+       "rect": [
+        53.85,
+        19.85,
+        10.16,
+        2.35
+       ],
+       "src": "audio/dbt/S046.mp3"
+      }
+     ],
+     "role": {
+      "chars": [
+       "İzo",
+       "Temel"
+      ],
+      "lines": [
+       {
+        "sp": "İzo",
+        "t": "Merhaba Temel.",
+        "page": 48,
+        "r": [
+         13.35,
+         40.02,
+         18.68,
+         1.78
+        ]
+       },
+       {
+        "sp": "Temel",
+        "t": "Merhaba İzo. Hoş geldin.",
+        "page": 48,
+        "r": [
+         13.35,
+         41.9,
+         29.12,
+         1.79
+        ]
+       },
+       {
+        "sp": "İzo",
+        "t": "Hoş bulduk.",
+        "page": 48,
+        "r": [
+         13.35,
+         43.79,
+         14.97,
+         1.79
+        ]
+       },
+       {
+        "sp": "Temel",
+        "t": "Haydi gel! Sana evimi gezdireyim.",
+        "page": 48,
+        "r": [
+         13.35,
+         45.68,
+         36.17,
+         1.78
+        ]
+       },
+       {
+        "sp": "İzo",
+        "t": "Tamam olur.",
+        "page": 48,
+        "r": [
+         13.35,
+         47.56,
+         15.44,
+         1.96
+        ]
+       },
+       {
+        "sp": "İzo",
+        "t": "Temel, burası neresi?",
+        "page": 48,
+        "r": [
+         54.39,
+         40.12,
+         23.08,
+         1.79
+        ]
+       },
+       {
+        "sp": "Temel",
+        "t": "Burası mutfak.",
+        "page": 48,
+        "r": [
+         54.39,
+         42.01,
+         20.06,
+         1.78
+        ]
+       },
+       {
+        "sp": "İzo",
+        "t": "Mutfakta neler var?",
+        "page": 48,
+        "r": [
+         54.39,
+         43.89,
+         21.5,
+         1.79
+        ]
+       },
+       {
+        "sp": "Temel",
+        "t": "Mutfakta buzdolabı var.",
+        "page": 48,
+        "r": [
+         54.39,
+         45.78,
+         27.95,
+         1.96
+        ]
+       },
+       {
+        "sp": "İzo",
+        "t": "Peki burası kimin odası?",
+        "page": 48,
+        "r": [
+         14.08,
+         63.68,
+         25.93,
+         1.79
+        ]
+       },
+       {
+        "sp": "Temel",
+        "t": "Burası benim odam. Bak! Bu da yatağım.",
+        "page": 48,
+        "r": [
+         14.08,
+         65.57,
+         32.14,
+         3.26
+        ]
+       },
+       {
+        "sp": "İzo",
+        "t": "Odan çok güzel ve geniş.",
+        "page": 48,
+        "r": [
+         14.08,
+         68.93,
+         26.38,
+         1.78
+        ]
+       },
+       {
+        "sp": "Temel",
+        "t": "Teşekkür ederim.",
+        "page": 48,
+        "r": [
+         14.08,
+         70.81,
+         22.25,
+         1.96
+        ]
+       },
+       {
+        "sp": "İzo",
+        "t": "Oo! Temel, bu kimin bilgisayarı?",
+        "page": 48,
+        "r": [
+         54.39,
+         63.68,
+         32.35,
+         1.79
+        ]
+       },
+       {
+        "sp": "Temel",
+        "t": "Benim bilgisayarım.",
+        "page": 48,
+        "r": [
+         54.39,
+         65.57,
+         24.59,
+         1.79
+        ]
+       },
+       {
+        "sp": "İzo",
+        "t": "Peki şu ne?",
+        "page": 48,
+        "r": [
+         54.39,
+         67.46,
+         14.43,
+         1.78
+        ]
+       },
+       {
+        "sp": "Temel",
+        "t": "Bu ayna.",
+        "page": 48,
+        "r": [
+         54.39,
+         69.34,
+         14.74,
+         1.79
+        ]
+       },
+       {
+        "sp": "İzo",
+        "t": "Senin aynan mı?",
+        "page": 48,
+        "r": [
+         54.39,
+         71.23,
+         18.95,
+         1.79
+        ]
+       },
+       {
+        "sp": "Temel",
+        "t": "Evet, benim aynam.",
+        "page": 48,
+        "r": [
+         54.39,
+         73.12,
+         24.26,
+         1.96
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": "dbt48-2",
+     "label": "2. etkinlik",
+     "rect": [
+      10,
+      76.0,
+      82,
+      17.6
+     ],
+     "items": []
+    }
+   ]
+  },
+  "49": {
+   "img": "img/dbt/049.jpg",
+   "activities": [
+    {
+     "id": "dbt49-3",
+     "label": "3. etkinlik",
+     "rect": [
+      9,
+      11.8,
+      81,
+      77.6
+     ],
+     "items": []
+    }
+   ]
+  },
+  "50": {
+   "img": "img/dbt/050.jpg",
+   "activities": [
+    {
+     "id": "dbt50-4",
+     "label": "4. etkinlik",
+     "rect": [
+      10,
+      7.0,
+      82,
+      21.4
+     ],
+     "items": [
+      {
+       "type": "check",
+       "at": [
+        61.6,
+        16.6
+       ],
+       "s": 2.0,
+       "id": "dbt50-4-1"
+      },
+      {
+       "type": "check",
+       "at": [
+        41.0,
+        19.05
+       ],
+       "s": 2.0,
+       "id": "dbt50-4-2"
+      },
+      {
+       "type": "check",
+       "at": [
+        51.3,
+        21.5
+       ],
+       "s": 2.0,
+       "id": "dbt50-4-3"
+      },
+      {
+       "type": "check",
+       "at": [
+        51.3,
+        24.0
+       ],
+       "s": 2.0,
+       "id": "dbt50-4-4"
+      },
+      {
+       "type": "check",
+       "at": [
+        82.4,
+        26.5
+       ],
+       "s": 2.0,
+       "id": "dbt50-4-5"
+      }
+     ]
+    },
+    {
+     "id": "dbt50-5",
+     "label": "5. etkinlik",
+     "rect": [
+      10,
+      30.8,
+      82,
+      57.4
+     ],
+     "items": [
+      {
+       "type": "blank",
+       "line": [
+        45.9,
+        58.11,
+        53.08
+       ],
+       "text": "odam",
+       "id": "dbt50-5-1"
+      },
+      {
+       "type": "blank",
+       "line": [
+        68.28,
+        86.12,
+        53.08
+       ],
+       "text": "burası benim odam",
+       "id": "dbt50-5-2"
+      },
+      {
+       "type": "blank",
+       "line": [
+        36.21,
+        46.83,
+        63.72
+       ],
+       "text": "benim",
+       "id": "dbt50-5-3"
+      },
+      {
+       "type": "blank",
+       "line": [
+        67.33,
+        86.12,
+        63.72
+       ],
+       "text": "bu onun çantası",
+       "id": "dbt50-5-4"
+      },
+      {
+       "type": "blank",
+       "line": [
+        34.52,
+        43.22,
+        74.36
+       ],
+       "text": "bizim",
+       "id": "dbt50-5-5"
+      },
+      {
+       "type": "blank",
+       "line": [
+        66.52,
+        82.29,
+        71.89
+       ],
+       "text": "sizin kediniz",
+       "id": "dbt50-5-6"
+      },
+      {
+       "type": "blank",
+       "line": [
+        41.59,
+        54.58,
+        84.99
+       ],
+       "text": "kitabı",
+       "id": "dbt50-5-7"
+      },
+      {
+       "type": "blank",
+       "line": [
+        66.52,
+        81.45,
+        82.52
+       ],
+       "text": "onun kitabı",
+       "id": "dbt50-5-8"
+      }
+     ]
+    }
+   ]
+  },
+  "51": {
+   "img": "img/dbt/051.jpg",
+   "activities": [
+    {
+     "id": "dbt51-1",
+     "label": "1. etkinlik",
+     "rect": [
+      9,
+      16.0,
+      81,
+      43.2
+     ],
+     "items": [],
+     "audio": [
+      {
+       "code": "S.047",
+       "rect": [
+        50.96,
+        16.12,
+        10.16,
+        2.35
+       ],
+       "src": "audio/dbt/S047.mp3"
+      }
+     ],
+     "role": {
+      "chars": [
+       "İzo",
+       "Dursun"
+      ],
+      "lines": [
+       {
+        "sp": "İzo",
+        "t": "Dursun, resmim nasıl?",
+        "page": 51,
+        "r": [
+         12.6,
+         23.98,
+         24.12,
+         1.96
+        ]
+       },
+       {
+        "sp": "Dursun",
+        "t": "Çok güzel. Burası neresi?",
+        "page": 51,
+        "r": [
+         12.6,
+         26.02,
+         30.32,
+         1.96
+        ]
+       },
+       {
+        "sp": "İzo",
+        "t": "Burası benim evim. Benim evim uzayda. Bak, yanında da uzay market var. Seninki nerede?",
+        "page": 51,
+        "r": [
+         12.6,
+         28.05,
+         43.97,
+         3.43
+        ]
+       },
+       {
+        "sp": "Dursun",
+        "t": "Benimki okulun arkasında.",
+        "page": 51,
+        "r": [
+         12.6,
+         31.55,
+         31.55,
+         1.96
+        ]
+       },
+       {
+        "sp": "İzo",
+        "t": "Aa! Temel’inki de okulun arkasında. Siz komşu musunuz?",
+        "page": 51,
+        "r": [
+         12.6,
+         33.59,
+         38.95,
+         3.43
+        ]
+       },
+       {
+        "sp": "Dursun",
+        "t": "Evet, komşuyuz.",
+        "page": 51,
+        "r": [
+         12.6,
+         37.09,
+         22.4,
+         1.96
+        ]
+       },
+       {
+        "sp": "İzo",
+        "t": "Dursun bak, burası benim odam. Benim odam çok küçük. Seninki nasıl?",
+        "page": 51,
+        "r": [
+         36.58,
+         42.15,
+         44.86,
+         3.43
+        ]
+       },
+       {
+        "sp": "Dursun",
+        "t": "Benimki de küçük. Peki burada bir oda daha var. Bu kiminki?",
+        "page": 51,
+        "r": [
+         36.58,
+         45.65,
+         46.88,
+         3.43
+        ]
+       },
+       {
+        "sp": "İzo",
+        "t": "O Temel’inki. Biliyor musun? Onunki büyük ve çok güzel.",
+        "page": 51,
+        "r": [
+         36.58,
+         49.16,
+         48.27,
+         3.43
+        ]
+       },
+       {
+        "sp": "Dursun",
+        "t": "Evet, biliyorum. Onların evi de çok büyük. Seninki nasıl?",
+        "page": 51,
+        "r": [
+         36.58,
+         52.66,
+         44.19,
+         3.43
+        ]
+       },
+       {
+        "sp": "İzo",
+        "t": "Benimki ufak. Uzayda evler ufak olur.",
+        "page": 51,
+        "r": [
+         36.58,
+         56.16,
+         37.06,
+         1.96
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": "dbt51-2",
+     "label": "2. etkinlik",
+     "rect": [
+      9,
+      60.2,
+      81,
+      31.0
+     ],
+     "items": []
+    }
+   ]
+  },
+  "52": {
+   "img": "img/dbt/052.jpg",
+   "activities": [
+    {
+     "id": "dbt52-3",
+     "label": "3. etkinlik",
+     "rect": [
+      10,
+      5.8,
+      82,
+      30.4
+     ],
+     "items": []
+    },
+    {
+     "id": "dbt52-4",
+     "label": "4. etkinlik",
+     "rect": [
+      10,
+      36.0,
+      82,
+      35.0
+     ],
+     "items": [
+      {
+       "type": "blank",
+       "line": [
+        19.74,
+        27.18,
+        61.25
+       ],
+       "text": "Benimki",
+       "g": "1",
+       "id": "dbt52-4-1"
+      },
+      {
+       "type": "blank",
+       "line": [
+        34.45,
+        47.18,
+        61.25
+       ],
+       "text": "Seninki",
+       "g": "1",
+       "id": "dbt52-4-2"
+      },
+      {
+       "type": "blank",
+       "line": [
+        22.6,
+        48.11,
+        68.54
+       ],
+       "text": "Ali'ninki",
+       "g": "2",
+       "id": "dbt52-4-3"
+      },
+      {
+       "type": "blank",
+       "line": [
+        54.19,
+        80.75,
+        59.2
+       ],
+       "text": "Benim kitabım",
+       "id": "dbt52-4-4"
+      },
+      {
+       "type": "blank",
+       "line": [
+        65.77,
+        88.02,
+        61.25
+       ],
+       "text": "Senin kitabın",
+       "id": "dbt52-4-5"
+      }
+     ],
+     "audio": [
+      {
+       "code": "S.048",
+       "rect": [
+        48.57,
+        36.34,
+        10.16,
+        2.35
+       ],
+       "src": "audio/dbt/S048.mp3"
+      }
+     ]
+    },
+    {
+     "id": "dbt52-g",
+     "label": "Grup oyunu",
+     "rect": [
+      10,
+      71.0,
+      82,
+      23.0
+     ],
+     "items": [
+      {
+       "type": "blank",
+       "line": [
+        27.58,
+        31.81,
+        76.88
+       ],
+       "text": "topum",
+       "g": "1",
+       "id": "dbt52-g-1"
+      },
+      {
+       "type": "blank",
+       "line": [
+        26.61,
+        31.59,
+        82.81
+       ],
+       "text": "topu",
+       "g": "2",
+       "id": "dbt52-g-2"
+      },
+      {
+       "type": "blank",
+       "line": [
+        20.35,
+        24.05,
+        84.4
+       ],
+       "text": "topun",
+       "g": "2",
+       "id": "dbt52-g-3"
+      },
+      {
+       "type": "blank",
+       "line": [
+        21.1,
+        24.8,
+        90.8
+       ],
+       "text": "topu",
+       "g": "3",
+       "id": "dbt52-g-4"
+      },
+      {
+       "type": "blank",
+       "line": [
+        41.63,
+        44.8,
+        90.8
+       ],
+       "text": "topun",
+       "g": "4",
+       "id": "dbt52-g-5"
+      },
+      {
+       "type": "blank",
+       "line": [
+        18.84,
+        47.53,
+        20.18
+       ],
+       "text": "Emre'ninki sırada. Benimki nerede?",
+       "page": 53,
+       "id": "dbt52-g-6"
+      },
+      {
+       "type": "blank",
+       "line": [
+        57.61,
+        86.34,
+        20.18
+       ],
+       "text": "Bu, Emre'ninki. O kiminki?",
+       "page": 53,
+       "id": "dbt52-g-7"
+      },
+      {
+       "type": "blank",
+       "line": [
+        18.85,
+        47.18,
+        28.0
+       ],
+       "text": "Benim topum çantada. Seninki nerede?",
+       "g": "o",
+       "page": 53,
+       "id": "dbt52-g-8"
+      },
+      {
+       "type": "blank",
+       "line": [
+        18.85,
+        47.18,
+        30.05
+       ],
+       "text": "Benimki masada. Timur'unki nerede?",
+       "g": "o",
+       "page": 53,
+       "id": "dbt52-g-9"
+      },
+      {
+       "type": "blank",
+       "line": [
+        18.85,
+        46.7,
+        32.11
+       ],
+       "text": "Timur'unki sırada. Aydana'nınki nerede?",
+       "g": "o",
+       "page": 53,
+       "id": "dbt52-g-10"
+      },
+      {
+       "type": "blank",
+       "line": [
+        18.85,
+        46.7,
+        34.17
+       ],
+       "text": "Aydana'nınki masanın altında.",
+       "g": "o",
+       "page": 53,
+       "id": "dbt52-g-11"
+      },
+      {
+       "type": "blank",
+       "line": [
+        57.61,
+        85.86,
+        28.0
+       ],
+       "text": "Bu benim topum. Şu kiminki?",
+       "g": "p",
+       "page": 53,
+       "id": "dbt52-g-12"
+      },
+      {
+       "type": "blank",
+       "line": [
+        57.61,
+        85.86,
+        30.05
+       ],
+       "text": "Şu Timur'unki. O kiminki?",
+       "g": "p",
+       "page": 53,
+       "id": "dbt52-g-13"
+      },
+      {
+       "type": "blank",
+       "line": [
+        57.61,
+        85.42,
+        32.11
+       ],
+       "text": "O top benim. Bu kiminki?",
+       "g": "p",
+       "page": 53,
+       "id": "dbt52-g-14"
+      },
+      {
+       "type": "blank",
+       "line": [
+        57.61,
+        85.42,
+        34.17
+       ],
+       "text": "Bu, öğretmenimizinki.",
+       "g": "p",
+       "page": 53,
+       "id": "dbt52-g-15"
+      }
+     ],
+     "tiles": [
+      [
+       10,
+       71.0,
+       82,
+       23.0
+      ],
+      {
+       "r": [
+        9,
+        6.8,
+        82,
+        31.0
+       ],
+       "page": 53
+      }
+     ],
+     "parts": [
+      {
+       "page": 52,
+       "r": [
+        10,
+        71.0,
+        82,
+        23.0
+       ]
+      },
+      {
+       "page": 53,
+       "r": [
+        9,
+        6.8,
+        82,
+        31.0
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "53": {
+   "img": "img/dbt/053.jpg",
+   "activities": [
+    {
+     "id": "dbt53-g",
+     "label": "Grup oyunu",
+     "rect": [
+      9,
+      6.8,
+      82,
+      31.0
+     ],
+     "items": [],
+     "skip": true,
+     "alias": {
+      "page": 52,
+      "act": "dbt52-g"
+     }
+    },
+    {
+     "id": "dbt53-1",
+     "label": "1. etkinlik",
+     "rect": [
+      9,
+      44.6,
+      82,
+      20.4
+     ],
+     "items": [],
+     "audio": [
+      {
+       "code": "S.049",
+       "rect": [
+        31.9,
+        45.16,
+        10.16,
+        2.35
+       ],
+       "src": "audio/dbt/S049.mp3"
+      }
+     ]
+    },
+    {
+     "id": "dbt53-2",
+     "label": "2. etkinlik",
+     "rect": [
+      9,
+      64.4,
+      82,
+      29.4
+     ],
+     "items": [],
+     "audio": [
+      {
+       "code": "S.050",
+       "rect": [
+        37.05,
+        64.59,
+        10.16,
+        2.35
+       ],
+       "src": "audio/dbt/S050.mp3"
+      }
+     ]
+    }
+   ]
+  },
+  "54": {
+   "img": "img/dbt/054.jpg",
+   "activities": [
+    {
+     "id": "dbt54-3",
+     "label": "3. etkinlik",
+     "rect": [
+      10,
+      7.0,
+      83,
+      17.6
+     ],
+     "items": [],
+     "audio": [
+      {
+       "code": "S.051",
+       "rect": [
+        55.86,
+        7.39,
+        10.16,
+        2.35
+       ],
+       "src": "audio/dbt/S051.mp3"
+      }
+     ]
+    },
+    {
+     "id": "dbt54-4",
+     "label": "4. etkinlik",
+     "rect": [
+      10,
+      26.0,
+      82,
+      53.0
+     ],
+     "items": [],
+     "audio": [
+      {
+       "code": "S.052",
+       "rect": [
+        53.51,
+        26.46,
+        10.16,
+        2.35
+       ],
+       "src": "audio/dbt/S052.mp3"
+      }
+     ],
+     "role": {
+      "chars": [
+       "Hacivat",
+       "Karagöz"
+      ],
+      "lines": [
+       {
+        "sp": "Hacivat",
+        "t": "Hoş geldin Karagöz’üm.",
+        "page": 54,
+        "r": [
+         14.8,
+         33.04,
+         29.67,
+         1.79
+        ]
+       },
+       {
+        "sp": "Karagöz",
+        "t": "Hoş bulduk Hacı Cavcav.",
+        "page": 54,
+        "r": [
+         14.8,
+         34.93,
+         30.94,
+         1.78
+        ]
+       },
+       {
+        "sp": "Hacivat",
+        "t": "Gel sana evimi gezdireyim.",
+        "page": 54,
+        "r": [
+         14.8,
+         36.81,
+         32.14,
+         1.79
+        ]
+       },
+       {
+        "sp": "Karagöz",
+        "t": "Yerini mi? Ne yeri?",
+        "page": 54,
+        "r": [
+         14.8,
+         38.7,
+         25.3,
+         1.79
+        ]
+       },
+       {
+        "sp": "Hacivat",
+        "t": "Yerimi değil Karagöz’üm, evimi evimi. Bak burası oturma odası. Şurası yatak odası. Burası da mutfak.",
+        "page": 54,
+        "r": [
+         14.8,
+         40.59,
+         41.54,
+         4.72
+        ]
+       },
+       {
+        "sp": "Karagöz",
+        "t": "Kalk, bak mı? Nereye kalkayım ve bakayım Hacı Cavcav? Bakıyorum ya!",
+        "page": 54,
+        "r": [
+         14.8,
+         45.41,
+         38.25,
+         3.26
+        ]
+       },
+       {
+        "sp": "Hacivat",
+        "t": "Kalk, bak demedim Karagöz’üm. Mutfak dedim. Hani yemek pişiriyoruz ya.",
+        "page": 54,
+        "r": [
+         14.8,
+         48.77,
+         41.89,
+         3.26
+        ]
+       },
+       {
+        "sp": "Karagöz",
+        "t": "Hımm, tamam, tamam. Anladım.",
+        "page": 54,
+        "r": [
+         14.8,
+         52.13,
+         37.65,
+         1.96
+        ]
+       },
+       {
+        "sp": "Hacivat",
+        "t": "Bak, buzdolabının üstünde resim var. Görüyor musun?",
+        "page": 54,
+        "r": [
+         14.8,
+         56.78,
+         37.38,
+         3.26
+        ]
+       },
+       {
+        "sp": "Karagöz",
+        "t": "Evet, görüyorum Hacı Cavcav. Onlar kim?",
+        "page": 54,
+        "r": [
+         14.8,
+         60.14,
+         40.5,
+         3.25
+        ]
+       },
+       {
+        "sp": "Hacivat",
+        "t": "Onlar benim annem ve babam. Benim babam aşçı. Seninki ne iş yapıyor?",
+        "page": 54,
+        "r": [
+         14.8,
+         63.49,
+         39.23,
+         3.26
+        ]
+       },
+       {
+        "sp": "Karagöz",
+        "t": "Benimki şoför.",
+        "page": 54,
+        "r": [
+         14.8,
+         66.85,
+         21.72,
+         1.79
+        ]
+       },
+       {
+        "sp": "Hacivat",
+        "t": "Benim annem ev hanımı. Ya seninki?",
+        "page": 54,
+        "r": [
+         14.8,
+         68.74,
+         39.32,
+         3.25
+        ]
+       },
+       {
+        "sp": "Karagöz",
+        "t": "Benimki de ev hanımı Hacı Cavcav.",
+        "page": 54,
+        "r": [
+         14.8,
+         72.09,
+         39.79,
+         1.79
+        ]
+       },
+       {
+        "sp": "Hacivat",
+        "t": "Ne güzel! Ben ailemi çok seviyorum Karagöz’üm. Ya sen?",
+        "page": 54,
+        "r": [
+         14.8,
+         73.98,
+         59.01,
+         1.79
+        ]
+       },
+       {
+        "sp": "Karagöz",
+        "t": "Ben de çok seviyorum Hacı Cavcav.",
+        "page": 54,
+        "r": [
+         14.8,
+         75.87,
+         40.35,
+         1.96
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": "dbt54-5",
+     "label": "5. etkinlik",
+     "rect": [
+      10,
+      78.8,
+      82,
+      12.6
+     ],
+     "items": [],
+     "audio": [
+      {
+       "code": "S.053",
+       "rect": [
+        46.64,
+        79.47,
+        10.16,
+        2.35
+       ],
+       "src": "audio/dbt/S053.mp3"
+      }
+     ]
+    }
+   ]
+  }
+ }
+}
