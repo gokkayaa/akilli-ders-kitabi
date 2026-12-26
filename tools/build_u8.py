@@ -1,6 +1,6 @@
 # Builds data/dk2-u8.json (Ders Kitabı 2, 8. Ünite s.73–98) and data/dbt-u8.json (telaffuz s.121–132).
 # usage: build_u8.py WORK   (WORK holds auto-dk2.json / auto-dbt.json from prep_unit.py)
-# Answers: from the book texts, the pictures and the listening scripts in the teacher's guide (no slides for this unit).
+# Answers: from the book texts, the pictures and the listening scripts in the teacher's guide checked against the slides (their mistakes are not taken over).
 import sys
 from kit import *
 from roles import ROLES
@@ -82,8 +82,8 @@ page(D, 'dk2', 80, [
         'Geçmiş olsun arkadaşım!', 'Doktora git. İlaçlarını düzenli iç.', 'Bol bol su iç ve meyve ye.', 'Evde dinlen. Dışarıda oynama.', 'Terli terli soğuk su içme!', 'Çabuk iyileş!'), g='a')),
 ])
 C81 = dict(ağrımak=25.4, kırılmak=37.6, kanamak=50.0, acımak=62.25, bulanmak=74.5, akmak=86.9)
-R81 = {'burun': (33.1, 'kırılmak kanamak acımak akmak'), 'göz': (36.1, 'ağrımak acımak'), 'baş': (39.2, 'ağrımak kanamak acımak'), 'diş': (42.2, 'ağrımak kırılmak'),
-       'kulak': (45.2, 'ağrımak kanamak'), 'kol': (48.2, 'ağrımak kırılmak kanamak acımak'), 'mide': (51.4, 'ağrımak bulanmak'), 'göğüs': (54.3, 'ağrımak')}
+R81 = {'burun': (33.1, 'kırılmak kanamak akmak'), 'göz': (36.1, 'ağrımak acımak'), 'baş': (39.2, 'ağrımak acımak'), 'diş': (42.2, 'ağrımak kırılmak kanamak acımak'),
+       'kulak': (45.2, 'ağrımak acımak'), 'kol': (48.2, 'ağrımak kırılmak kanamak acımak'), 'mide': (51.4, 'ağrımak bulanmak'), 'göğüs': (54.3, 'ağrımak acımak')}
 page(D, 'dk2', 81, [
     act('dk2-81-1', 'Söz Varlığı 1', [5, 9.5, 91, 14.7], audio=AUD('dk2', 81, 'S.130') + AUD('dk2', 81, 'S.131')),
     act('dk2-81-2', 'Söz Varlığı 2', [5, 24.2, 91, 32.3], [CK(C81[f], y, 2.2, g=o) for o, (y, fs) in R81.items() for f in fs.split()]),
@@ -214,11 +214,12 @@ page(D, 'dk2', 95, [
     act('dk2-95-1c', 'Yazma 1 (c, d)', [5, 37.0, 91, 45.9]),
     act('dk2-95-2', 'Yazma 2', [5, 83.0, 91, 12.0]),
 ])
-# ---- C. Elif ve Arkadaşları (TRT Çocuk). The cartoon is not on the site and there were no slides for this unit:
-#      only what the page itself shows is answered; 1b, 2b–c, 2d–g wait for the teacher.
+# ---- C. Elif ve Arkadaşları (TRT Çocuk). The cartoon is not on the site; answers from the slides.
 page(D, 'dk2', 96, [
-    act('dk2-96-1', '1. etkinlik', [6, 12.3, 88, 17.0]),
-    act('dk2-96-2', '2. etkinlik', [6, 29.0, 88, 51.0], [B2(96, 35.8, 'Çünkü Kerem hasta oldu.'), EL([68.1, 53.5, 2.8, 2.6])]),
+    act('dk2-96-1', '1. etkinlik', [6, 12.3, 88, 17.0], [NUM(39.1, 27.8, '1'), NUM(82.3, 27.8, '2'), NUM(60.8, 27.8, '3'), NUM(17.6, 27.8, '4')]),
+    act('dk2-96-2', '2. etkinlik', [6, 29.0, 88, 51.0], [
+        B2(96, 35.8, 'Çünkü Kerem hasta oldu.'), B2(96, 41.65, 'Çünkü terli terli su içti.'), EL([38.3, 45.9, 2.8, 2.6]), EL([68.1, 53.5, 2.8, 2.6]),
+        B2(96, 60.9, 'Kerem en çok mavi rengi seviyor.'), B2(96, 66.8, 'Balon mavi renkti.'), B2(96, 72.7, "Kerem'e merhaba demek için bıraktılar."), EL([7.8, 77.0, 2.8, 2.6])]),
     act('dk2-96-3', '3. etkinlik', [6, 80.0, 88, 7.3], [CK(8.6, 85.5)]),
     act('dk2-96-4', '4. etkinlik', [28, 87.6, 66, 8.4]),
 ])

@@ -47,7 +47,7 @@ PARTS = {
 }
 WIDER = {'dk49-1a': {'defter': (29.8, 34.5), 'Evet': (67.4, 71.7)},
          'dk51-5': {'Öğretmenler odası': (11.3, 21.8), 'Sınıf': (33.6, 44.1), 'Laboratuvar': (55.9, 66.4), 'Kantin': (78.2, 88.7)}}
-TALL = {'dk51-5': 1.3, 'dk2-81-3': 1.7, 'dk2-94-2a': 1.7, 'dk2-87-5': 1.9, 'dbt123-3': 1.4, 'dbt127-2': 1.6, 'dbt125-4': 1.9}   # answer height where the box around the dots is low
+TALL = {'dk51-5': 1.3, 'dk2-81-3': 1.45, 'dk2-94-2a': 1.7, 'dk2-87-5': 1.9, 'dbt123-3': 1.4, 'dbt127-2': 1.6, 'dbt125-4': 1.9}   # answer height where the box around the dots is low
 if __name__ == '__main__':
     seen = set()
     for f in sorted(glob.glob(f'{ROOT}/data/*.json')):

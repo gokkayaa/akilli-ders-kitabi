@@ -465,7 +465,11 @@
         43.62
        ],
        "text": "ilkbahar",
-       "id": "dk2-46-6a-1"
+       "id": "dk2-46-6a-1",
+       "room": [
+        9.36,
+        24.52
+       ]
       },
       {
        "type": "blank",
@@ -475,7 +479,11 @@
         43.61
        ],
        "text": "yaz",
-       "id": "dk2-46-6a-2"
+       "id": "dk2-46-6a-2",
+       "room": [
+        31.42,
+        46.51
+       ]
       },
       {
        "type": "blank",
@@ -485,7 +493,11 @@
         43.61
        ],
        "text": "sonbahar",
-       "id": "dk2-46-6a-3"
+       "id": "dk2-46-6a-3",
+       "room": [
+        53.42,
+        68.51
+       ]
       },
       {
        "type": "blank",
@@ -495,7 +507,11 @@
         43.62
        ],
        "text": "kış",
-       "id": "dk2-46-6a-4"
+       "id": "dk2-46-6a-4",
+       "room": [
+        75.42,
+        90.51
+       ]
       }
      ]
     },
@@ -518,7 +534,11 @@
        ],
        "text": "bu mevsimde çok yağmur yağar.",
        "g": "es",
-       "id": "dk2-46-6b-1"
+       "id": "dk2-46-6b-1",
+       "room": [
+        17.65,
+        47.95
+       ]
       },
       {
        "type": "blank",
@@ -529,7 +549,11 @@
        ],
        "text": "Ali'ye göre en güzel mevsim kış.",
        "g": "al",
-       "id": "dk2-46-6b-2"
+       "id": "dk2-46-6b-2",
+       "room": [
+        67.0,
+        92.4
+       ]
       },
       {
        "type": "blank",
@@ -540,7 +564,11 @@
        ],
        "text": "Çünkü kışın kar yağar.",
        "g": "al",
-       "id": "dk2-46-6b-3"
+       "id": "dk2-46-6b-3",
+       "room": [
+        67.0,
+        92.6
+       ]
       },
       {
        "type": "blank",
@@ -551,7 +579,11 @@
        ],
        "text": "Arkadaşlarıyla kar topu oynar.",
        "g": "al",
-       "id": "dk2-46-6b-4"
+       "id": "dk2-46-6b-4",
+       "room": [
+        67.0,
+        92.6
+       ]
       },
       {
        "type": "blank",
@@ -562,7 +594,11 @@
        ],
        "text": "Emre'ye göre en güzel mevsim yaz.",
        "g": "em",
-       "id": "dk2-46-6b-5"
+       "id": "dk2-46-6b-5",
+       "room": [
+        18.24,
+        47.69
+       ]
       },
       {
        "type": "blank",
@@ -573,7 +609,11 @@
        ],
        "text": "Çünkü yazın hava çok sıcak olur.",
        "g": "em",
-       "id": "dk2-46-6b-6"
+       "id": "dk2-46-6b-6",
+       "room": [
+        18.44,
+        47.95
+       ]
       },
       {
        "type": "blank",
@@ -584,7 +624,11 @@
        ],
        "text": "Sıcak havada denizde yüzer.",
        "g": "em",
-       "id": "dk2-46-6b-7"
+       "id": "dk2-46-6b-7",
+       "room": [
+        17.72,
+        47.95
+       ]
       },
       {
        "type": "blank",
@@ -595,7 +639,11 @@
        ],
        "text": "Zeynep'e göre en güzel mevsim sonbahar.",
        "g": "ze",
-       "id": "dk2-46-6b-8"
+       "id": "dk2-46-6b-8",
+       "room": [
+        67.0,
+        92.34
+       ]
       },
       {
        "type": "blank",
@@ -606,7 +654,11 @@
        ],
        "text": "Çünkü bu mevsimde yapraklar sararır.",
        "g": "ze",
-       "id": "dk2-46-6b-9"
+       "id": "dk2-46-6b-9",
+       "room": [
+        67.0,
+        92.6
+       ]
       },
       {
        "type": "blank",
@@ -617,7 +669,11 @@
        ],
        "text": "Tabiat rengârenk olur.",
        "g": "ze",
-       "id": "dk2-46-6b-10"
+       "id": "dk2-46-6b-10",
+       "room": [
+        67.0,
+        92.6
+       ]
       }
      ]
     },
@@ -640,7 +696,11 @@
        ],
        "text": "Ali, kışın Uludağ'a gitti.",
        "g": "al",
-       "id": "dk2-46-7-1"
+       "id": "dk2-46-7-1",
+       "room": [
+        58.38,
+        88.29
+       ]
       },
       {
        "type": "blank",
@@ -651,7 +711,11 @@
        ],
        "text": "Kardan adam ve kayak yaptı.",
        "g": "al",
-       "id": "dk2-46-7-2"
+       "id": "dk2-46-7-2",
+       "room": [
+        58.58,
+        89.01
+       ]
       },
       {
        "type": "blank",
@@ -662,7 +726,11 @@
        ],
        "text": "Emre, yazın tatile gitti.",
        "g": "em",
-       "id": "dk2-46-7-3"
+       "id": "dk2-46-7-3",
+       "room": [
+        58.38,
+        88.42
+       ]
       },
       {
        "type": "blank",
@@ -673,7 +741,11 @@
        ],
        "text": "Denizde yüzdü, dondurma yedi.",
        "g": "em",
-       "id": "dk2-46-7-4"
+       "id": "dk2-46-7-4",
+       "room": [
+        58.58,
+        89.01
+       ]
       },
       {
        "type": "blank",
@@ -684,7 +756,11 @@
        ],
        "text": "Zeynep, sonbaharda elma ve",
        "g": "ze",
-       "id": "dk2-46-7-5"
+       "id": "dk2-46-7-5",
+       "room": [
+        52.57,
+        82.61
+       ]
       },
       {
        "type": "blank",
@@ -695,7 +771,11 @@
        ],
        "text": "ceviz topladı. Reçel yaptı.",
        "g": "ze",
-       "id": "dk2-46-7-6"
+       "id": "dk2-46-7-6",
+       "room": [
+        52.77,
+        95.7
+       ]
       }
      ]
     }
@@ -734,7 +814,11 @@
        ],
        "text": "Aralık, ocak, şubat.",
        "g": "ş",
-       "id": "dk2-47-gy-1"
+       "id": "dk2-47-gy-1",
+       "room": [
+        28.81,
+        70.73
+       ]
       },
       {
        "type": "blank",
@@ -745,7 +829,11 @@
        ],
        "text": "Bu mevsimin ayları.",
        "g": "ş",
-       "id": "dk2-47-gy-2"
+       "id": "dk2-47-gy-2",
+       "room": [
+        28.81,
+        70.73
+       ]
       },
       {
        "type": "blank",
@@ -756,7 +844,11 @@
        ],
        "text": "Lapa lapa kar yağar.",
        "g": "ş",
-       "id": "dk2-47-gy-3"
+       "id": "dk2-47-gy-3",
+       "room": [
+        28.81,
+        70.73
+       ]
       },
       {
        "type": "blank",
@@ -767,7 +859,11 @@
        ],
        "text": "Örter bütün dağları.",
        "g": "ş",
-       "id": "dk2-47-gy-4"
+       "id": "dk2-47-gy-4",
+       "room": [
+        28.81,
+        70.73
+       ]
       },
       {
        "type": "text",
@@ -790,7 +886,11 @@
        ],
        "text": "Bursa",
        "g": "t",
-       "id": "dk2-47-gy-6"
+       "id": "dk2-47-gy-6",
+       "room": [
+        41.09,
+        70.73
+       ]
       }
      ]
     }
@@ -956,7 +1056,11 @@
         51.85
        ],
        "text": "İlkbahar, yaz, sonbahar, kış.",
-       "id": "dk2-49-3a-1"
+       "id": "dk2-49-3a-1",
+       "room": [
+        6.62,
+        92.66
+       ]
       }
      ]
     },
@@ -1110,7 +1214,11 @@
         85.72
        ],
        "text": "Ben ilkbaharda çiçek toplarım.",
-       "id": "dk2-49-3c-1"
+       "id": "dk2-49-3c-1",
+       "room": [
+        23.92,
+        85.87
+       ]
       },
       {
        "type": "blank",
@@ -1120,7 +1228,11 @@
         88.79
        ],
        "text": "Ben yazın denizde yüzerim.",
-       "id": "dk2-49-3c-2"
+       "id": "dk2-49-3c-2",
+       "room": [
+        23.85,
+        85.87
+       ]
       },
       {
        "type": "blank",
@@ -1130,7 +1242,11 @@
         91.75
        ],
        "text": "Ben sonbaharda yaprakları toplarım.",
-       "id": "dk2-49-3c-3"
+       "id": "dk2-49-3c-3",
+       "room": [
+        23.85,
+        85.87
+       ]
       },
       {
        "type": "blank",
@@ -1140,7 +1256,11 @@
         94.67
        ],
        "text": "Ben kışın kayak yaparım.",
-       "id": "dk2-49-3c-4"
+       "id": "dk2-49-3c-4",
+       "room": [
+        23.85,
+        85.74
+       ]
       }
      ]
     }
@@ -1233,7 +1353,11 @@
         24.87
        ],
        "text": "Türkiye",
-       "id": "dk2-51-4-1"
+       "id": "dk2-51-4-1",
+       "room": [
+        43.44,
+        92.88
+       ]
       },
       {
        "type": "blank",
@@ -1243,7 +1367,11 @@
         37.03
        ],
        "text": "karlıydı",
-       "id": "dk2-51-4-2"
+       "id": "dk2-51-4-2",
+       "room": [
+        31.1,
+        46.51
+       ]
       },
       {
        "type": "blank",
@@ -1253,7 +1381,11 @@
         52.61
        ],
        "text": "güneşliydi",
-       "id": "dk2-51-4-3"
+       "id": "dk2-51-4-3",
+       "room": [
+        45.2,
+        61.33
+       ]
       },
       {
        "type": "blank",
@@ -1263,7 +1395,11 @@
         68.15
        ],
        "text": "yağmurluydu",
-       "id": "dk2-51-4-4"
+       "id": "dk2-51-4-4",
+       "room": [
+        16.93,
+        38.81
+       ]
       },
       {
        "type": "blank",
@@ -1273,7 +1409,11 @@
         83.73
        ],
        "text": "rüzgârlıydı",
-       "id": "dk2-51-4-5"
+       "id": "dk2-51-4-5",
+       "room": [
+        32.6,
+        50.1
+       ]
       }
      ],
      "audio": [
@@ -1669,7 +1809,11 @@
         19.29
        ],
        "text": "Benim şehrimde dün hava soğuktu.",
-       "id": "dk2-53-7-2"
+       "id": "dk2-53-7-2",
+       "room": [
+        44.15,
+        91.29
+       ]
       },
       {
        "type": "blank",
@@ -1679,7 +1823,11 @@
         23.94
        ],
        "text": "Ben dün okula gittim.",
-       "id": "dk2-53-7-3"
+       "id": "dk2-53-7-3",
+       "room": [
+        44.15,
+        91.29
+       ]
       },
       {
        "type": "blank",
@@ -1689,7 +1837,11 @@
         28.6
        ],
        "text": "Benim şehrimde bugün hava güneşli.",
-       "id": "dk2-53-7-4"
+       "id": "dk2-53-7-4",
+       "room": [
+        44.15,
+        91.29
+       ]
       },
       {
        "type": "blank",
@@ -1699,7 +1851,11 @@
         33.24
        ],
        "text": "Ben şimdi dersi dinliyorum.",
-       "id": "dk2-53-7-5"
+       "id": "dk2-53-7-5",
+       "room": [
+        44.15,
+        91.29
+       ]
       }
      ]
     },
@@ -1732,7 +1888,11 @@
         84.14
        ],
        "text": "yağıyor.",
-       "id": "dk2-53-sv1b-1"
+       "id": "dk2-53-sv1b-1",
+       "room": [
+        10.73,
+        29.61
+       ]
       },
       {
        "type": "blank",
@@ -1742,7 +1902,11 @@
         84.13
        ],
        "text": "yağıyor.",
-       "id": "dk2-53-sv1b-2"
+       "id": "dk2-53-sv1b-2",
+       "room": [
+        37.23,
+        52.0
+       ]
       },
       {
        "type": "blank",
@@ -1752,7 +1916,11 @@
         84.14
        ],
        "text": "esiyor.",
-       "id": "dk2-53-sv1b-3"
+       "id": "dk2-53-sv1b-3",
+       "room": [
+        58.58,
+        74.19
+       ]
       },
       {
        "type": "blank",
@@ -1762,7 +1930,11 @@
         84.13
        ],
        "text": "açıyor.",
-       "id": "dk2-53-sv1b-4"
+       "id": "dk2-53-sv1b-4",
+       "room": [
+        80.25,
+        95.7
+       ]
       }
      ]
     }
@@ -1812,7 +1984,11 @@
         24.15
        ],
        "text": "hava yağmurlu.",
-       "id": "dk2-54-2b-1"
+       "id": "dk2-54-2b-1",
+       "room": [
+        33.38,
+        91.68
+       ]
       },
       {
        "type": "blank",
@@ -1822,7 +1998,11 @@
         27.82
        ],
        "text": "hava karlı ve soğuk.",
-       "id": "dk2-54-2b-2"
+       "id": "dk2-54-2b-2",
+       "room": [
+        30.12,
+        91.62
+       ]
       },
       {
        "type": "blank",
@@ -1832,7 +2012,11 @@
         31.56
        ],
        "text": "hava güneşli.",
-       "id": "dk2-54-2b-3"
+       "id": "dk2-54-2b-3",
+       "room": [
+        26.53,
+        91.55
+       ]
       },
       {
        "type": "blank",
@@ -1842,7 +2026,11 @@
         35.29
        ],
        "text": "hava soğuk.",
-       "id": "dk2-54-2b-4"
+       "id": "dk2-54-2b-4",
+       "room": [
+        26.99,
+        91.62
+       ]
       }
      ]
     },
@@ -1928,7 +2116,11 @@
         36.92
        ],
        "text": "rüzgârlıydı",
-       "id": "dk2-55-1-1"
+       "id": "dk2-55-1-1",
+       "room": [
+        25.42,
+        50.69
+       ]
       },
       {
        "type": "blank",
@@ -1938,7 +2130,11 @@
         41.52
        ],
        "text": "yağmurluydu",
-       "id": "dk2-55-1-2"
+       "id": "dk2-55-1-2",
+       "room": [
+        69.02,
+        95.7
+       ]
       }
      ]
     },
@@ -1999,7 +2195,11 @@
        ],
        "text": "Trabzon’da iki gün önce hava",
        "g": "a",
-       "id": "dk2-56-3c-1"
+       "id": "dk2-56-3c-1",
+       "room": [
+        7.08,
+        33.91
+       ]
       },
       {
        "type": "blank",
@@ -2010,7 +2210,11 @@
        ],
        "text": "yağmurluydu. Benim şehrimde",
        "g": "a",
-       "id": "dk2-56-3c-2"
+       "id": "dk2-56-3c-2",
+       "room": [
+        6.75,
+        34.18
+       ]
       },
       {
        "type": "blank",
@@ -2021,7 +2225,11 @@
        ],
        "text": "ise hava güneşliydi.",
        "g": "a",
-       "id": "dk2-56-3c-3"
+       "id": "dk2-56-3c-3",
+       "room": [
+        6.75,
+        34.18
+       ]
       },
       {
        "type": "blank",
@@ -2032,7 +2240,11 @@
        ],
        "text": "Trabzon’da dün hava",
        "g": "b",
-       "id": "dk2-56-3c-4"
+       "id": "dk2-56-3c-4",
+       "room": [
+        36.52,
+        63.35
+       ]
       },
       {
        "type": "blank",
@@ -2043,7 +2255,11 @@
        ],
        "text": "bulutluydu. Benim şehrimde",
        "g": "b",
-       "id": "dk2-56-3c-5"
+       "id": "dk2-56-3c-5",
+       "room": [
+        36.25,
+        63.68
+       ]
       },
       {
        "type": "blank",
@@ -2054,7 +2270,11 @@
        ],
        "text": "dün hava yağmurluydu.",
        "g": "b",
-       "id": "dk2-56-3c-6"
+       "id": "dk2-56-3c-6",
+       "room": [
+        36.25,
+        63.68
+       ]
       },
       {
        "type": "blank",
@@ -2065,7 +2285,11 @@
        ],
        "text": "Trabzon’da ve benim şehrimde",
        "g": "c",
-       "id": "dk2-56-3c-7"
+       "id": "dk2-56-3c-7",
+       "room": [
+        66.09,
+        92.92
+       ]
       },
       {
        "type": "blank",
@@ -2076,7 +2300,11 @@
        ],
        "text": "bugün hava güneşli.",
        "g": "c",
-       "id": "dk2-56-3c-8"
+       "id": "dk2-56-3c-8",
+       "room": [
+        65.82,
+        93.25
+       ]
       }
      ]
     }
@@ -2114,7 +2342,11 @@
         29.92
        ],
        "text": "Ben en çok ilkbahar mevsimini seviyorum. Çünkü bu mevsimde her yerde çiçekler",
-       "id": "dk2-57-1b-1"
+       "id": "dk2-57-1b-1",
+       "room": [
+        7.73,
+        91.16
+       ]
       },
       {
        "type": "blank",
@@ -2124,7 +2356,11 @@
         32.07
        ],
        "text": "açıyor. Hava ılık oluyor. Bu mevsimin ayları mart, nisan ve mayıstır.",
-       "id": "dk2-57-1b-2"
+       "id": "dk2-57-1b-2",
+       "room": [
+        7.73,
+        91.16
+       ]
       }
      ]
     },
@@ -2146,7 +2382,11 @@
         80.1
        ],
        "text": "Ankara’da hava karlı.",
-       "id": "dk2-57-2-1"
+       "id": "dk2-57-2-1",
+       "room": [
+        44.74,
+        91.75
+       ]
       },
       {
        "type": "blank",
@@ -2156,7 +2396,11 @@
         82.96
        ],
        "text": "Gine’de hava yağmurlu.",
-       "id": "dk2-57-2-2"
+       "id": "dk2-57-2-2",
+       "room": [
+        44.74,
+        91.81
+       ]
       },
       {
        "type": "blank",
@@ -2166,7 +2410,11 @@
         86.03
        ],
        "text": "Riyad’da hava daha sıcak.",
-       "id": "dk2-57-2-3"
+       "id": "dk2-57-2-3",
+       "room": [
+        44.68,
+        91.88
+       ]
       },
       {
        "type": "blank",
@@ -2176,7 +2424,11 @@
         89.04
        ],
        "text": "En soğuk şehir Ankara’dır.",
-       "id": "dk2-57-2-4"
+       "id": "dk2-57-2-4",
+       "room": [
+        44.74,
+        91.81
+       ]
       },
       {
        "type": "blank",
@@ -2187,7 +2439,11 @@
        ],
        "text": "Ben Ankara’da yaşamak isterim.",
        "g": "s",
-       "id": "dk2-57-2-5"
+       "id": "dk2-57-2-5",
+       "room": [
+        44.81,
+        91.75
+       ]
       },
       {
        "type": "blank",
@@ -2198,7 +2454,11 @@
        ],
        "text": "Çünkü soğuk havayı seviyorum.",
        "g": "s",
-       "id": "dk2-57-2-6"
+       "id": "dk2-57-2-6",
+       "room": [
+        44.02,
+        92.53
+       ]
       }
      ]
     }
@@ -2374,7 +2634,11 @@
        ],
        "text": "yağmurluk",
        "g": "ist",
-       "id": "dk2-60-3-3"
+       "id": "dk2-60-3-3",
+       "room": [
+        49.11,
+        61.59
+       ]
       },
       {
        "type": "blank",
@@ -2385,7 +2649,11 @@
        ],
        "text": "ve hırka",
        "g": "ist",
-       "id": "dk2-60-3-4"
+       "id": "dk2-60-3-4",
+       "room": [
+        49.11,
+        61.59
+       ]
       },
       {
        "type": "blank",
@@ -2407,7 +2675,11 @@
        ],
        "text": "ve kırmızı",
        "g": "ist",
-       "id": "dk2-60-3-6"
+       "id": "dk2-60-3-6",
+       "room": [
+        64.06,
+        76.54
+       ]
       },
       {
        "type": "blank",
@@ -2429,7 +2701,11 @@
        ],
        "text": "Sahilde",
        "g": "ist",
-       "id": "dk2-60-3-8"
+       "id": "dk2-60-3-8",
+       "room": [
+        79.07,
+        91.55
+       ]
       },
       {
        "type": "blank",
@@ -2440,7 +2716,11 @@
        ],
        "text": "yürürüz. Bisiklet",
        "g": "ist",
-       "id": "dk2-60-3-9"
+       "id": "dk2-60-3-9",
+       "room": [
+        79.07,
+        91.55
+       ]
       },
       {
        "type": "blank",
@@ -2451,7 +2731,11 @@
        ],
        "text": "süreriz.",
        "g": "ist",
-       "id": "dk2-60-3-10"
+       "id": "dk2-60-3-10",
+       "room": [
+        79.07,
+        91.55
+       ]
       },
       {
        "type": "blank",
@@ -2473,7 +2757,11 @@
        ],
        "text": "Bölgesi’nde",
        "g": "ant",
-       "id": "dk2-60-3-12"
+       "id": "dk2-60-3-12",
+       "room": [
+        20.07,
+        31.63
+       ]
       },
       {
        "type": "blank",
@@ -2495,7 +2783,11 @@
        ],
        "text": "gözlüğü",
        "g": "ant",
-       "id": "dk2-60-3-14"
+       "id": "dk2-60-3-14",
+       "room": [
+        49.11,
+        61.59
+       ]
       },
       {
        "type": "blank",
@@ -2506,7 +2798,11 @@
        ],
        "text": "ve şort",
        "g": "ant",
-       "id": "dk2-60-3-15"
+       "id": "dk2-60-3-15",
+       "room": [
+        49.11,
+        61.59
+       ]
       },
       {
        "type": "blank",
@@ -2528,7 +2824,11 @@
        ],
        "text": "yeşil",
        "g": "ant",
-       "id": "dk2-60-3-17"
+       "id": "dk2-60-3-17",
+       "room": [
+        64.06,
+        76.54
+       ]
       },
       {
        "type": "blank",
@@ -2550,7 +2850,11 @@
        ],
        "text": "yüzeriz ve",
        "g": "ant",
-       "id": "dk2-60-3-19"
+       "id": "dk2-60-3-19",
+       "room": [
+        79.07,
+        91.55
+       ]
       },
       {
        "type": "blank",
@@ -2561,7 +2865,11 @@
        ],
        "text": "güneşleniriz.",
        "g": "ant",
-       "id": "dk2-60-3-20"
+       "id": "dk2-60-3-20",
+       "room": [
+        79.07,
+        91.55
+       ]
       },
       {
        "type": "blank",
@@ -2583,7 +2891,11 @@
        ],
        "text": "Bölgesi’nde",
        "g": "riz",
-       "id": "dk2-60-3-22"
+       "id": "dk2-60-3-22",
+       "room": [
+        20.07,
+        31.63
+       ]
       },
       {
        "type": "blank",
@@ -2616,7 +2928,11 @@
        ],
        "text": "yağmurluk",
        "g": "riz",
-       "id": "dk2-60-3-25"
+       "id": "dk2-60-3-25",
+       "room": [
+        49.11,
+        61.59
+       ]
       },
       {
        "type": "blank",
@@ -2638,7 +2954,11 @@
        ],
        "text": "Kışa hazırlık",
        "g": "riz",
-       "id": "dk2-60-3-27"
+       "id": "dk2-60-3-27",
+       "room": [
+        79.07,
+        91.55
+       ]
       },
       {
        "type": "blank",
@@ -2649,7 +2969,11 @@
        ],
        "text": "yaparız.",
        "g": "riz",
-       "id": "dk2-60-3-28"
+       "id": "dk2-60-3-28",
+       "room": [
+        79.07,
+        91.55
+       ]
       },
       {
        "type": "blank",
@@ -2671,7 +2995,11 @@
        ],
        "text": "Anadolu",
        "g": "erz",
-       "id": "dk2-60-3-30"
+       "id": "dk2-60-3-30",
+       "room": [
+        20.07,
+        31.63
+       ]
       },
       {
        "type": "blank",
@@ -2682,7 +3010,11 @@
        ],
        "text": "Bölgesi’nde",
        "g": "erz",
-       "id": "dk2-60-3-31"
+       "id": "dk2-60-3-31",
+       "room": [
+        20.07,
+        31.63
+       ]
       },
       {
        "type": "blank",
@@ -2726,7 +3058,11 @@
        ],
        "text": "Kar topu oynarız.",
        "g": "erz",
-       "id": "dk2-60-3-35"
+       "id": "dk2-60-3-35",
+       "room": [
+        79.07,
+        91.55
+       ]
       },
       {
        "type": "blank",
@@ -2737,7 +3073,11 @@
        ],
        "text": "Kardan adam",
        "g": "erz",
-       "id": "dk2-60-3-36"
+       "id": "dk2-60-3-36",
+       "room": [
+        79.07,
+        91.55
+       ]
       },
       {
        "type": "blank",
@@ -2748,7 +3088,11 @@
        ],
        "text": "yaparız.",
        "g": "erz",
-       "id": "dk2-60-3-37"
+       "id": "dk2-60-3-37",
+       "room": [
+        79.07,
+        91.55
+       ]
       }
      ]
     },
@@ -2770,7 +3114,11 @@
         62.02
        ],
        "text": "İstanbul, Antalya’dan daha soğuktur.",
-       "id": "dk2-60-4-1"
+       "id": "dk2-60-4-1",
+       "room": [
+        45.65,
+        95.7
+       ]
       },
       {
        "type": "blank",
@@ -2780,7 +3128,11 @@
         65.95
        ],
        "text": "En sıcak şehir Antalya’dır.",
-       "id": "dk2-60-4-2"
+       "id": "dk2-60-4-2",
+       "room": [
+        45.65,
+        95.7
+       ]
       },
       {
        "type": "blank",
@@ -2790,7 +3142,11 @@
         69.88
        ],
        "text": "En soğuk şehir Erzurum’dur.",
-       "id": "dk2-60-4-3"
+       "id": "dk2-60-4-3",
+       "room": [
+        45.65,
+        95.7
+       ]
       }
      ]
     },
@@ -2813,7 +3169,11 @@
        ],
        "text": "Antalya’da yaşıyor.",
        "g": "k",
-       "id": "dk2-60-5-1"
+       "id": "dk2-60-5-1",
+       "room": [
+        27.51,
+        49.25
+       ]
       },
       {
        "type": "blank",
@@ -2835,7 +3195,11 @@
        ],
        "text": "ve şort koymayı unutmayın.",
        "g": "k2",
-       "id": "dk2-60-5-3"
+       "id": "dk2-60-5-3",
+       "room": [
+        55.05,
+        92.01
+       ]
       },
       {
        "type": "blank",
@@ -2847,7 +3211,11 @@
        "text": "Rize’de yaşıyor.",
        "g": "f",
        "page": 61,
-       "id": "dk2-60-5-4"
+       "id": "dk2-60-5-4",
+       "room": [
+        26.63,
+        48.34
+       ]
       },
       {
        "type": "blank",
@@ -2871,7 +3239,11 @@
        "text": "koymayı unutmayın.",
        "g": "f2",
        "page": 61,
-       "id": "dk2-60-5-6"
+       "id": "dk2-60-5-6",
+       "room": [
+        54.14,
+        91.16
+       ]
       },
       {
        "type": "blank",
@@ -2883,7 +3255,11 @@
        "text": "Erzurum’da yaşıyor.",
        "g": "u",
        "page": 61,
-       "id": "dk2-60-5-7"
+       "id": "dk2-60-5-7",
+       "room": [
+        26.63,
+        48.34
+       ]
       },
       {
        "type": "blank",
@@ -2907,7 +3283,11 @@
        "text": "kazak ve mont koymayı unutmayın.",
        "g": "u2",
        "page": 61,
-       "id": "dk2-60-5-9"
+       "id": "dk2-60-5-9",
+       "room": [
+        54.14,
+        91.16
+       ]
       }
      ],
      "tiles": [
@@ -3054,7 +3434,11 @@
        ],
        "text": "ve ceket",
        "g": "i",
-       "id": "dk2-62-3-2"
+       "id": "dk2-62-3-2",
+       "room": [
+        7.66,
+        27.32
+       ]
       },
       {
        "type": "blank",
@@ -3076,7 +3460,11 @@
        ],
        "text": "şort, terlik",
        "g": "y",
-       "id": "dk2-62-3-4"
+       "id": "dk2-62-3-4",
+       "room": [
+        29.92,
+        49.52
+       ]
       },
       {
        "type": "blank",
@@ -3087,7 +3475,11 @@
        ],
        "text": "ve şapka",
        "g": "y",
-       "id": "dk2-62-3-5"
+       "id": "dk2-62-3-5",
+       "room": [
+        29.92,
+        49.52
+       ]
       },
       {
        "type": "blank",
@@ -3109,7 +3501,11 @@
        ],
        "text": "ve kazak",
        "g": "s",
-       "id": "dk2-62-3-7"
+       "id": "dk2-62-3-7",
+       "room": [
+        52.25,
+        71.84
+       ]
       },
       {
        "type": "blank",
@@ -3131,7 +3527,11 @@
        ],
        "text": "bot, bere",
        "g": "k",
-       "id": "dk2-62-3-9"
+       "id": "dk2-62-3-9",
+       "room": [
+        74.57,
+        94.16
+       ]
       },
       {
        "type": "blank",
@@ -3142,7 +3542,11 @@
        ],
        "text": "ve eldiven",
        "g": "k",
-       "id": "dk2-62-3-10"
+       "id": "dk2-62-3-10",
+       "room": [
+        74.57,
+        94.16
+       ]
       }
      ]
     }
@@ -3264,7 +3668,11 @@
        ],
        "text": "atkı, kazak,",
        "g": "k",
-       "id": "dk2-63-d1-1"
+       "id": "dk2-63-d1-1",
+       "room": [
+        79.01,
+        91.84
+       ]
       },
       {
        "type": "blank",
@@ -3275,7 +3683,11 @@
        ],
        "text": "bere ve eldiven",
        "g": "k",
-       "id": "dk2-63-d1-2"
+       "id": "dk2-63-d1-2",
+       "room": [
+        73.33,
+        91.88
+       ]
       },
       {
        "type": "blank",
@@ -3286,7 +3698,11 @@
        ],
        "text": "kışın giyeriz.",
        "g": "k",
-       "id": "dk2-63-d1-3"
+       "id": "dk2-63-d1-3",
+       "room": [
+        73.33,
+        91.88
+       ]
       },
       {
        "type": "blank",
@@ -3297,7 +3713,11 @@
        ],
        "text": "tişört, şort,",
        "g": "y",
-       "id": "dk2-63-d1-4"
+       "id": "dk2-63-d1-4",
+       "room": [
+        80.32,
+        92.41
+       ]
       },
       {
        "type": "blank",
@@ -3308,7 +3728,11 @@
        ],
        "text": "güneş gözlüğü,",
        "g": "y",
-       "id": "dk2-63-d1-5"
+       "id": "dk2-63-d1-5",
+       "room": [
+        73.33,
+        92.47
+       ]
       },
       {
        "type": "blank",
@@ -3319,7 +3743,11 @@
        ],
        "text": "terlik ve gömlek",
        "g": "y",
-       "id": "dk2-63-d1-6"
+       "id": "dk2-63-d1-6",
+       "room": [
+        73.33,
+        92.47
+       ]
       },
       {
        "type": "blank",
@@ -3330,7 +3758,11 @@
        ],
        "text": "yazın giyeriz.",
        "g": "y",
-       "id": "dk2-63-d1-7"
+       "id": "dk2-63-d1-7",
+       "room": [
+        73.33,
+        92.47
+       ]
       }
      ]
     }
@@ -3376,7 +3808,11 @@
         49.23
        ],
        "text": "kuzeyinde",
-       "id": "dk2-64-2-1"
+       "id": "dk2-64-2-1",
+       "room": [
+        60.28,
+        71.06
+       ]
       },
       {
        "type": "blank",
@@ -3386,7 +3822,11 @@
         49.23
        ],
        "text": "güneyinde",
-       "id": "dk2-64-2-2"
+       "id": "dk2-64-2-2",
+       "room": [
+        80.9,
+        95.7
+       ]
       },
       {
        "type": "blank",
@@ -3396,7 +3836,11 @@
         56.03
        ],
        "text": "mevsim",
-       "id": "dk2-64-2-3"
+       "id": "dk2-64-2-3",
+       "room": [
+        77.12,
+        87.83
+       ]
       },
       {
        "type": "blank",
@@ -3406,7 +3850,11 @@
         62.83
        ],
        "text": "kışın",
-       "id": "dk2-64-2-4"
+       "id": "dk2-64-2-4",
+       "room": [
+        43.04,
+        53.95
+       ]
       },
       {
        "type": "blank",
@@ -3416,7 +3864,11 @@
         62.83
        ],
        "text": "yazın çok",
-       "id": "dk2-64-2-5"
+       "id": "dk2-64-2-5",
+       "room": [
+        76.53,
+        86.92
+       ]
       }
      ],
      "audio": [
@@ -3449,7 +3901,11 @@
         81.83
        ],
        "text": "Başkenti Ankara’dır.",
-       "id": "dk2-64-3-1"
+       "id": "dk2-64-3-1",
+       "room": [
+        6.95,
+        48.21
+       ]
       },
       {
        "type": "blank",
@@ -3469,7 +3925,11 @@
         87.66
        ],
        "text": "Nüfusu 83 milyondur.",
-       "id": "dk2-64-3-3"
+       "id": "dk2-64-3-3",
+       "room": [
+        7.01,
+        48.21
+       ]
       },
       {
        "type": "blank",
@@ -3489,7 +3949,11 @@
         93.48
        ],
        "text": "Türkiye’nin iklimi ılıktır.",
-       "id": "dk2-64-3-5"
+       "id": "dk2-64-3-5",
+       "room": [
+        7.01,
+        48.28
+       ]
       },
       {
        "type": "blank",
@@ -3526,7 +3990,11 @@
         14.18
        ],
        "text": "Kırgızistan",
-       "id": "dk2-65-4-1"
+       "id": "dk2-65-4-1",
+       "room": [
+        34.75,
+        95.7
+       ]
       },
       {
        "type": "blank",
@@ -3536,7 +4004,11 @@
         20.06
        ],
        "text": "Bişkek",
-       "id": "dk2-65-4-2"
+       "id": "dk2-65-4-2",
+       "room": [
+        34.75,
+        95.7
+       ]
       },
       {
        "type": "blank",
@@ -3546,7 +4018,11 @@
         23.02
        ],
        "text": "Kırgız somu",
-       "id": "dk2-65-4-3"
+       "id": "dk2-65-4-3",
+       "room": [
+        34.75,
+        95.7
+       ]
       },
       {
        "type": "blank",
@@ -3556,7 +4032,11 @@
         25.94
        ],
        "text": "Yaklaşık 7 milyon",
-       "id": "dk2-65-4-4"
+       "id": "dk2-65-4-4",
+       "room": [
+        34.75,
+        95.7
+       ]
       },
       {
        "type": "blank",
@@ -3566,7 +4046,11 @@
         28.9
        ],
        "text": "Dört mevsim yaşanır.",
-       "id": "dk2-65-4-5"
+       "id": "dk2-65-4-5",
+       "room": [
+        34.75,
+        95.7
+       ]
       },
       {
        "type": "blank",
@@ -3576,7 +4060,11 @@
         31.81
        ],
        "text": "Kışın soğuk ve karlı, yazın sıcak olur.",
-       "id": "dk2-65-4-6"
+       "id": "dk2-65-4-6",
+       "room": [
+        34.75,
+        95.7
+       ]
       }
      ]
     },
@@ -3671,7 +4159,11 @@
         78.16
        ],
        "text": "Kırgızistan’ın kuzeyinde Kazakistan vardır.",
-       "id": "dk2-66-3b-1"
+       "id": "dk2-66-3b-1",
+       "room": [
+        49.24,
+        95.7
+       ]
       },
       {
        "type": "blank",
@@ -3681,7 +4173,11 @@
         80.31
        ],
        "text": "Kırgızistan’ın güneyinde Tacikistan vardır.",
-       "id": "dk2-66-3b-2"
+       "id": "dk2-66-3b-2",
+       "room": [
+        49.38,
+        95.7
+       ]
       },
       {
        "type": "blank",
@@ -3691,7 +4187,11 @@
         82.45
        ],
        "text": "Kırgızistan’ın batısında Özbekistan vardır.",
-       "id": "dk2-66-3b-3"
+       "id": "dk2-66-3b-3",
+       "room": [
+        49.38,
+        95.7
+       ]
       },
       {
        "type": "blank",
@@ -3701,7 +4201,11 @@
         84.6
        ],
        "text": "Kırgızistan’ın doğusunda Çin vardır.",
-       "id": "dk2-66-3b-4"
+       "id": "dk2-66-3b-4",
+       "room": [
+        49.38,
+        95.7
+       ]
       }
      ]
     }
@@ -3803,7 +4307,11 @@
         13.77
        ],
        "text": "Salı günü hava karlıydı.",
-       "id": "dk2-68-2-1"
+       "id": "dk2-68-2-1",
+       "room": [
+        34.3,
+        91.75
+       ]
       },
       {
        "type": "blank",
@@ -3813,7 +4321,11 @@
         18.52
        ],
        "text": "Salı günü çocuklar kar topu oynadı.",
-       "id": "dk2-68-2-2"
+       "id": "dk2-68-2-2",
+       "room": [
+        38.93,
+        91.75
+       ]
       },
       {
        "type": "blank",
@@ -3823,7 +4335,11 @@
         23.22
        ],
        "text": "Üçüncü gün Emre hasta oldu. Yatakta yattı.",
-       "id": "dk2-68-2-3"
+       "id": "dk2-68-2-3",
+       "room": [
+        37.82,
+        91.75
+       ]
       },
       {
        "type": "blank",
@@ -3833,7 +4349,11 @@
         27.98
        ],
        "text": "Çarşamba günü hava daha sıcaktı.",
-       "id": "dk2-68-2-4"
+       "id": "dk2-68-2-4",
+       "room": [
+        40.37,
+        91.75
+       ]
       },
       {
        "type": "blank",
@@ -3843,7 +4363,11 @@
         32.73
        ],
        "text": "En soğuk gün pazartesiydi.",
-       "id": "dk2-68-2-5"
+       "id": "dk2-68-2-5",
+       "room": [
+        36.52,
+        91.75
+       ]
       }
      ]
     },
@@ -3877,7 +4401,11 @@
        ],
        "text": "oynadı. Çok üşüdü ve hasta oldu.",
        "g": "a",
-       "id": "dk2-68-3-2"
+       "id": "dk2-68-3-2",
+       "room": [
+        6.88,
+        48.54
+       ]
       },
       {
        "type": "blank",
@@ -3899,7 +4427,11 @@
        ],
        "text": "giyeriz. Çünkü hava çok soğuk olur.",
        "g": "b",
-       "id": "dk2-68-3-4"
+       "id": "dk2-68-3-4",
+       "room": [
+        51.53,
+        93.12
+       ]
       }
      ]
     },
@@ -3959,7 +4491,11 @@
         77.8
        ],
        "text": "Hava karlı.",
-       "id": "dk2-69-2b-1"
+       "id": "dk2-69-2b-1",
+       "room": [
+        9.62,
+        24.45
+       ]
       },
       {
        "type": "blank",
@@ -3969,7 +4505,11 @@
         77.8
        ],
        "text": "Hava yağmurlu.",
-       "id": "dk2-69-2b-2"
+       "id": "dk2-69-2b-2",
+       "room": [
+        31.62,
+        46.32
+       ]
       },
       {
        "type": "blank",
@@ -3979,7 +4519,11 @@
         77.8
        ],
        "text": "Hava güneşli.",
-       "id": "dk2-69-2b-3"
+       "id": "dk2-69-2b-3",
+       "room": [
+        53.49,
+        68.31
+       ]
       },
       {
        "type": "blank",
@@ -3989,7 +4533,11 @@
         77.8
        ],
        "text": "Hava bulutlu.",
-       "id": "dk2-69-2b-4"
+       "id": "dk2-69-2b-4",
+       "room": [
+        75.55,
+        90.25
+       ]
       }
      ]
     }
@@ -4016,7 +4564,11 @@
         25.02
        ],
        "text": "İlkbahar",
-       "id": "dk2-70-1-1"
+       "id": "dk2-70-1-1",
+       "room": [
+        9.56,
+        24.45
+       ]
       },
       {
        "type": "blank",
@@ -4026,7 +4578,11 @@
         25.01
        ],
        "text": "Yaz",
-       "id": "dk2-70-1-2"
+       "id": "dk2-70-1-2",
+       "room": [
+        31.49,
+        46.45
+       ]
       },
       {
        "type": "blank",
@@ -4036,7 +4592,11 @@
         25.02
        ],
        "text": "Sonbahar",
-       "id": "dk2-70-1-3"
+       "id": "dk2-70-1-3",
+       "room": [
+        53.49,
+        68.38
+       ]
       },
       {
        "type": "blank",
@@ -4046,7 +4606,11 @@
         25.01
        ],
        "text": "Kış",
-       "id": "dk2-70-1-4"
+       "id": "dk2-70-1-4",
+       "room": [
+        75.42,
+        90.44
+       ]
       },
       {
        "type": "check",
@@ -4101,7 +4665,11 @@
        ],
        "text": "Denizde yüzülür.",
        "g": "y",
-       "id": "dk2-70-2-2"
+       "id": "dk2-70-2-2",
+       "room": [
+        51.53,
+        93.05
+       ]
       },
       {
        "type": "blank",
@@ -4123,7 +4691,11 @@
        ],
        "text": "Sarı yapraklar dökülür.",
        "g": "s",
-       "id": "dk2-70-2-4"
+       "id": "dk2-70-2-4",
+       "room": [
+        6.88,
+        48.41
+       ]
       },
       {
        "type": "blank",
@@ -4145,7 +4717,11 @@
        ],
        "text": "Kar topu oynanır.",
        "g": "k",
-       "id": "dk2-70-2-6"
+       "id": "dk2-70-2-6",
+       "room": [
+        51.53,
+        93.05
+       ]
       }
      ]
     },
@@ -4167,7 +4743,11 @@
         62.12
        ],
        "text": "Yaz mevsimi",
-       "id": "dk2-70-3-1"
+       "id": "dk2-70-3-1",
+       "room": [
+        7.73,
+        25.56
+       ]
       },
       {
        "type": "blank",
@@ -4177,7 +4757,11 @@
         62.11
        ],
        "text": "İlkbahar mevsimi",
-       "id": "dk2-70-3-2"
+       "id": "dk2-70-3-2",
+       "room": [
+        29.99,
+        47.75
+       ]
       },
       {
        "type": "blank",
@@ -4187,7 +4771,11 @@
         62.12
        ],
        "text": "Sonbahar mevsimi",
-       "id": "dk2-70-3-3"
+       "id": "dk2-70-3-3",
+       "room": [
+        52.18,
+        70.01
+       ]
       },
       {
        "type": "blank",
@@ -4197,7 +4785,11 @@
         62.11
        ],
        "text": "Kış mevsimi",
-       "id": "dk2-70-3-4"
+       "id": "dk2-70-3-4",
+       "room": [
+        74.38,
+        92.2
+       ]
       }
      ]
     },
@@ -4231,7 +4823,11 @@
        ],
        "text": "gelmediğini bulmak için gidiyorlar.",
        "g": "a",
-       "id": "dk2-70-4-2"
+       "id": "dk2-70-4-2",
+       "room": [
+        6.69,
+        48.21
+       ]
       },
       {
        "type": "blank",
@@ -4264,7 +4860,11 @@
        ],
        "text": "dekoruna göre dizilmiş.",
        "g": "c",
-       "id": "dk2-70-4-5"
+       "id": "dk2-70-4-5",
+       "room": [
+        6.69,
+        48.21
+       ]
       },
       {
        "type": "blank",
@@ -4286,7 +4886,11 @@
        ],
        "text": "araştırıyorlar.",
        "g": "d",
-       "id": "dk2-70-4-7"
+       "id": "dk2-70-4-7",
+       "room": [
+        51.33,
+        92.86
+       ]
       }
      ]
     },
@@ -4335,7 +4939,11 @@
         90.88
        ],
        "text": "Afganistan",
-       "id": "dk2-71-1-1"
+       "id": "dk2-71-1-1",
+       "room": [
+        10.73,
+        25.62
+       ]
       },
       {
        "type": "blank",
@@ -4345,7 +4953,11 @@
         90.89
        ],
        "text": "Kosova",
-       "id": "dk2-71-1-2"
+       "id": "dk2-71-1-2",
+       "room": [
+        31.56,
+        46.77
+       ]
       },
       {
        "type": "blank",
@@ -4355,7 +4967,11 @@
         90.88
        ],
        "text": "Türkiye",
-       "id": "dk2-71-1-3"
+       "id": "dk2-71-1-3",
+       "room": [
+        53.1,
+        67.92
+       ]
       },
       {
        "type": "blank",
@@ -4365,7 +4981,11 @@
         90.88
        ],
        "text": "Pakistan",
-       "id": "dk2-71-1-4"
+       "id": "dk2-71-1-4",
+       "room": [
+        74.24,
+        89.14
+       ]
       }
      ]
     }

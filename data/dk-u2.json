@@ -1323,7 +1323,11 @@
         72.89
        ],
        "text": "Ali",
-       "id": "dk42-7-1"
+       "id": "dk42-7-1",
+       "room": [
+        40.74,
+        54.26
+       ]
       },
       {
        "type": "blank",
@@ -1333,7 +1337,11 @@
         92.47
        ],
        "text": "cetvel",
-       "id": "dk42-7-2"
+       "id": "dk42-7-2",
+       "room": [
+        15.23,
+        28.74
+       ]
       },
       {
        "type": "blank",
@@ -1343,7 +1351,11 @@
         92.48
        ],
        "text": "Zeynep",
-       "id": "dk42-7-3"
+       "id": "dk42-7-3",
+       "room": [
+        39.46,
+        53.04
+       ]
       },
       {
        "type": "blank",
@@ -1354,7 +1366,11 @@
        ],
        "text": "silgi,",
        "g": "k",
-       "id": "dk42-7-4"
+       "id": "dk42-7-4",
+       "room": [
+        80.49,
+        90.41
+       ]
       },
       {
        "type": "blank",
@@ -1365,7 +1381,11 @@
        ],
        "text": "kalemtıraş ve cetvel",
        "g": "k",
-       "id": "dk42-7-5"
+       "id": "dk42-7-5",
+       "room": [
+        64.97,
+        86.18
+       ]
       },
       {
        "type": "blank",
@@ -1376,7 +1396,11 @@
        ],
        "text": "defter",
        "g": "ç",
-       "id": "dk42-7-6"
+       "id": "dk42-7-6",
+       "room": [
+        79.01,
+        90.41
+       ]
       },
       {
        "type": "blank",
@@ -1387,7 +1411,11 @@
        ],
        "text": "ve kalemtıraş var",
        "g": "ç",
-       "id": "dk42-7-7"
+       "id": "dk42-7-7",
+       "room": [
+        64.97,
+        90.48
+       ]
       }
      ]
     }
@@ -1415,7 +1443,11 @@
        ],
        "text": "kitap, defter,",
        "g": "a",
-       "id": "dk43-8-1"
+       "id": "dk43-8-1",
+       "room": [
+        26.83,
+        51.95
+       ]
       },
       {
        "type": "blank",
@@ -1426,7 +1458,11 @@
        ],
        "text": "kalem, silgi, kalemtıraş",
        "g": "a",
-       "id": "dk43-8-2"
+       "id": "dk43-8-2",
+       "room": [
+        7.54,
+        52.03
+       ]
       },
       {
        "type": "blank",
@@ -1437,7 +1473,11 @@
        ],
        "text": "ve cetvel",
        "g": "a",
-       "id": "dk43-8-3"
+       "id": "dk43-8-3",
+       "room": [
+        7.54,
+        44.32
+       ]
       },
       {
        "type": "blank",
@@ -1448,7 +1488,11 @@
        ],
        "text": "kalemler, silgi,",
        "g": "b",
-       "id": "dk43-8-4"
+       "id": "dk43-8-4",
+       "room": [
+        69.97,
+        91.95
+       ]
       },
       {
        "type": "blank",
@@ -1459,7 +1503,11 @@
        ],
        "text": "kalemtıraş ve cetvel",
        "g": "b",
-       "id": "dk43-8-5"
+       "id": "dk43-8-5",
+       "room": [
+        48.26,
+        92.53
+       ]
       }
      ]
     },
@@ -1482,7 +1530,11 @@
        ],
        "text": "Fener burada!",
        "g": "ş",
-       "id": "dk43-gy-1"
+       "id": "dk43-gy-1",
+       "room": [
+        70.93,
+        91.63
+       ]
       },
       {
        "type": "blank",
@@ -1493,7 +1545,11 @@
        ],
        "text": "Peki yol nerede?",
        "g": "ş",
-       "id": "dk43-gy-2"
+       "id": "dk43-gy-2",
+       "room": [
+        70.93,
+        91.63
+       ]
       }
      ]
     },
@@ -1568,7 +1624,11 @@
         88.1
        ],
        "text": "makas.",
-       "id": "dk43-sv2-4"
+       "id": "dk43-sv2-4",
+       "room": [
+        43.18,
+        56.82
+       ]
       },
       {
        "type": "blank",
@@ -1578,7 +1638,11 @@
         85.98
        ],
        "text": "Bu yeşil",
-       "id": "dk43-sv2-5"
+       "id": "dk43-sv2-5",
+       "room": [
+        60.81,
+        74.39
+       ]
       },
       {
        "type": "blank",
@@ -1588,7 +1652,11 @@
         88.09
        ],
        "text": "çanta.",
-       "id": "dk43-sv2-6"
+       "id": "dk43-sv2-6",
+       "room": [
+        60.81,
+        74.45
+       ]
       },
       {
        "type": "blank",
@@ -1608,7 +1676,11 @@
         88.1
        ],
        "text": "paket.",
-       "id": "dk43-sv2-8"
+       "id": "dk43-sv2-8",
+       "room": [
+        78.37,
+        92.01
+       ]
       }
      ]
     }
@@ -1839,7 +1911,11 @@
        ],
        "text": "sıralar kahverengi",
        "g": "q4",
-       "id": "dk45-5-5"
+       "id": "dk45-5-5",
+       "room": [
+        53.43,
+        89.39
+       ]
       },
       {
        "type": "line",
@@ -1863,7 +1939,11 @@
        ],
        "text": "on iki",
        "g": "q3",
-       "id": "dk45-5-7"
+       "id": "dk45-5-7",
+       "room": [
+        49.84,
+        76.76
+       ]
       },
       {
        "type": "line",
@@ -1887,7 +1967,11 @@
        ],
        "text": "bir",
        "g": "q7",
-       "id": "dk45-5-9"
+       "id": "dk45-5-9",
+       "room": [
+        49.84,
+        75.09
+       ]
       },
       {
        "type": "line",
@@ -1911,7 +1995,11 @@
        ],
        "text": "Sınıfta on beş",
        "g": "q6",
-       "id": "dk45-5-11"
+       "id": "dk45-5-11",
+       "room": [
+        42.47,
+        80.09
+       ]
       },
       {
        "type": "line",
@@ -2034,7 +2122,11 @@
         14.48
        ],
        "text": "tahta, sıra, masa,",
-       "id": "dk46-6-1"
+       "id": "dk46-6-1",
+       "room": [
+        30.29,
+        92.53
+       ]
       },
       {
        "type": "blank",
@@ -2044,7 +2136,11 @@
         17.0
        ],
        "text": "sandalye, pano, çöp kovası, klima",
-       "id": "dk46-6-2"
+       "id": "dk46-6-2",
+       "room": [
+        7.41,
+        92.53
+       ]
       },
       {
        "type": "blank",
@@ -2054,7 +2150,11 @@
         19.51
        ],
        "text": "ve kitaplık",
-       "id": "dk46-6-3"
+       "id": "dk46-6-3",
+       "room": [
+        7.41,
+        79.39
+       ]
       }
      ]
     },
@@ -2099,7 +2199,11 @@
         69.87
        ],
        "text": "bir çanta var",
-       "id": "dk46-sv2-1"
+       "id": "dk46-sv2-1",
+       "room": [
+        77.54,
+        92.53
+       ]
       },
       {
        "type": "blank",
@@ -2109,7 +2213,11 @@
         74.05
        ],
        "text": "Sınıfta bir cetvel",
-       "id": "dk46-sv2-2"
+       "id": "dk46-sv2-2",
+       "room": [
+        69.65,
+        86.89
+       ]
       },
       {
        "type": "blank",
@@ -2119,7 +2227,11 @@
         78.28
        ],
        "text": "Sınıfta bir",
-       "id": "dk46-sv2-3"
+       "id": "dk46-sv2-3",
+       "room": [
+        69.72,
+        79.39
+       ]
       },
       {
        "type": "blank",
@@ -2129,7 +2241,11 @@
         78.27
        ],
        "text": "var",
-       "id": "dk46-sv2-4"
+       "id": "dk46-sv2-4",
+       "room": [
+        87.41,
+        92.53
+       ]
       },
       {
        "type": "blank",
@@ -2139,7 +2255,11 @@
         82.46
        ],
        "text": "bir kalemtıraş var",
-       "id": "dk46-sv2-5"
+       "id": "dk46-sv2-5",
+       "room": [
+        77.54,
+        92.53
+       ]
       },
       {
        "type": "blank",
@@ -2149,7 +2269,11 @@
         86.64
        ],
        "text": "Sınıfta altı defter",
-       "id": "dk46-sv2-6"
+       "id": "dk46-sv2-6",
+       "room": [
+        69.65,
+        86.89
+       ]
       }
      ]
     },
@@ -2171,7 +2295,11 @@
         93.69
        ],
        "text": "on kalemim var",
-       "id": "dk46-sv3-1"
+       "id": "dk46-sv3-1",
+       "room": [
+        21.45,
+        94.7
+       ]
       }
      ]
     }
@@ -2310,7 +2438,11 @@
         60.15
        ],
        "text": "bu kitaplık",
-       "id": "dk49-1a-1"
+       "id": "dk49-1a-1",
+       "room": [
+        73.11,
+        92.46
+       ]
       },
       {
        "type": "blank",
@@ -2332,7 +2464,11 @@
        ],
        "text": "sınıfta",
        "g": "n",
-       "id": "dk49-1a-3"
+       "id": "dk49-1a-3",
+       "room": [
+        22.34,
+        44.83
+       ]
       },
       {
        "type": "blank",
@@ -2354,7 +2490,11 @@
        ],
        "text": "Evet",
        "g": "ö",
-       "id": "dk49-1a-5"
+       "id": "dk49-1a-5",
+       "room": [
+        66.7,
+        72.96
+       ]
       },
       {
        "type": "blank",
@@ -2365,7 +2505,11 @@
        ],
        "text": "o öğrenci",
        "g": "ö",
-       "id": "dk49-1a-6"
+       "id": "dk49-1a-6",
+       "room": [
+        72.2,
+        92.46
+       ]
       },
       {
        "type": "blank",
@@ -2387,7 +2531,11 @@
        ],
        "text": "Sınıfta beş defter var",
        "g": "d",
-       "id": "dk49-1a-8"
+       "id": "dk49-1a-8",
+       "room": [
+        20.23,
+        44.83
+       ]
       },
       {
        "type": "blank",
@@ -2397,7 +2545,11 @@
         75.51
        ],
        "text": "kaç sıra",
-       "id": "dk49-1a-9"
+       "id": "dk49-1a-9",
+       "room": [
+        73.95,
+        83.55
+       ]
       }
      ],
      "parts": [
@@ -2440,7 +2592,11 @@
        ],
        "text": "Sınıfta kaç tahta var",
        "g": "t",
-       "id": "dk49-1b-1"
+       "id": "dk49-1b-1",
+       "room": [
+        7.45,
+        42.14
+       ]
       },
       {
        "type": "blank",
@@ -2451,7 +2607,11 @@
        ],
        "text": "Sınıfta bir tahta var",
        "g": "t",
-       "id": "dk49-1b-2"
+       "id": "dk49-1b-2",
+       "room": [
+        7.34,
+        44.83
+       ]
       },
       {
        "type": "blank",
@@ -2462,7 +2622,11 @@
        ],
        "text": "Sınıfta kaç öğretmen var",
        "g": "ö",
-       "id": "dk49-1b-3"
+       "id": "dk49-1b-3",
+       "room": [
+        54.97,
+        89.83
+       ]
       },
       {
        "type": "blank",
@@ -2473,7 +2637,11 @@
        ],
        "text": "Sınıfta bir öğretmen var",
        "g": "ö",
-       "id": "dk49-1b-4"
+       "id": "dk49-1b-4",
+       "room": [
+        54.97,
+        92.46
+       ]
       }
      ]
     }
@@ -3109,7 +3277,11 @@
        ],
        "text": "tuvalet",
        "g": "t",
-       "id": "dk51-6-1"
+       "id": "dk51-6-1",
+       "room": [
+        73.76,
+        92.59
+       ]
       },
       {
        "type": "blank",
@@ -3120,7 +3292,11 @@
        ],
        "text": "Tuvalet birinci katta",
        "g": "t",
-       "id": "dk51-6-2"
+       "id": "dk51-6-2",
+       "room": [
+        67.99,
+        92.59
+       ]
       },
       {
        "type": "blank",
@@ -3131,7 +3307,11 @@
        ],
        "text": "Burası sınıf",
        "g": "s",
-       "id": "dk51-6-3"
+       "id": "dk51-6-3",
+       "room": [
+        20.61,
+        45.22
+       ]
       },
       {
        "type": "blank",
@@ -3142,7 +3322,11 @@
        ],
        "text": "Sınıf ikinci",
        "g": "s",
-       "id": "dk51-6-4"
+       "id": "dk51-6-4",
+       "room": [
+        20.61,
+        38.04
+       ]
       },
       {
        "type": "blank",
@@ -3153,7 +3337,11 @@
        ],
        "text": "Burası laboratuvar",
        "g": "l",
-       "id": "dk51-6-5"
+       "id": "dk51-6-5",
+       "room": [
+        67.99,
+        92.59
+       ]
       },
       {
        "type": "blank",
@@ -3164,7 +3352,11 @@
        ],
        "text": "Laboratuvar birinci katta",
        "g": "l",
-       "id": "dk51-6-6"
+       "id": "dk51-6-6",
+       "room": [
+        67.99,
+        92.59
+       ]
       },
       {
        "type": "blank",
@@ -3175,7 +3367,11 @@
        ],
        "text": "Burası öğretmenler odası",
        "g": "ö",
-       "id": "dk51-6-7"
+       "id": "dk51-6-7",
+       "room": [
+        20.61,
+        45.22
+       ]
       },
       {
        "type": "blank",
@@ -3186,7 +3382,11 @@
        ],
        "text": "Öğretmenler odası ikinci katta",
        "g": "ö",
-       "id": "dk51-6-8"
+       "id": "dk51-6-8",
+       "room": [
+        20.61,
+        45.22
+       ]
       },
       {
        "type": "blank",
@@ -3197,7 +3397,11 @@
        ],
        "text": "Burası kantin",
        "g": "k",
-       "id": "dk51-6-9"
+       "id": "dk51-6-9",
+       "room": [
+        67.99,
+        92.59
+       ]
       },
       {
        "type": "blank",
@@ -3208,7 +3412,11 @@
        ],
        "text": "Kantin birinci katta",
        "g": "k",
-       "id": "dk51-6-10"
+       "id": "dk51-6-10",
+       "room": [
+        67.99,
+        92.59
+       ]
       }
      ]
     }
@@ -3268,7 +3476,11 @@
        ],
        "text": "Bahçede",
        "g": "o",
-       "id": "dk52-8b-2"
+       "id": "dk52-8b-2",
+       "room": [
+        75.61,
+        92.14
+       ]
       },
       {
        "type": "blank",
@@ -3279,7 +3491,11 @@
        ],
        "text": "futbol sahası ve kantin var. Birinci katta müdür odası,",
        "g": "o",
-       "id": "dk52-8b-3"
+       "id": "dk52-8b-3",
+       "room": [
+        7.41,
+        92.59
+       ]
       },
       {
        "type": "blank",
@@ -3290,7 +3506,11 @@
        ],
        "text": "spor salonu, tuvalet ve sınıflar var. İkinci katta sınıflar,",
        "g": "o",
-       "id": "dk52-8b-4"
+       "id": "dk52-8b-4",
+       "room": [
+        7.41,
+        92.59
+       ]
       },
       {
        "type": "blank",
@@ -3301,7 +3521,11 @@
        ],
        "text": "tuvalet, kütüphane, dil sınıfı ve öğretmenler odası var.",
        "g": "o",
-       "id": "dk52-8b-5"
+       "id": "dk52-8b-5",
+       "room": [
+        7.41,
+        92.59
+       ]
       },
       {
        "type": "blank",
@@ -3312,7 +3536,11 @@
        ],
        "text": "Üçüncü katta konferans salonu, müzik odası ve resim odası var.",
        "g": "o",
-       "id": "dk52-8b-6"
+       "id": "dk52-8b-6",
+       "room": [
+        7.41,
+        92.59
+       ]
       }
      ]
     }
@@ -4181,7 +4409,11 @@
         85.12
        ],
        "text": "doksan",
-       "id": "dk56-6-3"
+       "id": "dk56-6-3",
+       "room": [
+        67.22,
+        73.42
+       ]
       },
       {
        "type": "blank",
@@ -4201,7 +4433,11 @@
         87.64
        ],
        "text": "katta kütüphane ve",
-       "id": "dk56-6-5"
+       "id": "dk56-6-5",
+       "room": [
+        56.9,
+        92.53
+       ]
       },
       {
        "type": "blank",
@@ -4211,7 +4447,11 @@
         90.16
        ],
        "text": "laboratuvar var",
-       "id": "dk56-6-6"
+       "id": "dk56-6-6",
+       "room": [
+        7.41,
+        28.74
+       ]
       },
       {
        "type": "blank",
@@ -4271,7 +4511,11 @@
         78.63
        ],
        "text": "Lütfen, kitabı aç.",
-       "id": "dk57-2-1"
+       "id": "dk57-2-1",
+       "room": [
+        30.93,
+        47.08
+       ]
       },
       {
        "type": "blank",
@@ -4281,7 +4525,11 @@
         78.63
        ],
        "text": "Lütfen, kitabı kapat.",
-       "id": "dk57-2-2"
+       "id": "dk57-2-2",
+       "room": [
+        52.86,
+        69.0
+       ]
       },
       {
        "type": "blank",
@@ -4291,7 +4539,11 @@
         78.63
        ],
        "text": "Lütfen, çöpü at.",
-       "id": "dk57-2-3"
+       "id": "dk57-2-3",
+       "room": [
+        75.17,
+        91.31
+       ]
       },
       {
        "type": "blank",
@@ -4301,7 +4553,11 @@
         95.4
        ],
        "text": "Lütfen, kalk.",
-       "id": "dk57-2-4"
+       "id": "dk57-2-4",
+       "room": [
+        30.55,
+        46.69
+       ]
       },
       {
        "type": "blank",
@@ -4311,7 +4567,11 @@
         95.39
        ],
        "text": "Lütfen, otur.",
-       "id": "dk57-2-5"
+       "id": "dk57-2-5",
+       "room": [
+        52.86,
+        69.0
+       ]
       }
      ]
     }
@@ -4429,7 +4689,11 @@
         61.31
        ],
        "text": "20",
-       "id": "dk60-1a-1"
+       "id": "dk60-1a-1",
+       "room": [
+        40.61,
+        44.45
+       ]
       },
       {
        "type": "blank",
@@ -4439,7 +4703,11 @@
         64.27
        ],
        "text": "on",
-       "id": "dk60-1a-2"
+       "id": "dk60-1a-2",
+       "room": [
+        25.04,
+        31.69
+       ]
       },
       {
        "type": "blank",
@@ -4449,7 +4717,11 @@
         64.29
        ],
        "text": "otuz",
-       "id": "dk60-1a-3"
+       "id": "dk60-1a-3",
+       "room": [
+        53.37,
+        60.09
+       ]
       },
       {
        "type": "blank",
@@ -4459,7 +4731,11 @@
         61.31
        ],
        "text": "40",
-       "id": "dk60-1a-4"
+       "id": "dk60-1a-4",
+       "room": [
+        69.01,
+        72.85
+       ]
       },
       {
        "type": "blank",
@@ -4469,7 +4745,11 @@
         64.27
        ],
        "text": "elli",
-       "id": "dk60-1a-5"
+       "id": "dk60-1a-5",
+       "room": [
+        81.77,
+        88.42
+       ]
       },
       {
        "type": "blank",
@@ -4479,7 +4759,11 @@
         70.42
        ],
        "text": "60",
-       "id": "dk60-1a-6"
+       "id": "dk60-1a-6",
+       "room": [
+        19.52,
+        23.3
+       ]
       },
       {
        "type": "blank",
@@ -4489,7 +4773,11 @@
         73.39
        ],
        "text": "yetmiş",
-       "id": "dk60-1a-7"
+       "id": "dk60-1a-7",
+       "room": [
+        32.22,
+        38.87
+       ]
       },
       {
        "type": "blank",
@@ -4499,7 +4787,11 @@
         70.4
        ],
        "text": "80",
-       "id": "dk60-1a-8"
+       "id": "dk60-1a-8",
+       "room": [
+        47.73,
+        51.57
+       ]
       },
       {
        "type": "blank",
@@ -4509,7 +4801,11 @@
         73.39
        ],
        "text": "doksan",
-       "id": "dk60-1a-9"
+       "id": "dk60-1a-9",
+       "room": [
+        60.42,
+        67.14
+       ]
       },
       {
        "type": "blank",
@@ -4519,7 +4815,11 @@
         70.42
        ],
        "text": "100",
-       "id": "dk60-1a-10"
+       "id": "dk60-1a-10",
+       "room": [
+        75.93,
+        79.77
+       ]
       }
      ]
     },
@@ -4541,7 +4841,11 @@
         82.95
        ],
        "text": "20.",
-       "id": "dk60-1b-1"
+       "id": "dk60-1b-1",
+       "room": [
+        31.38,
+        35.22
+       ]
       },
       {
        "type": "blank",
@@ -4551,7 +4855,11 @@
         85.93
        ],
        "text": "otuzuncu",
-       "id": "dk60-1b-2"
+       "id": "dk60-1b-2",
+       "room": [
+        45.23,
+        54.13
+       ]
       },
       {
        "type": "blank",
@@ -4561,7 +4869,11 @@
         82.94
        ],
        "text": "40.",
-       "id": "dk60-1b-3"
+       "id": "dk60-1b-3",
+       "room": [
+        64.08,
+        67.98
+       ]
       },
       {
        "type": "blank",
@@ -4571,7 +4883,11 @@
         85.93
        ],
        "text": "ellinci",
-       "id": "dk60-1b-4"
+       "id": "dk60-1b-4",
+       "room": [
+        77.99,
+        86.89
+       ]
       }
      ]
     }
@@ -4665,7 +4981,11 @@
        ],
        "text": "Merhaba! Ben Ece. Benim okulum dört katlı. Bahçede basket sahası var.",
        "g": "e",
-       "id": "dk61-2b-1"
+       "id": "dk61-2b-1",
+       "room": [
+        8.43,
+        91.18
+       ]
       },
       {
        "type": "blank",
@@ -4676,7 +4996,11 @@
        ],
        "text": "Birinci katta spor salonu, yüzme havuzu ve kantin var.",
        "g": "e",
-       "id": "dk61-2b-2"
+       "id": "dk61-2b-2",
+       "room": [
+        8.24,
+        91.31
+       ]
       },
       {
        "type": "blank",
@@ -4687,7 +5011,11 @@
        ],
        "text": "İkinci katta müdür odası, sınıflar, tuvalet ve kütüphane var.",
        "g": "e",
-       "id": "dk61-2b-3"
+       "id": "dk61-2b-3",
+       "room": [
+        8.24,
+        91.31
+       ]
       },
       {
        "type": "blank",
@@ -4698,7 +5026,11 @@
        ],
        "text": "Üçüncü katta öğretmenler odası, sınıflar, tuvalet ve müzik odası var.",
        "g": "e",
-       "id": "dk61-2b-4"
+       "id": "dk61-2b-4",
+       "room": [
+        8.24,
+        91.31
+       ]
       },
       {
        "type": "blank",
@@ -4709,7 +5041,11 @@
        ],
        "text": "Dördüncü katta kantin, tuvalet ve konferans salonu var.",
        "g": "e",
-       "id": "dk61-2b-5"
+       "id": "dk61-2b-5",
+       "room": [
+        8.24,
+        91.31
+       ]
       }
      ]
     }
@@ -4736,7 +5072,11 @@
         35.53
        ],
        "text": "Pırıl’ın okulu",
-       "id": "dk62-1-1"
+       "id": "dk62-1-1",
+       "room": [
+        16.19,
+        40.92
+       ]
       },
       {
        "type": "blank",
@@ -4746,7 +5086,11 @@
         35.53
        ],
        "text": "Pırıl’ın sınıfı",
-       "id": "dk62-1-2"
+       "id": "dk62-1-2",
+       "room": [
+        64.84,
+        89.51
+       ]
       },
       {
        "type": "blank",
@@ -4756,7 +5100,11 @@
         59.55
        ],
        "text": "kalem",
-       "id": "dk62-1-3"
+       "id": "dk62-1-3",
+       "room": [
+        10.93,
+        19.32
+       ]
       },
       {
        "type": "blank",
@@ -4766,7 +5114,11 @@
         59.54
        ],
        "text": "defter",
-       "id": "dk62-1-4"
+       "id": "dk62-1-4",
+       "room": [
+        25.17,
+        33.55
+       ]
       },
       {
        "type": "blank",
@@ -4776,7 +5128,11 @@
         59.55
        ],
        "text": "çanta",
-       "id": "dk62-1-5"
+       "id": "dk62-1-5",
+       "room": [
+        39.4,
+        47.85
+       ]
       },
       {
        "type": "blank",
@@ -4786,7 +5142,11 @@
         59.5
        ],
        "text": "öğretmen",
-       "id": "dk62-1-6"
+       "id": "dk62-1-6",
+       "room": [
+        60.36,
+        69.07
+       ]
       },
       {
        "type": "blank",
@@ -4796,7 +5156,11 @@
         59.49
        ],
        "text": "tahta",
-       "id": "dk62-1-7"
+       "id": "dk62-1-7",
+       "room": [
+        78.88,
+        88.49
+       ]
       },
       {
        "type": "blank",
@@ -4806,7 +5170,11 @@
         83.61
        ],
        "text": "defter",
-       "id": "dk62-1-8"
+       "id": "dk62-1-8",
+       "room": [
+        10.74,
+        19.19
+       ]
       },
       {
        "type": "blank",
@@ -4816,7 +5184,11 @@
         83.62
        ],
        "text": "çanta",
-       "id": "dk62-1-9"
+       "id": "dk62-1-9",
+       "room": [
+        24.84,
+        33.42
+       ]
       },
       {
        "type": "blank",
@@ -4826,7 +5198,11 @@
         83.62
        ],
        "text": "kalemlik",
-       "id": "dk62-1-10"
+       "id": "dk62-1-10",
+       "room": [
+        38.63,
+        47.72
+       ]
       },
       {
        "type": "blank",
@@ -4836,7 +5212,11 @@
         83.62
        ],
        "text": "Deha",
-       "id": "dk62-1-11"
+       "id": "dk62-1-11",
+       "room": [
+        59.08,
+        71.05
+       ]
       },
       {
        "type": "blank",
@@ -4846,7 +5226,11 @@
         83.61
        ],
        "text": "Cesur",
-       "id": "dk62-1-12"
+       "id": "dk62-1-12",
+       "room": [
+        76.19,
+        87.53
+       ]
       }
      ],
      "audio": [

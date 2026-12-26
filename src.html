@@ -36,6 +36,7 @@ button:focus-visible{outline:3px solid var(--brand);outline-offset:2px}
 .act{position:absolute;pointer-events:none}
 .ans{position:absolute;display:block;white-space:nowrap;font-family:var(--f-hand);font-weight:700;color:var(--ink-red);line-height:1;
   opacity:0;transition:opacity .3s ease;pointer-events:none}
+.ans .tx{display:inline-block;transform-origin:0 50%}
 .ans .bl{display:inline-block;width:0;height:0;vertical-align:baseline}
 .ans.on{opacity:1}
 .zoom .ans.on{pointer-events:auto;cursor:pointer}
@@ -585,7 +586,7 @@ function buildPage(book, n, inZoom){
         if(it.type === 'blank'){
           const [x0,x1,ly] = it.line, hh = it.h || 1.75;
           const s = ansSpan(it.text, g, inZoom);
-          s.dataset.h = hh; s.dataset.ly = ly; s.dataset.a = A.id; s.dataset.x0 = x0; s.dataset.x1 = x1;
+          s.dataset.h = hh; s.dataset.ly = ly; s.dataset.a = A.id; s.dataset.x0 = x0; s.dataset.x1 = x1; if(it.room){ s.dataset.r0 = it.room[0]; s.dataset.r1 = it.room[1]; }
           Object.assign(s.style,{left:(x0 + .5)+'%', width:(x1 - x0 - .3)+'%', top:(ly - hh)+'%'});
           el.appendChild(s);
           textAt = textAt || [x0 + .9, ly];
@@ -665,8 +666,9 @@ function addDot(el, g, x, y, keep){
   el.appendChild(d);
 }
 /* boxes: sized to the box, centred.
-   blanks: baseline on the dotted line; height limited by the blank line above it;
-   one common size per activity (the median), shrunk further only where a blank is too narrow */
+   blanks: baseline on the dotted line, one size per activity (limited by the closest pair of lines).
+   Where the dots are too short for that size the answer first runs into the empty paper beside them (data "room", tools/room.py),
+   then gets narrower letters (84%, at most 70%), and only then smaller ones */
 function fit(root){
   const blanks = [];
   root.querySelectorAll('.ans').forEach(s => {
@@ -679,37 +681,42 @@ function fit(root){
       while(s.scrollWidth > w + 1 && k++ < 40){ fs *= .94; s.style.fontSize = fs + 'px'; }
       return;
     }
-    blanks.push({s, pg, ph, a:s.dataset.a, x0:+s.dataset.x0, x1:+s.dataset.x1, ly:+s.dataset.ly, hh:+s.dataset.h});
+    blanks.push({s, pg, ph, a:s.dataset.a, x0:+s.dataset.x0, x1:+s.dataset.x1, ly:+s.dataset.ly, hh:+s.dataset.h,
+      r0:+(s.dataset.r0 || s.dataset.x0), r1:+(s.dataset.r1 || s.dataset.x1), tx:s.querySelector('.tx')});
   });
   for(const b of blanks){
     let cap = b.hh;
     for(const o of blanks){
       if(o === b || o.pg !== b.pg || o.ly >= b.ly - .2) continue;
       if(o.x1 < b.x0 || o.x0 > b.x1) continue;
-      cap = Math.min(cap, (b.ly - o.ly) * .8);
+      cap = Math.min(cap, (b.ly - o.ly) * .86);
     }
     b.fsH = Math.max(6, cap / 100 * b.ph * 1.2);
-    b.s.style.fontSize = '100px';
-    b.fsW = 100 * b.s.clientWidth / Math.max(1, b.s.scrollWidth) * .97;
-    b.ideal = Math.min(b.fsH, b.fsW);
+    b.s.style.fontSize = '100px'; b.tx.style.transform = '';
+    b.pw = parseFloat(b.pg.style.width) || b.pg.clientWidth;
+    b.w1 = b.tx.offsetWidth / 100 / b.pw * 100 * 1.02;             /* width at 1px type, in % of the page */
+    const room = b.r1 - b.r0 - .1; b.fsW = room / b.w1 / .84;
+    if(b.fsW < b.fsH * .8) b.fsW = Math.min(b.fsH * .8, room / b.w1 / .7);
   }
   const byAct = {};
   blanks.forEach(b => (byAct[b.a + '|' + b.pg.dataset.key] = byAct[b.a + '|' + b.pg.dataset.key] || []).push(b));
   Object.values(byAct).forEach(list => {
-    const med = Math.min(...list.map(b => b.fsH));
-    list.forEach(b => b.fs = Math.min(med, b.fsH, b.fsW));
-    /* answers under one another in a column are written in one size, unless one of them is much longer */
+    const h = Math.min(...list.map(b => b.fsH));
+    list.forEach(b => b.fs = Math.min(h, b.fsW));
+    /* answers under one another in a column are written in one size when they are close anyway */
     const col = {}; list.forEach(b => (col[Math.round(b.x0) + '|' + Math.round(b.x1)] = col[Math.round(b.x0) + '|' + Math.round(b.x1)] || []).push(b));
-    Object.values(col).forEach(c => { const lo = Math.min(...c.map(b => b.fs)), hi = Math.max(...c.map(b => b.fs)); if(lo >= hi * .5) c.forEach(b => b.fs = lo); });
+    Object.values(col).forEach(c => { const lo = Math.min(...c.map(b => b.fs)), hi = Math.max(...c.map(b => b.fs)); if(lo >= hi * .75) c.forEach(b => b.fs = lo); });
     list.forEach(b => {
-      const fs = b.fs;
-      b.s.style.fontSize = fs + 'px';
+      const fs = b.fs, full = fs * b.w1, own = b.x1 - b.x0 - .3;
+      const w = Math.min(full, Math.max(own, Math.min(full, b.r1 - b.r0 - .1))), k = Math.min(1, w / full);
+      const left = w <= own - .3 ? b.x0 + .5 : Math.max(b.r0 + .05, Math.min(b.x0 + .2, b.r1 - .05 - w));
+      Object.assign(b.s.style, {fontSize:fs + 'px', left:left + '%', width:Math.max(w, own - .2) + '%'});
+      b.tx.style.transform = k < .995 ? `scaleX(${k.toFixed(3)})` : '';
       const base = b.s.querySelector('.bl').offsetTop;
       b.s.style.top = ((b.ly / 100 * b.ph - b.ph * .0025 - base) / b.ph * 100) + '%';
     });
   });
 }
-
 /* ---------- answers ---------- */
 function toggleGroup(g){ S.revealed.has(g) ? S.revealed.delete(g) : S.revealed.add(g); syncAll(); }
 function toggleAll(A){ const ids = groupsOf(A).map(G => G.id), on = ids.every(i => S.revealed.has(i)); ids.forEach(i => on ? S.revealed.delete(i) : S.revealed.add(i)); syncAll(); }
@@ -898,13 +905,15 @@ function openZoom(o){
   const au = (o.A.audio || []).find(a => a.src);
   if(au) openAudio(au, o.A.audio); else if(audio.dataset.src){ audio.pause(); $('#audio').hidden = true; }
   syncAll(); placeBars();
-  const g = buildBoard(o), s = srcRect(o);
+  let g = buildBoard(o); const s = srcRect(o);
+  /* the whole activity would show tiny answers: start with its first piece enlarged (🔍 shows the whole) */
+  if(o.A.parts && [...board.querySelectorAll('.ans')].some(a => parseFloat(a.style.fontSize) < 15)){ S.part = 0; drawParts(); placeBars(); g = buildBoard(o); }
   board.style.transition = 'none';
   if(s){ board.style.transform = `translate(${s.x - g.ox}px,${s.y - g.oy}px) scale(${s.w / g.W})`; }
   board.getBoundingClientRect();
   board.style.transition = ''; board.style.transform = 'none';
   requestAnimationFrame(() => z.classList.add('in'));
-  syncAll(); updNav(); roleButtons();
+  syncAll(); updNav(); roleButtons(); layoutBars();
 }
 function closeZoom(){
   const o = S.zoom; if(!o) return;
