@@ -76,7 +76,7 @@ page(D, 'dk2', 46, [
 
 # Gizemli Yolculuk: the şifre is the riddle on s.45; "Bilmecede hangi mevsim var?" → kış; şeftali + Uludağ → Bursa
 page(D, 'dk2', 47, [
-    act('dk2-47-8', '8. etkinlik', [5, 6.0, 91, 14.5]),
+    act('dk2-47-8', '8. etkinlik', [5, 4.4, 91, 16.1]),
     act('dk2-47-gy', 'Gizemli Yolculuk', [5, 22.0, 91, 70.5], [
         B2(47, 78.16, 'Aralık, ocak, şubat.', g='ş'), B2(47, 80.30, 'Bu mevsimin ayları.', g='ş'),
         B2(47, 82.45, 'Lapa lapa kar yağar.', g='ş'), B2(47, 84.60, 'Örter bütün dağları.', g='ş'),
@@ -173,7 +173,7 @@ page(D, 'dk2', 58, [
         B2(58, 82.14, 'Erzurum’da hava soğuk ve karlı.', x=70), B2(58, 90.73, 'Rize’de hava 20 derece.', x=20),
         B2(58, 90.73, 'En sıcak şehir Antalya.', x=70)]),
 ])
-page(D, 'dk2', 59, [act('dk2-59-2', 'Okuma 2', [5, 2.0, 91, 93.0], audio=AUD('dk2', 59, 'S.118'))])
+page(D, 'dk2', 59, [act('dk2-59-2', 'Okuma 2', [5, 2.0, 91, 93.6], audio=AUD('dk2', 59, 'S.118'))])
 
 COLS60 = dict(b=25, m=40, k=55, r=70, y=85)
 def cell(rows, col, text, g, per=11):
@@ -202,7 +202,7 @@ page(D, 'dk2', 60, [
 ])
 page(D, 'dk2', 61, [
     dict(act('dk2-61-5', '5. etkinlik', [5, 2.0, 91, 19.0], skip=True), alias={'page': 60, 'act': 'dk2-60-5'}),
-    act('dk2-61-6a', '6. etkinlik (a)', [5, 28.0, 91, 44.5]),
+    act('dk2-61-6a', '6. etkinlik (a)', [5, 26.4, 91, 46.1]),
     act('dk2-61-6b', '6. etkinlik (b)', [5, 74.0, 91, 20.0]),
 ])
 page(D, 'dk2', 62, [
@@ -240,8 +240,8 @@ page(D, 'dk2', 65, [
         LB(35.7, 90.8, 14.18, 'Kırgızistan'), B2(65, 20.06, 'Bişkek'), B2(65, 23.02, 'Kırgız somu'),
         B2(65, 25.94, 'Yaklaşık 7 milyon'), LB(35.7, 90.8, 28.90, 'Dört mevsim yaşanır.'),
         B2(65, 31.81, 'Kışın soğuk ve karlı, yazın sıcak olur.')]),
-    act('dk2-65-sv1a', 'Söz Varlığı 1 (a)', [5, 41.5, 91, 24.5]),
-    act('dk2-65-sv1b', 'Söz Varlığı 1 (b)', [5, 66.0, 91, 28.5], audio=AUD('dk2', 65, 'M.021')),
+    act('dk2-65-sv1a', 'Söz Varlığı 1 (a)', [5, 41.5, 91, 25.9]),
+    act('dk2-65-sv1b', 'Söz Varlığı 1 (b)', [5, 67.4, 91, 27.1], audio=AUD('dk2', 65, 'M.021')),
 ])
 page(D, 'dk2', 66, [
     act('dk2-66-2', 'Söz Varlığı 2', [5, 2.0, 91, 26.0], audio=AUD('dk2', 66, 'S.121')),
@@ -376,7 +376,7 @@ page(T, 'dbt', 119, [
     act('dbt119-3', '3. etkinlik', [8, 60.0, 84, 20.0], [BT(119, 74.35, 'mavi.'), BT(119, 77.94, 'ilkbahar')], audio=AUD('dbt', 119, 'S.108')),
 ])
 page(T, 'dbt', 120, [
-    act('dbt120-4', '4. etkinlik', [10, 7.0, 80, 56.5], audio=AUD('dbt', 120, 'S.109')),
+    act('dbt120-4', '4. etkinlik', [10, 7.0, 80, 57.9], audio=AUD('dbt', 120, 'S.109')),
     act('dbt120-5a', '5. etkinlik (a)', [10, 68.0, 40, 22.5], [BT(120, 86.22, 'Eldiven.')], audio=AUD('dbt', 120, 'S.110')),
     act('dbt120-5b', '5. etkinlik (b)', [52, 68.0, 38, 22.5], [
         LB(54.7, 88.2, 79.6, 'Pantolonun kardeşi kısa,', g='b'), LB(54.7, 88.2, 81.6, 'Yazın giyilir, oh ne tasa!', g='b'),

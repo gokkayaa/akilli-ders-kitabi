@@ -67,7 +67,7 @@ page(D, 'dk', 42, [
         B1(42, 93.03, 'defter', g='ç'), B1(42, 95.15, 've kalemtıraş var', g='ç')]),
 ])
 page(D, 'dk', 43, [
-    act('dk43-8', '8. etkinlik', [5, 5.5, 90, 16.0], [
+    act('dk43-8', '8. etkinlik', [5, 3.9, 90, 17.6], [
         B1(43, 14.68, 'kitap, defter,', x=30, g='a'), B1(43, 17.20, 'kalem, silgi, kalemtıraş', x=20, g='a'), LB(11.9, 44.1, 19.72, 've cetvel', g='a'),
         B1(43, 14.68, 'kalemler, silgi,', x=75, g='b'), B1(43, 17.20, 'kalemtıraş ve cetvel', x=60, g='b')]),
     act('dk43-gy', 'Gizemli Yolculuk', [5, 21.5, 90, 30.0], [B1(43, 41.12, 'Fener burada!', g='ş'), B1(43, 43.23, 'Peki yol nerede?', g='ş')]),
@@ -109,7 +109,7 @@ page(D, 'dk', 46, [
     act('dk46-sv3', 'Söz Varlığı 3', [5, 88.5, 90, 7.5], [B1(46, 93.69, 'on kalemim var')]),
 ])
 page(D, 'dk', 47, [
-    act('dk47-s', 'Şarkı Zamanı', [5, 13.5, 90, 76.0], audio=AUD('dk', 47, 'M.006', 'M.007')),
+    act('dk47-s', 'Şarkı Zamanı', [5, 10.1, 90, 79.4], audio=AUD('dk', 47, 'M.006', 'M.007')),
 ], [link([29.3, 6.0, 30.8, 2.0], 'dbt', 26, 'Dil Bilgisi ve Telaffuz Kitabı s.26', {'act': 'dbt28-6'}, 'dbt26-1'),
     link([29.3, 90.9, 30.8, 2.0], 'dbt', 29, 'Dil Bilgisi ve Telaffuz Kitabı s.29', {'act': 'dbt30-5'}, 'dbt29-1')])
 
@@ -202,7 +202,7 @@ page(D, 'dk', 57, [
         B1(57, 95.40, 'Lütfen, kalk.', x=38), B1(57, 95.39, 'Lütfen, otur.', x=60)]),
 ])
 page(D, 'dk', 58, [
-    act('dk58-s', 'Şarkı Zamanı', [5, 13.0, 90, 70.0], audio=AUD('dk', 58, 'M.008')),
+    act('dk58-s', 'Şarkı Zamanı', [5, 8.6, 90, 74.4], audio=AUD('dk', 58, 'M.008')),
 ], [link([28.4, 6.0, 30.6, 2.0], 'dbt', 34, 'Dil Bilgisi ve Telaffuz Kitabı s.34', {'act': 'dbt36-8'}, 'dbt34-1'),
     link([28.4, 84.0, 30.6, 2.0], 'dbt', 37, 'Dil Bilgisi ve Telaffuz Kitabı s.37', {'act': 'dbt38-5b'}, 'dbt37-1')])
 page(D, 'dk', 59, [act('dk59-1', 'Konuşma 1', [5, 9.0, 90, 75.0])])
@@ -224,7 +224,7 @@ page(D, 'dk', 61, [
     act('dk61-2b', 'Yazma 2 (b)', [5, 29.5, 90, 61.5], [LB(10.1, 89.5, y, t, g='e') for y, t in zip([73.30, 75.41, 77.53, 79.64, 81.76], ECE)]),
 ])
 page(D, 'dk', 62, [
-    act('dk62-1', 'C. Pırıl’ın Sınıfı 1', [5, 12.0, 90, 73.0], [
+    act('dk62-1', 'C. Pırıl’ın Sınıfı 1', [5, 10.7, 90, 74.3], [
         B1(62, 35.53, 'Pırıl’ın okulu', x=25), B1(62, 35.53, 'Pırıl’ın sınıfı', x=75),
         B1(62, 59.55, 'kalem', x=14), B1(62, 59.54, 'defter', x=28), B1(62, 59.55, 'çanta', x=42), B1(62, 59.50, 'öğretmen', x=63), B1(62, 59.49, 'tahta', x=82),
         B1(62, 83.61, 'defter', x=14), B1(62, 83.62, 'çanta', x=28), B1(62, 83.62, 'kalemlik', x=42), B1(62, 83.62, 'Deha', x=63), B1(62, 83.61, 'Cesur', x=80)],

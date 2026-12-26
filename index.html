@@ -86,8 +86,19 @@ canvas.ink{position:absolute;inset:0;width:100%;height:100%;z-index:6;pointer-ev
 .tile.num{overflow:visible}
 .tile.num>.clip{position:absolute;inset:0;overflow:hidden;border-radius:6px}
 .tno{position:absolute;z-index:8;left:-14px;top:-14px;width:38px;height:38px;border-radius:50%;background:var(--brand);color:#fff;font-weight:800;font-size:24px;display:grid;place-items:center;box-shadow:0 0 0 3px #fff,0 3px 8px rgba(0,0,0,.35)}
-#bbar{position:fixed;left:16px;right:16px;bottom:calc(8px + env(safe-area-inset-bottom,0px));z-index:41;display:flex;justify-content:center;align-items:flex-end;gap:10px;flex-wrap:wrap-reverse;pointer-events:none}
-#bbar>*{pointer-events:auto}
+#bbar{position:fixed;left:16px;right:16px;bottom:calc(8px + env(safe-area-inset-bottom,0px));z-index:41;display:flex;justify-content:center;align-items:center;gap:10px;flex-wrap:wrap-reverse;pointer-events:none}
+#bbar>*{pointer-events:auto;flex:none;white-space:nowrap}
+/* one thin row: when it would not fit, the bar drops its label, then the button texts, before it ever wraps */
+#bbar.c1 #zLabel,#bbar.c2 .lb,#bbar.c3 #pClose,#bbar.c3 #zCount{display:none}
+#bbar.c1 #zbar{padding-left:10px}
+#bbar.c1 #audio .seek{width:130px}
+#bbar.c3 #audio .seek{width:84px}
+#bbar.c3 .tool{width:40px}
+.zoomed #rail.h .nav0{display:none}
+.voicing #zbar,.voicing #audio{display:none}
+#tChip{display:flex;align-items:center;gap:6px;background:var(--rail);color:#fff;border-radius:16px;padding:2px 14px;font-weight:800;font-size:34px;line-height:1.35;font-variant-numeric:tabular-nums;box-shadow:0 6px 16px rgba(0,0,0,.45)}
+#tChip.low{color:#ff5a5f}
+#tChip.done{background:var(--ink-red);animation:shake .5s 3}
 #zbar{display:flex;gap:10px;align-items:center;color:#fff;font-weight:700;font-size:17px;background:var(--rail);border-radius:99px;padding:4px 6px 4px 16px;box-shadow:0 6px 16px rgba(0,0,0,.4)}
 #zbar .cnt{font-variant-numeric:tabular-nums;color:#aeb6bd;font-size:15px}
 #zbar button{display:flex;align-items:center;gap:6px;background:var(--rail-hi);border-radius:99px;padding:4px 12px}
@@ -169,7 +180,7 @@ canvas.ink{position:absolute;inset:0;width:100%;height:100%;z-index:6;pointer-ev
 #audio .tool.b5{font-weight:800;font-size:13px}
 
 /* ---------- timer ---------- */
-#timer{position:fixed;left:12px;top:calc(12px + env(safe-area-inset-top,0px));z-index:45;background:var(--rail);color:#fff;border-radius:16px;padding:8px 12px 10px;box-shadow:0 10px 30px rgba(0,0,0,.5);
+#timer{position:fixed;z-index:45;background:var(--rail);color:#fff;border-radius:16px;padding:8px 12px 10px;box-shadow:0 10px 30px rgba(0,0,0,.5);
   display:flex;flex-direction:column;align-items:center;gap:6px;min-width:180px}
 #timer .big{font-size:52px;font-weight:800;line-height:1;font-variant-numeric:tabular-nums}
 #timer.low .big{color:#ff5a5f}
@@ -329,10 +340,10 @@ canvas.ink{position:absolute;inset:0;width:100%;height:100%;z-index:6;pointer-ev
 <button id="back" hidden></button>
 
 <nav id="rail" class="v" aria-label="Araçlar">
-  <button class="tool txt" id="clsBtn" title="Sınıf">7A</button>
-  <button class="tool txt" id="bookBtn" title="Kitap değiştir">DK</button>
-  <button class="tool" id="tocBtn" title="İçindekiler"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="3.5" width="7" height="7" rx="1.5"/><rect x="13.5" y="3.5" width="7" height="7" rx="1.5"/><rect x="3.5" y="13.5" width="7" height="7" rx="1.5"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.5"/></svg></button>
-  <button class="tool izo" id="whereBtn" title="Neredeyiz?"><img src="assets/izo.png" alt="İzo"></button>
+  <button class="tool nav0 txt" id="clsBtn" title="Sınıf">7A</button>
+  <button class="tool nav0 txt" id="bookBtn" title="Kitap değiştir">DK</button>
+  <button class="tool nav0" id="tocBtn" title="İçindekiler"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="3.5" width="7" height="7" rx="1.5"/><rect x="13.5" y="3.5" width="7" height="7" rx="1.5"/><rect x="3.5" y="13.5" width="7" height="7" rx="1.5"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.5"/></svg></button>
+  <button class="tool nav0 izo" id="whereBtn" title="Neredeyiz?"><img src="assets/izo.png" alt="İzo"></button>
   <button class="tool" id="wheelBtn" title="İzo Çarkı"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="13" r="8.5"/><path d="M12 13V4.5M12 13l7.4 4.2M12 13l-7.4 4.2"/><path d="M9.5 2h5l-2.5 3z" fill="currentColor"/></svg></button>
   <div class="sep"></div>
   <button class="tool" data-tool="pen" aria-pressed="false" title="Kalem"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M4 20l1.2-4.6L16.5 4.1a2 2 0 012.8 0l.6.6a2 2 0 010 2.8L8.6 18.8z"/><path d="M14.5 6l3.5 3.5"/></svg><span class="cdot" id="penDot" style="background:#d0202a"></span></button>
@@ -343,10 +354,10 @@ canvas.ink{position:absolute;inset:0;width:100%;height:100%;z-index:6;pointer-ev
   <button class="tool" id="timerBtn" title="Süre"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 3h12M6 21h12"/><path d="M7 3c0 5 10 5 10 9s-10 4-10 9"/><path d="M17 3c0 5-10 5-10 9s10 4 10 9"/></svg></button>
   <button class="tool" id="fsBtn" title="Tam ekran"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg></button>
 </nav>
-<div id="bbar"><div id="rbar" hidden><span id="rCap"></span><button id="rAgain">↺ Yeniden</button><button class="sv" id="rSave">💾 Kaydet</button><button id="rStop">✕</button></div><div id="zbar" hidden><span id="zLabel"></span><span class="cnt" id="zCount"></span>
+<div id="bbar"><button id="tChip" title="Süre" hidden></button><div id="rbar" hidden><span id="rCap"></span><button id="rAgain">↺ Yeniden</button><button class="sv" id="rSave">💾 Kaydet</button><button id="rStop">✕</button></div><div id="zbar" hidden><span id="zLabel"></span><span class="cnt" id="zCount"></span>
   <button id="zEye" aria-pressed="false"></button>
-  <button id="zRole" hidden>🎭 Rol yap</button><button id="zGame" hidden>⚽ Oyun</button><button id="zVoice" hidden></button>
-  <button id="zClose"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg>Sayfaya dön</button></div><div id="audio" hidden>
+  <button id="zRole" hidden>🎭<span class="lb"> Rol yap</span></button><button id="zGame" hidden>⚽<span class="lb"> Oyun</span></button><button id="zVoice" hidden></button>
+  <button id="zClose"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg><span class="lb">Sayfaya dön</span></button></div><div id="audio" hidden>
     <span class="codes" id="pCodes"></span>
     <button class="tool pb" id="pPlay" aria-label="Çal / durdur"></button>
     <button class="tool b5" id="pBack" title="5 saniye geri">−5</button>
@@ -709,7 +720,7 @@ function syncAll(){
   if(S.zoom){
     const ids = groupsOf(S.zoom.A).map(G => G.id), n = ids.filter(i => S.revealed.has(i)).length, on = ids.length && n === ids.length;
     $('#zEye').hidden = !ids.length; $('#zEye').setAttribute('aria-pressed', on);
-    $('#zEye').innerHTML = (on ? ICON.eyeOff : ICON.eye) + (on ? 'Hepsini gizle' : 'Hepsini göster');
+    $('#zEye').innerHTML = (on ? ICON.eyeOff : ICON.eye) + `<span class="lb">${on ? 'Hepsini gizle' : 'Hepsini göster'}</span>`;
     $('#zCount').textContent = ids.length ? `${n}/${ids.length}` : '';
   }
 }
@@ -787,9 +798,24 @@ function onSpreadTap(ev, el, n){
 }
 
 /* ---------- zoom: the activity grows out of the page ---------- */
+/* the bars sit in one row beside the rail; the activity is laid out above whatever height they take */
+function placeBars(){
+  const rail = $('#rail'), v = rail.classList.contains('v'), b = $('#bbar');
+  b.style.right = v ? '16px' : (innerWidth - rail.getBoundingClientRect().left + 10) + 'px';
+  b.style.justifyContent = v && S.zoom ? 'center' : 'flex-start';
+  b.classList.remove('c1','c2','c3');
+  const wide = () => { const k = [...b.children].filter(e => e.offsetWidth); return k.reduce((s, e) => s + e.offsetWidth, (k.length - 1) * 10) > b.clientWidth; };
+  for(const c of ['c1','c2','c3']) if(wide()) b.classList.add(c);
+}
+function barsH(){
+  const top = [$('#bbar'), ...($('#rail').classList.contains('h') ? [$('#rail')] : [])].filter(e => e.offsetHeight).map(e => e.getBoundingClientRect().top);
+  return Math.max(64, Math.ceil(innerHeight - Math.min(innerHeight, ...top)) + 6);
+}
+let boardBt = 0;
+function layoutBars(){ placeBars(); if(S.zoom && $('#board').firstChild && barsH() !== boardBt) reZoom(); }
 function geom(){
   const railV = $('#rail').classList.contains('v');
-  const L = 58, R = railV ? 74 + 58 : 58, T = 10, Bt = 60;
+  const L = 58, R = railV ? 74 + 58 : 58, T = 10, Bt = boardBt = barsH();
   return {x:L, y:T, w:innerWidth - L - R, h:innerHeight - T - Bt};
 }
 const tileOf = (t, n) => Array.isArray(t) ? {r:t, page:n} : {r:t.r, page:t.page || n};
@@ -843,14 +869,16 @@ function openZoom(o){
   const z = $('#zoom'), board = $('#board');
   z.hidden = false; $('#zbar').hidden = false;
   $('#zLabel').textContent = `${bookName(o.book)} s.${o.n} · ${o.A.label}`;
+  document.body.classList.add('zoomed');
+  const au = (o.A.audio || []).find(a => a.src);
+  if(au) openAudio(au, o.A.audio); else if(audio.dataset.src){ audio.pause(); $('#audio').hidden = true; }
+  syncAll(); placeBars();
   const g = buildBoard(o), s = srcRect(o);
   board.style.transition = 'none';
   if(s){ board.style.transform = `translate(${s.x - g.ox}px,${s.y - g.oy}px) scale(${s.w / g.W})`; }
   board.getBoundingClientRect();
   board.style.transition = ''; board.style.transform = 'none';
   requestAnimationFrame(() => z.classList.add('in'));
-  const au = (o.A.audio || []).find(a => a.src);
-  if(au) openAudio(au, o.A.audio); else if(audio.dataset.src){ audio.pause(); $('#audio').hidden = true; }
   syncAll(); updNav(); roleButtons();
 }
 function closeZoom(){
@@ -861,11 +889,11 @@ function closeZoom(){
   const z = $('#zoom'), board = $('#board'), s = srcRect(o), W = board.offsetWidth;
   const ox = parseFloat(board.style.left), oy = parseFloat(board.style.top);
   if(s) board.style.transform = `translate(${s.x - ox}px,${s.y - oy}px) scale(${s.w / W})`;
-  z.classList.remove('in'); $('#zbar').hidden = true;
+  z.classList.remove('in'); $('#zbar').hidden = true; document.body.classList.remove('zoomed'); placeBars();
   setTimeout(() => { if(!S.zoom){ z.hidden = true; board.innerHTML = ''; board.style.transform = 'none'; redrawAllInk(); } }, 420);
   updNav();
 }
-function reZoom(){ if(!S.zoom) return; buildBoard(S.zoom); $('#board').style.transform = 'none'; }
+function reZoom(){ if(!S.zoom) return; buildBoard(S.zoom); syncAll(); $('#board').style.transform = 'none'; }
 
 /* ---------- spread layout ---------- */
 function render(){
@@ -889,8 +917,7 @@ function render(){
     sp.appendChild(el); sizeInk(el);
   });
   fit(sp);
-  $('#bbar').style.right = vert ? '16px' : (innerWidth - $('#rail').getBoundingClientRect().left + 10) + 'px';
-  $('#bbar').style.justifyContent = vert ? 'center' : 'flex-start';
+  placeBars();
   $('#prev').style.left = '6px'; $('#next').style.right = vert ? (RAIL + 14) + 'px' : '6px';
   $('#bookBtn').textContent = isDers(S.book) ? 'DK' : 'T';
   $('#bookBtn').title = isDers(S.book) ? 'Telaffuz kitabına geç' : 'Ders kitabına geç';
@@ -898,7 +925,7 @@ function render(){
   updNav();
 }
 function go(book, page, keepBack){
-  if(S.zoom){ S.zoom = null; $('#zoom').hidden = true; $('#zoom').classList.remove('in'); $('#zbar').hidden = true; $('#board').innerHTML = ''; }
+  if(S.zoom){ S.zoom = null; $('#zoom').hidden = true; $('#zoom').classList.remove('in'); $('#zbar').hidden = true; $('#board').innerHTML = ''; document.body.classList.remove('zoomed'); }
   if(audio.dataset.src){ audio.pause(); $('#audio').hidden = true; }
   S.book = book; S.page = page; S.cursor = -1; store.set('last-' + book + (isDers(book) ? '' : '-' + S.ders), page); savePos();
   if(!keepBack) restoreReturn();
@@ -977,7 +1004,7 @@ function openAudio(a, list){
   const all = (list || [a]).filter(x => x.src), box = $('#pCodes'); box.innerHTML = '';
   (all.length ? all : [a]).forEach(x => { const b = document.createElement('button'); b.textContent = x.code;
     b.className = x.src === a.src ? 'on' : ''; b.addEventListener('click', () => openAudio(x, all)); box.appendChild(b); });
-  $('#audio').hidden = false;
+  $('#audio').hidden = false; layoutBars();
   audio.play().catch(() => {});
 }
 let seeking = false;
@@ -996,11 +1023,19 @@ function syncPlayer(){
 $('#pPlay').addEventListener('click', () => audio.paused ? audio.play() : audio.pause());
 $('#pAgain').addEventListener('click', () => { audio.currentTime = 0; audio.play(); });
 $('#pSlow').addEventListener('click', e => { const on = e.currentTarget.getAttribute('aria-pressed') !== 'true'; e.currentTarget.setAttribute('aria-pressed', on); audio.playbackRate = on ? .8 : 1; });
-$('#pClose').addEventListener('click', () => { audio.pause(); $('#audio').hidden = true; syncPlayer(); });
+$('#pClose').addEventListener('click', () => { audio.pause(); $('#audio').hidden = true; syncPlayer(); layoutBars(); });
 
 /* ---------- timer ---------- */
-const T = {total:120, left:120, run:false, h:null};
-function tShow(){ $('#tBig').textContent = fmt(T.left); $('#timer').classList.toggle('low', T.run && T.left <= 10); $('#tGo').textContent = T.run ? 'Durdur' : (T.left === 0 ? 'Yeniden' : 'Başlat'); }
+/* the panel is only for setting the time; while it runs, the time is a chip in the bottom row, clear of the book */
+const T = {total:120, left:120, run:false, on:false, h:null};
+function placeTimer(){ const t = $('#timer'); if(t.hidden) return;
+  const r = $('#timerBtn').getBoundingClientRect(), v = $('#rail').classList.contains('v');
+  if(v) Object.assign(t.style, {left:'', right:(innerWidth - r.left + 12) + 'px', top:'', bottom:Math.max(8, innerHeight - r.bottom - 40) + 'px'});
+  else Object.assign(t.style, {left:'', right:'8px', top:'', bottom:(innerHeight - r.top + 14) + 'px'}); }
+function timerPanel(on){ $('#timer').hidden = !on; placeTimer(); }
+function tShow(){ $('#tBig').textContent = fmt(T.left); $('#timer').classList.toggle('low', T.run && T.left <= 10); $('#tGo').textContent = T.run ? 'Durdur' : (T.left === 0 ? 'Yeniden' : 'Başlat');
+  const c = $('#tChip'), was = c.hidden; c.hidden = !T.on; c.textContent = '⏳ ' + fmt(T.left); c.classList.toggle('low', T.run && T.left <= 10); c.classList.toggle('done', T.on && T.left === 0); if(was !== c.hidden) layoutBars(); }
+$('#tChip').addEventListener('click', () => timerPanel($('#timer').hidden));
 function tSet(s){ T.total = T.left = Math.max(10, s); T.run = false; clearInterval(T.h); $('#timer').classList.remove('done'); tShow(); }
 let _ac = null;
 function AC(){ if(!_ac) _ac = new (window.AudioContext || window.webkitAudioContext)(); if(_ac.state !== 'running') _ac.resume().catch(() => {}); return _ac; }
@@ -1008,15 +1043,15 @@ function chime(){ try{ const C = AC();
   [0,.25,.5].forEach((d,i) => { const o = C.createOscillator(), g = C.createGain(); o.frequency.value = [880,988,1175][i];
     g.gain.setValueAtTime(.0001, C.currentTime+d); g.gain.exponentialRampToValueAtTime(.3, C.currentTime+d+.02); g.gain.exponentialRampToValueAtTime(.0001, C.currentTime+d+.5);
     o.connect(g).connect(C.destination); o.start(C.currentTime+d); o.stop(C.currentTime+d+.55); }); }catch(e){} }
-$('#timerBtn').addEventListener('click', () => { $('#timer').hidden = !$('#timer').hidden; tShow(); });
-$('#tClose').addEventListener('click', () => { $('#timer').hidden = true; T.run = false; clearInterval(T.h); tShow(); });
+$('#timerBtn').addEventListener('click', () => { timerPanel($('#timer').hidden); tShow(); });
+$('#tClose').addEventListener('click', () => { $('#timer').hidden = true; T.run = T.on = false; clearInterval(T.h); tShow(); });
 $('#tPre').addEventListener('click', e => { const s = e.target.closest('button'); if(s) tSet(+s.dataset.s); });
 $('#tMinus').addEventListener('click', () => { T.left = Math.max(10, T.left - 30); tShow(); });
 $('#tPlus').addEventListener('click', () => { T.left += 30; tShow(); });
 $('#tGo').addEventListener('click', () => {
   if(T.run){ T.run = false; clearInterval(T.h); return tShow(); }
   if(T.left === 0) T.left = T.total;
-  $('#timer').classList.remove('done'); T.run = true;
+  $('#timer').classList.remove('done'); T.run = T.on = true; $('#timer').hidden = true;
   T.h = setInterval(() => { T.left--; if(T.left <= 0){ T.left = 0; T.run = false; clearInterval(T.h); $('#timer').classList.add('done'); chime(); } tShow(); }, 1000);
   tShow();
 });
@@ -1226,7 +1261,8 @@ const recKey = A => S.cls + '|' + A.id;
 async function roleButtons(){
   const o = S.zoom, A = o && mainAct(o);
   $('#zRole').hidden = !(A && A.role); $('#zVoice').hidden = true; $('#zGame').hidden = !(A && A.game);
-  if(A && A.role){ const v = await idbGet(recKey(A)); if(v && S.zoom === o){ $('#zVoice').hidden = false; $('#zVoice').textContent = `▶ ${S.cls}'nın sesi`; } }
+  if(A && A.role){ const v = await idbGet(recKey(A)); if(v && S.zoom === o){ $('#zVoice').hidden = false; $('#zVoice').innerHTML = `▶<span class="lb"> ${S.cls}'nın sesi</span>`; } }
+  if(S.zoom === o) layoutBars();
 }
 const avatar = (c, chars, big) => { const i = chars.indexOf(c); return RIMG[c] ? `<img class="rav" src="${RIMG[c]}" alt="" style="object-fit:cover">` : `<span class="rav" style="background:${RCOL[i % RCOL.length]}">${c[0]}</span>`; };
 function openRole(){
@@ -1334,11 +1370,11 @@ async function decodeTake(blob){
   const buf = await new Promise((ok, no) => { const p = C.decodeAudioData(ab, ok, no); if(p && p.then) p.then(ok, no); });
   decoded.set(blob, buf); return buf;
 }
-function stopVoices(){ VOICE.pause(); vRun = null; try{ vSrc && vSrc.stop(); }catch(e){} vSrc = null; document.querySelectorAll('.rl.on').forEach(e => e.classList.remove('on')); $('#rbar').hidden = true; }
+function stopVoices(){ VOICE.pause(); vRun = null; try{ vSrc && vSrc.stop(); }catch(e){} vSrc = null; document.querySelectorAll('.rl.on').forEach(e => e.classList.remove('on')); $('#rbar').hidden = true; if(document.body.classList.contains('voicing')){ document.body.classList.remove('voicing'); layoutBars(); } }
 async function playVoices(A, take, saved){
   stopVoices(); audio.pause(); const L = A.role.lines, run = vRun = {};
   $('#rbar').hidden = false; $('#rSave').hidden = saved; $('#rSave').textContent = '💾 Kaydet';
-  $('#rCap').textContent = 'Hazırlanıyor…';
+  $('#rCap').textContent = 'Hazırlanıyor…'; document.body.classList.add('voicing'); layoutBars();
   $('#rAgain').onclick = () => playVoices(A, take, saved);
   $('#rSave').onclick = async () => { try{ await idbPut(recKey(A), {blob: take.blob, marks: take.marks, cast: take.cast, at: Date.now()}); $('#rSave').textContent = '✓ Kaydedildi'; roleButtons(); }catch(e){ toast('Kaydedilemedi'); } };
   let buf = null; try{ buf = await decodeTake(take.blob); }catch(e){}
@@ -1419,7 +1455,9 @@ $('#zoom').addEventListener('click', e => { if(e.target.id === 'zoom' && !S.tool
 $('#back').addEventListener('click', () => { if(S.back.length) doReturn(); });
 $('#bookBtn').addEventListener('click', () => {
   const b = isDers(S.book) ? 'dbt' : S.ders, p = pos[S.cls] || {};
-  const last = isDers(b) ? p[b] : (p.dbt && pagesOf('dbt').includes(p.dbt) ? p.dbt : null);
+  /* into the telaffuz book: the unit being taught, at the page the class left it, else at its first page */
+  const no = (unitOf(S.book, S.page) || {}).no, un = isDers(b) ? null : (S.books.dbt.units || []).find(u => u.no === no);
+  const last = isDers(b) ? p[b] : un ? (p.dbt >= un.from && p.dbt <= un.to ? p.dbt : pagesOf('dbt').find(n => n >= un.from && n <= un.to)) : p.dbt;
   S.back.push({book:S.book, page:S.page, cursor:S.cursor, until:null, to:{book:b, page:0}});
   go(b, last && pagesOf(b).includes(last) ? last : pagesOf(b)[0], true); updNav();
 });
@@ -1464,7 +1502,7 @@ addEventListener('keydown', e => {
   else if(['ArrowLeft','PageUp','Backspace'].includes(e.key)){ e.preventDefault(); prev(); }
   else if(e.key === 'Escape' && S.zoom) closeZoom();
 });
-let rz; addEventListener('resize', () => { clearTimeout(rz); rz = setTimeout(() => { const z = S.zoom; render(); if(z){ S.zoom = z; reZoom(); } if(S.tool === 'pen') placePens(); }, 120); });
+let rz; addEventListener('resize', () => { clearTimeout(rz); rz = setTimeout(() => { const z = S.zoom; render(); if(z){ S.zoom = z; placeBars(); reZoom(); } placeTimer(); if(S.tool === 'pen') placePens(); }, 120); });
 if(document.fonts && document.fonts.ready) document.fonts.ready.then(() => fit(document));
 
 /* each book may come in several files (one per unit); a missing file is simply skipped */

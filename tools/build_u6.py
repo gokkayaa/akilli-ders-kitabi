@@ -27,7 +27,7 @@ page(D, 'dk2', 8, [
 # s.9 story continues on s.10 (panels 5–6)
 page(D, 'dk2', 9, [
     act('dk2-9-4', '4. etkinlik', [5, 2.0, 90, 93.5], audio=AUD('dk2', 9, 'S.094'),
-        tiles=[[5, 9.5, 90, 85.5], {'r': [5, 1.5, 90, 37.0], 'page': 10}], cols=2, nums=False, head=[5, 2.0, 90, 5.5]),
+        tiles=[[5, 7.8, 90, 87.2], {'r': [5, 1.5, 90, 37.0], 'page': 10}], cols=2, nums=False, head=[5, 2.0, 90, 5.5]),
 ])
 page(D, 'dk2', 10, [
     dict(act('dk2-10-4', '4. etkinlik', [5, 1.5, 90, 37.0], skip=True), alias={'page': 9, 'act': 'dk2-9-4'}),
@@ -68,7 +68,7 @@ I15 = [(10.20, '22 lira'), (11.83, '24 lira'), (13.52, '15 lira'), (15.15, '6 li
 ROWS15 = [(44.79, 46.1, 'Elli lira', [89.0]), (51.85, 53.2, 'Elli lira', [89.0]), (58.85, 60.2, 'Elli lira', [89.0]), (65.90, 67.3, 'Yirmi lira', [78.8]),
           (72.95, 74.3, 'Otuz lira', [68.5, 78.8]), (79.95, 81.4, 'Beş lira', [58.3]), (87.00, 88.4, 'On lira', [68.5])]
 page(D, 'dk2', 14, [
-    act('dk2-14-1', '1. etkinlik', [5, 9.0, 90, 26.0], audio=AUD('dk2', 14, 'S.095')),
+    act('dk2-14-1', '1. etkinlik', [5, 9.0, 90, 27.2], audio=AUD('dk2', 14, 'S.095')),
     act('dk2-14-2', '2. etkinlik', [5, 36.0, 90, 27.5], audio=AUD('dk2', 14, 'S.096')),
     act('dk2-14-3', '3. etkinlik (a)', [5, 64.0, 90, 28.5], ON(15, *[LB(77.9, 82.0, y, t) for y, t in I15], LB(66.6, 71.3, 21.80, '79,50')), tiles=[[5, 64.0, 90, 28.5], {'r': [5, 1.5, 90, 28.5], 'page': 15}], cols=1, nums=False),
 ])
@@ -192,13 +192,13 @@ N28 = [('su', 'böreği'), ('mene-', 'men'), ('peynir', ''), ('zeytin', ''), ('d
 X28 = [25.2, 32.1, 39.1, 46.1, 53.0, 60.0, 67.0, 73.9, 80.9, 87.9]
 CX28 = [20.7, 27.6, 34.6, 41.6, 48.5, 55.5, 62.5, 69.4, 76.4, 83.5, 90.4]
 page(D, 'dk2', 28, [
-    act('dk2-28-4ab', '4. etkinlik (a, b)', [5, 2.0, 90, 30.5],
+    act('dk2-28-4ab', '4. etkinlik (a, b)', [5, 2.0, 90, 30.3],
         [it for k, ((a, b), x) in enumerate(zip(N28, X28)) for it in ([LB(x, x + 5.0, 13.62, a, g=f'n{k}')] + ([LB(x, x + 5.0, 15.77, b, g=f'n{k}')] if b else []))]
         + [LB(7.0, 16.1, 23.79, 'Klasik', g='k'), LB(7.0, 16.1, 25.94, 'kahvaltı', g='k'), LB(7.0, 16.1, 28.95, 'Hızlı', g='h'), LB(7.0, 16.1, 31.10, 'kahvaltı', g='h')]
         + [CK(CX28[i], 19.2, 2.2, g='c1') for i in (0, 2, 3, 9)]
         + [CK(CX28[i], 24.4, 2.2, g='c2') for i in (1, 3, 4, 5, 7, 8, 9)]
         + [CK(CX28[i], 29.6, 2.2, g='c3') for i in (3, 4, 5, 6, 9, 10)]),
-    act('dk2-28-4c', '4. etkinlik (c)', [5, 33.0, 90, 62.5], [
+    act('dk2-28-4c', '4. etkinlik (c)', [5, 32.3, 90, 63.2], [
         B2(28, 84.24, 'menemen,', x=31, g='g'), B2(28, 86.39, 'peynir ve çay', x=20, g='g'), B2(28, 90.68, 'Zeytin ve tost', x=20, g='gy'),
         B2(28, 82.10, 'Klasik kahvaltı ikinci menü.', x=50, g='k'), B2(28, 84.24, 'Bu menüde zeytin, peynir,', x=50, g='k'), B2(28, 86.39, 'yumurta, çay ve tost', x=50, g='k'),
         B2(28, 90.68, 'Domates ve salatalık', x=50, g='ky'),
@@ -317,19 +317,19 @@ page(D, 'dk2', 39, [
     act('dk2-39-4', '4. etkinlik', [5, 87.0, 62, 8.5]),
 ])
 page(D, 'dk2', 40, [
-    act('dk2-40-g', 'Maarif Türkçe Grubu', [5, 2.0, 90, 94.0], tiles=[[5, 2.0, 90, 94.0], {'r': [5, 2.0, 90, 75.0], 'page': 41}], cols=2, nums=False),
+    act('dk2-40-g', 'Maarif Türkçe Grubu', [5, 2.0, 90, 94.0], tiles=[[5, 2.0, 90, 94.0], {'r': [5, 2.0, 90, 73.6], 'page': 41}], cols=2, nums=False),
 ])
 page(D, 'dk2', 41, [
-    dict(act('dk2-41-g', 'Maarif Türkçe Grubu', [5, 2.0, 90, 75.0], skip=True), alias={'page': 40, 'act': 'dk2-40-g'}),
-    act('dk2-41-1', '1. etkinlik', [5, 77.0, 90, 18.0]),
+    dict(act('dk2-41-g', 'Maarif Türkçe Grubu', [5, 2.0, 90, 73.6], skip=True), alias={'page': 40, 'act': 'dk2-40-g'}),
+    act('dk2-41-1', '1. etkinlik', [5, 75.6, 90, 19.4]),
 ])
 page(D, 'dk2', 42, [act('dk2-42-p', 'Proje Zamanı', [3, 2.0, 94, 94.0])])
 
 # =================================================================== DİL BİLGİSİ VE TELAFFUZ (6. Ünite)
 page(T, 'dbt', 92)
 page(T, 'dbt', 93, [
-    act('dbt93-1', '1. etkinlik', [8, 22.5, 84, 57.0], audio=AUD('dbt', 93, 'S.083')),
-    act('dbt93-2', '2. etkinlik', [8, 79.5, 84, 15.0]),
+    act('dbt93-1', '1. etkinlik', [8, 22.5, 84, 55.7], audio=AUD('dbt', 93, 'S.083')),
+    act('dbt93-2', '2. etkinlik', [8, 78.2, 84, 16.3]),
 ])
 page(T, 'dbt', 94, [
     act('dbt94-3', '3. etkinlik', [8, 7.0, 86, 35.0], [
