@@ -1,0 +1,263 @@
+{
+ "id": "dk-u0",
+ "title": "Ders Kitabı 1",
+ "aspect": 0.7855,
+ "units": [
+  {
+   "no": 0,
+   "title": "Hoş Geldiniz",
+   "from": 7,
+   "to": 14
+  }
+ ],
+ "pages": {
+  "7": {
+   "img": "img/dk/007.jpg",
+   "activities": [
+    {
+     "id": "dk7-t",
+     "label": "Kahramanlarımız",
+     "rect": [
+      4,
+      23.4,
+      92,
+      73.4
+     ],
+     "items": []
+    }
+   ]
+  },
+  "8": {
+   "img": "img/dk/008.jpg",
+   "activities": []
+  },
+  "9": {
+   "img": "img/dk/009.jpg",
+   "activities": [
+    {
+     "id": "dk9-1",
+     "label": "Alfabe",
+     "rect": [
+      5,
+      3.2,
+      90,
+      24.2
+     ],
+     "items": [],
+     "audio": [
+      {
+       "code": "S.001",
+       "rect": [
+        28.63,
+        8.76,
+        7.4,
+        2.01
+       ]
+      }
+     ]
+    },
+    {
+     "id": "dk9-2",
+     "label": "Sayılar",
+     "rect": [
+      5,
+      20.8,
+      90,
+      74.0
+     ],
+     "items": [],
+     "audio": [
+      {
+       "code": "S.002",
+       "rect": [
+        28.91,
+        27.65,
+        7.43,
+        2.01
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "10": {
+   "img": "img/dk/010.jpg",
+   "activities": [
+    {
+     "id": "dk10-3",
+     "label": "Renkler",
+     "rect": [
+      5,
+      2.6,
+      90,
+      40.6
+     ],
+     "items": [],
+     "audio": [
+      {
+       "code": "S.003",
+       "rect": [
+        29.24,
+        8.65,
+        7.43,
+        2.01
+       ]
+      }
+     ]
+    },
+    {
+     "id": "dk10-4",
+     "label": "Günler",
+     "rect": [
+      2,
+      43.4,
+      97,
+      51.0
+     ],
+     "items": [],
+     "audio": [
+      {
+       "code": "S.004",
+       "rect": [
+        28.8,
+        48.83,
+        7.43,
+        2.01
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "11": {
+   "img": "img/dk/011.jpg",
+   "activities": [
+    {
+     "id": "dk11-5",
+     "label": "Mevsimler",
+     "rect": [
+      5,
+      2.4,
+      90,
+      88.4
+     ],
+     "items": [],
+     "audio": [
+      {
+       "code": "S.005",
+       "rect": [
+        28.96,
+        8.3,
+        7.43,
+        2.01
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "12": {
+   "img": "img/dk/012.jpg",
+   "activities": [
+    {
+     "id": "dk12-6",
+     "label": "Aylar",
+     "rect": [
+      4,
+      3.0,
+      92,
+      91.4
+     ],
+     "items": [],
+     "audio": [
+      {
+       "code": "S.006",
+       "rect": [
+        28.62,
+        9.17,
+        7.43,
+        2.01
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "13": {
+   "img": "img/dk/013.jpg",
+   "activities": [
+    {
+     "id": "dk13-7",
+     "label": "Günün Bölümleri",
+     "rect": [
+      5,
+      3.0,
+      90,
+      43.4
+     ],
+     "items": [],
+     "audio": [
+      {
+       "code": "S.007",
+       "rect": [
+        29.22,
+        8.44,
+        7.42,
+        2.01
+       ]
+      }
+     ]
+    },
+    {
+     "id": "dk13-8",
+     "label": "Hava Durumu",
+     "rect": [
+      5,
+      46.6,
+      90,
+      47.4
+     ],
+     "items": [],
+     "audio": [
+      {
+       "code": "S.008",
+       "rect": [
+        29.3,
+        52.33,
+        7.43,
+        2.01
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "14": {
+   "img": "img/dk/014.jpg",
+   "activities": [
+    {
+     "id": "dk14-9",
+     "label": "Sınıf Dili",
+     "rect": [
+      5,
+      3.0,
+      90,
+      85.6
+     ],
+     "items": [],
+     "audio": [
+      {
+       "code": "S.009",
+       "rect": [
+        29.42,
+        9.07,
+        7.42,
+        2.01
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

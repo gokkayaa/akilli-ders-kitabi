@@ -470,7 +470,7 @@ const SERIES = {
   dk:  {name:'Ders Kitabı 1', color:'#f07d1a', classes:['7A','7B','7C','7D'], start:16},
   dk2: {name:'Ders Kitabı 2', color:'#8e3fb0', classes:['7E','7F','8A','8B','8C'], start:7}
 };
-const DATA = {dk:['dk', 'dk-u2', 'dk-u3', 'dk-u4', 'dk-u5'], dk2:['dk2', 'dk2-u7', 'dk2-u8', 'dk2-u9', 'dk2-u10'], dbt:['dbt', 'dbt-u2', 'dbt-u3', 'dbt-u4', 'dbt-u5', 'dbt-u6', 'dbt-u7', 'dbt-u8', 'dbt-u9', 'dbt-u10']};
+const DATA = {dk:['dk-u0', 'dk', 'dk-u2', 'dk-u3', 'dk-u4', 'dk-u5'], dk2:['dk2', 'dk2-u7', 'dk2-u8', 'dk2-u9', 'dk2-u10'], dbt:['dbt', 'dbt-u2', 'dbt-u3', 'dbt-u4', 'dbt-u5', 'dbt-u6', 'dbt-u7', 'dbt-u8', 'dbt-u9', 'dbt-u10']};
 const BOOK_TITLE = {dk:'Ders Kitabı 1', dk2:'Ders Kitabı 2', dbt:'Dil Bilgisi ve Telaffuz'};
 const BOOK_COLOR = {dk:'#f07d1a', dk2:'#8e3fb0', dbt:'#3a9a8f'};
 const allClasses = () => Object.values(SERIES).flatMap(x => x.classes);
@@ -496,6 +496,7 @@ const S = { books:{}, book:'dk', ders:'dk', page:16, cls:null, part:-1, revealed
 let pos = store.get('pos', {});
 
 const allPages = b => Object.keys(S.books[b].pages).map(Number).sort((a,b)=>a-b);
+const uName = u => u.no ? `${u.no}. Ünite` : 'Başlangıç Ünitesi';
 const unitOf = (b, n) => (S.books[b].units || []).find(u => n >= u.from && n <= u.to);
 /* the telaffuz book is shared: only the units of the ders kitabı in use are paged through */
 const pagesOf = b => {
@@ -1160,12 +1161,12 @@ function openUnits(had){
   const at = isDers(S.book) ? S.page : (p[d] || SERIES[d].start), cu = unitOf(d, at);
   $('#uCls').textContent = S.cls;
   $('#uCont').hidden = !had;
-  if(had) $('#uWhere').textContent = (cu ? cu.no + '. Ünite · ' : '') + bookName(S.book) + ' s.' + S.page;
+  if(had) $('#uWhere').textContent = (cu ? uName(cu) + ' · ' : '') + bookName(S.book) + ' s.' + S.page;
   $('#uLbl').textContent = had ? 'Ya da bir ünite seç:' : 'Hangi üniteden başlayalım?';
   const L = $('#uList'); L.innerHTML = '';
   (B.units || []).forEach(u => { const b = document.createElement('button');
     b.className = 'ubtn' + (had && u === cu ? ' cur' : '');
-    b.innerHTML = `<img src="img/${d}/t/${String(u.from).padStart(3, '0')}.jpg" alt=""><div><b>${u.no}. Ünite</b><span>${u.title}</span><small>s.${u.from}–${u.to}</small></div>`;
+    b.innerHTML = `<img src="img/${d}/t/${String(u.from).padStart(3, '0')}.jpg" alt=""><div><b>${uName(u)}</b><span>${u.title}</span><small>s.${u.from}–${u.to}</small></div>`;
     b.addEventListener('click', () => startUnit(u)); L.appendChild(b); });
   $('#units').hidden = false;
 }
@@ -1461,7 +1462,7 @@ function drawToc(){
   const mine = S.books[S.ders].units.map(u => u.no);
   for(const u of B.units.filter(u => mine.includes(u.no))){
     const sec = document.createElement('section'); sec.className = 'tunit';
-    sec.innerHTML = `<h3>${u.no}. Ünite · ${u.title}</h3><div class="thumbs"></div>`;
+    sec.innerHTML = `<h3>${uName(u)} · ${u.title}</h3><div class="thumbs"></div>`;
     allPages(tocTab).filter(n => n >= u.from && n <= u.to).forEach(n => {
       const b = document.createElement('button'); b.className = 'thumb' + (here.includes(n) ? ' cur' : '') + (!here.length && p[tocTab] === n ? ' mark' : '');
       b.innerHTML = `<img loading="lazy" src="${B.pages[n].img.replace(/\/(\d+\.jpg)$/, '/t/$1')}" alt=""><b>${n}</b>`;
@@ -1476,8 +1477,8 @@ let endNext = null;
 function showEnd(nextPage){
   const u = unitOf(S.book, S.page), nu = nextPage != null ? unitOf(S.book, nextPage) : null;
   endNext = nu ? {book:S.book, page:nextPage} : null;
-  $('#eCls').textContent = S.cls || ''; $('#eTx').textContent = u ? `${u.no}. Ünite bitti.` : 'Ünite bitti.';
-  $('#eNext').hidden = !nu; if(nu) $('#eNext').textContent = `${nu.no}. Ünite'ye geç`;
+  $('#eCls').textContent = S.cls || ''; $('#eTx').textContent = u ? `${uName(u)} bitti.` : 'Ünite bitti.';
+  $('#eNext').hidden = !nu; if(nu) $('#eNext').textContent = `${uName(nu)}'ye geç`;
   $('#eToc').classList.toggle('go', !nu);
   $('#end').hidden = false;
 }
