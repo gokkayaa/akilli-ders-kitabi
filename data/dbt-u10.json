@@ -1,0 +1,2739 @@
+{
+ "id": "dbt-u10",
+ "title": "Dil Bilgisi ve Telaffuz Kitabı",
+ "aspect": 0.6669,
+ "units": [
+  {
+   "no": 10,
+   "title": "Tatil Planım",
+   "from": 145,
+   "to": 157
+  }
+ ],
+ "pages": {
+  "145": {
+   "img": "img/dbt/145.jpg",
+   "activities": []
+  },
+  "146": {
+   "img": "img/dbt/146.jpg",
+   "activities": [
+    {
+     "id": "dbt146-1",
+     "label": "1. etkinlik",
+     "rect": [
+      11,
+      19.4,
+      81,
+      44.0
+     ],
+     "items": [],
+     "audio": [
+      {
+       "code": "S.135",
+       "rect": [
+        52.72,
+        19.86,
+        10.16,
+        2.35
+       ]
+      }
+     ],
+     "role": {
+      "chars": [
+       "İzo",
+       "Temel"
+      ],
+      "lines": [
+       {
+        "sp": "İzo",
+        "t": "Temel, hafta sonu ne yapacaksın?",
+        "page": 146,
+        "r": [
+         13.37,
+         28.12,
+         34.39,
+         1.52
+        ]
+       },
+       {
+        "sp": "Temel",
+        "t": "Ailemle oyuncak müzesine gideceğiz.",
+        "page": 146,
+        "r": [
+         13.37,
+         29.74,
+         40.21,
+         1.52
+        ]
+       },
+       {
+        "sp": "İzo",
+        "t": "Ben daha önce hiç oyuncak müzesine gitmedim. Oyuncak müzesinde neler var?",
+        "page": 146,
+        "r": [
+         13.37,
+         31.36,
+         41.47,
+         3.13
+        ]
+       },
+       {
+        "sp": "Temel",
+        "t": "Çeşit çeşit oyuncaklar var. Haydi sen de bizimle gel!",
+        "page": 146,
+        "r": [
+         13.37,
+         34.59,
+         42.21,
+         3.14
+        ]
+       },
+       {
+        "sp": "İzo",
+        "t": "Oo, bu çok güzel bir fikir! Tamam geleceğim.",
+        "page": 146,
+        "r": [
+         13.37,
+         37.83,
+         40.47,
+         3.58
+        ]
+       },
+       {
+        "sp": "İzo",
+        "t": "Oyuncak müzesi nerede Temel?",
+        "page": 146,
+        "r": [
+         46.86,
+         46.23,
+         32.4,
+         1.52
+        ]
+       },
+       {
+        "sp": "Temel",
+        "t": "Oyuncak müzesi Kadıköy’de.",
+        "page": 146,
+        "r": [
+         46.86,
+         47.85,
+         32.95,
+         1.51
+        ]
+       },
+       {
+        "sp": "İzo",
+        "t": "Oyuncak müzesine ne ile gideceğiz?",
+        "page": 146,
+        "r": [
+         46.86,
+         49.46,
+         36.32,
+         1.52
+        ]
+       },
+       {
+        "sp": "Temel",
+        "t": "Otobüsle gideceğiz.",
+        "page": 146,
+        "r": [
+         46.86,
+         51.08,
+         25.03,
+         1.52
+        ]
+       },
+       {
+        "sp": "İzo",
+        "t": "Oyuncak müzesinin bileti ne kadar?",
+        "page": 146,
+        "r": [
+         46.86,
+         52.7,
+         35.73,
+         1.51
+        ]
+       },
+       {
+        "sp": "Temel",
+        "t": "Bir bilet 30 TL.",
+        "page": 146,
+        "r": [
+         46.86,
+         54.31,
+         20.34,
+         1.52
+        ]
+       },
+       {
+        "sp": "İzo",
+        "t": "Çok iyi. Orada bol bol fotoğraf çekeceğim ve fotoğraflarımızı uzay albümüme koyacağım. Daha sonra uzaydaki arkadaşlarıma göstereceğim.",
+        "page": 146,
+        "r": [
+         46.86,
+         55.93,
+         42.17,
+         6.81
+        ]
+       }
+      ]
+     },
+     "parts": [
+      {
+       "page": 146,
+       "r": [
+        11,
+        19.4,
+        81,
+        25.4
+       ]
+      },
+      {
+       "page": 146,
+       "r": [
+        11,
+        44.8,
+        81,
+        18.6
+       ]
+      }
+     ]
+    },
+    {
+     "id": "dbt146-2",
+     "label": "2. etkinlik",
+     "rect": [
+      11,
+      63.4,
+      81,
+      25.4
+     ],
+     "items": []
+    }
+   ]
+  },
+  "147": {
+   "img": "img/dbt/147.jpg",
+   "activities": [
+    {
+     "id": "dbt147-3",
+     "label": "3. etkinlik",
+     "rect": [
+      9,
+      11.6,
+      80,
+      12.4
+     ],
+     "items": []
+    },
+    {
+     "id": "dbt147-4",
+     "label": "4. etkinlik",
+     "rect": [
+      9,
+      25.2,
+      81,
+      35.4
+     ],
+     "items": [
+      {
+       "type": "blank",
+       "line": [
+        32.42,
+        75.95,
+        37.81
+       ],
+       "text": "yaptın",
+       "id": "dbt147-4-1",
+       "h": 1.6,
+       "room": [
+        32.09,
+        75.95
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        40.84,
+        75.07,
+        39.57
+       ],
+       "text": "oynadım",
+       "id": "dbt147-4-2",
+       "h": 1.6,
+       "room": [
+        40.46,
+        75.49
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        32.6,
+        63.44,
+        45.92
+       ],
+       "text": "izliyorum",
+       "g": "s",
+       "id": "dbt147-4-3",
+       "h": 1.6,
+       "room": [
+        32.27,
+        63.77
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        70.97,
+        83.17,
+        45.92
+       ],
+       "text": "yapıyorsun",
+       "g": "s",
+       "id": "dbt147-4-4",
+       "h": 1.6,
+       "room": [
+        70.97,
+        86.76
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        30.62,
+        69.91,
+        49.44
+       ],
+       "text": "okuyorum",
+       "id": "dbt147-4-5",
+       "h": 1.6,
+       "room": [
+        30.24,
+        75.49
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        24.14,
+        40.4,
+        53.73
+       ],
+       "text": "yarın",
+       "g": "y",
+       "id": "dbt147-4-6",
+       "h": 1.6
+      },
+      {
+       "type": "blank",
+       "line": [
+        58.46,
+        68.06,
+        53.73
+       ],
+       "text": "gideceğim.",
+       "g": "y",
+       "id": "dbt147-4-7",
+       "h": 1.6,
+       "room": [
+        58.17,
+        68.44
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        43.0,
+        66.04,
+        55.49
+       ],
+       "text": "gideceksin",
+       "id": "dbt147-4-8",
+       "h": 1.6
+      },
+      {
+       "type": "blank",
+       "line": [
+        31.8,
+        39.0,
+        57.3
+       ],
+       "text": "gideceğim",
+       "id": "dbt147-4-9",
+       "h": 1.6,
+       "room": [
+        31.39,
+        39.36
+       ]
+      }
+     ],
+     "role": {
+      "chars": [
+       "İzzet",
+       "Okan"
+      ],
+      "lines": [
+       {
+        "sp": "İzzet",
+        "t": "Ben dün parka gittim .",
+        "page": 147,
+        "r": [
+         13.43,
+         34.65,
+         25.52,
+         1.66
+        ]
+       },
+       {
+        "sp": "Okan",
+        "t": "Parkta dün ne ..........................................................................………?",
+        "page": 147,
+        "r": [
+         13.43,
+         36.41,
+         63.42,
+         1.66
+        ]
+       },
+       {
+        "sp": "İzzet",
+        "t": "Kardeşimle parkta oyun ……...........................…............................. .",
+        "page": 147,
+        "r": [
+         13.43,
+         38.17,
+         62.34,
+         1.96
+        ]
+       },
+       {
+        "sp": "Okan",
+        "t": "Evde çizgi film ………….......….................................….. . Sen ne ........................ ...........……………. ?",
+        "page": 147,
+        "r": [
+         13.25,
+         44.55,
+         70.64,
+         3.43
+        ]
+       },
+       {
+        "sp": "İzzet",
+        "t": "Ben de kitap …...............................................................……… .",
+        "page": 147,
+        "r": [
+         13.25,
+         48.08,
+         57.34,
+         1.96
+        ]
+       },
+       {
+        "sp": "Okan",
+        "t": "İzzet …........................…… oyuncak müzesine ………........…. Sen de gelir misin?",
+        "page": 147,
+        "r": [
+         13.25,
+         52.37,
+         72.71,
+         1.67
+        ]
+       },
+       {
+        "sp": "İzzet",
+        "t": "Tabii ki gelirim. Saat kaçta …………...........................…… ?",
+        "page": 147,
+        "r": [
+         13.25,
+         54.14,
+         53.68,
+         1.66
+        ]
+       },
+       {
+        "sp": "Okan",
+        "t": "Saat 14.00’te ….……….. . Yarın görüşürüz.",
+        "page": 147,
+        "r": [
+         13.25,
+         55.9,
+         41.67,
+         1.66
+        ]
+       },
+       {
+        "sp": "İzzet",
+        "t": "Tamam, görüşürüz.",
+        "page": 147,
+        "r": [
+         13.25,
+         57.66,
+         23.19,
+         1.96
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": "dbt147-5",
+     "label": "5. etkinlik",
+     "rect": [
+      9,
+      63.0,
+      81,
+      28.0
+     ],
+     "items": [
+      {
+       "type": "blank",
+       "line": [
+        51.15,
+        84.45,
+        69.71
+       ],
+       "text": "Ben dün futbol oynadım.",
+       "id": "dbt147-5-1",
+       "room": [
+        48.83,
+        89.7
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        51.15,
+        84.45,
+        73.59
+       ],
+       "text": "Arkadaşım dün kitap okudu.",
+       "id": "dbt147-5-2",
+       "room": [
+        48.83,
+        89.7
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        51.15,
+        84.45,
+        77.47
+       ],
+       "text": "Ben şimdi soruları cevaplıyorum.",
+       "id": "dbt147-5-3",
+       "room": [
+        48.83,
+        89.7
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        51.15,
+        84.45,
+        81.4
+       ],
+       "text": "Arkadaşım şimdi beni dinliyor.",
+       "id": "dbt147-5-4",
+       "room": [
+        48.83,
+        89.7
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        51.15,
+        84.45,
+        85.28
+       ],
+       "text": "Ben yarın sinemaya gideceğim.",
+       "id": "dbt147-5-5",
+       "room": [
+        48.83,
+        89.7
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        51.15,
+        84.45,
+        89.22
+       ],
+       "text": "Arkadaşım yarın ders çalışacak.",
+       "id": "dbt147-5-6",
+       "room": [
+        48.83,
+        89.7
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "148": {
+   "img": "img/dbt/148.jpg",
+   "activities": [
+    {
+     "id": "dbt148-1",
+     "label": "1. etkinlik",
+     "rect": [
+      11,
+      14.8,
+      81,
+      42.4
+     ],
+     "items": [],
+     "audio": [
+      {
+       "code": "S.136",
+       "rect": [
+        52.65,
+        15.48,
+        10.16,
+        2.35
+       ]
+      }
+     ],
+     "role": {
+      "chars": [
+       "Dursun",
+       "Temel",
+       "İzo"
+      ],
+      "lines": [
+       {
+        "sp": "Dursun",
+        "t": "Temel, dün nereye gittiniz?",
+        "page": 148,
+        "r": [
+         13.98,
+         22.53,
+         31.64,
+         1.51
+        ]
+       },
+       {
+        "sp": "Temel",
+        "t": "Dün, İzo’yla oyuncak müzesine gittik.",
+        "page": 148,
+        "r": [
+         13.98,
+         24.14,
+         39.85,
+         1.52
+        ]
+       },
+       {
+        "sp": "Dursun",
+        "t": "İzo, oyuncak müzesini sevdin mi?",
+        "page": 148,
+        "r": [
+         13.98,
+         25.76,
+         37.63,
+         1.52
+        ]
+       },
+       {
+        "sp": "İzo",
+        "t": "Evet, çok sevdim.",
+        "page": 148,
+        "r": [
+         13.98,
+         27.38,
+         19.62,
+         1.51
+        ]
+       },
+       {
+        "sp": "Dursun",
+        "t": "Orada neler yaptınız?",
+        "page": 148,
+        "r": [
+         13.98,
+         28.99,
+         26.73,
+         1.52
+        ]
+       },
+       {
+        "sp": "İzo",
+        "t": "Eski ve yeni oyuncakları inceledik. Bol bol fotoğraf çektik. Müzenin her yerini gezdik ama/ fakat çok yorulduk.",
+        "page": 148,
+        "r": [
+         13.98,
+         30.61,
+         42.39,
+         5.12
+        ]
+       },
+       {
+        "sp": "Dursun",
+        "t": "Niçin yoruldunuz?",
+        "page": 148,
+        "r": [
+         13.98,
+         35.83,
+         23.99,
+         1.51
+        ]
+       },
+       {
+        "sp": "İzo",
+        "t": "Çünkü müze çok büyüktü.",
+        "page": 148,
+        "r": [
+         13.98,
+         37.44,
+         27.29,
+         1.96
+        ]
+       },
+       {
+        "sp": "Dursun",
+        "t": "Yarın için bir planınız var mı?",
+        "page": 148,
+        "r": [
+         46.86,
+         41.18,
+         33.52,
+         1.51
+        ]
+       },
+       {
+        "sp": "Temel",
+        "t": "Hayır, yarın için bir planımız yok.",
+        "page": 148,
+        "r": [
+         46.86,
+         42.79,
+         35.56,
+         1.52
+        ]
+       },
+       {
+        "sp": "Dursun",
+        "t": "Benim bir planım var. Birlikte macera parkına gidelim mi?",
+        "page": 148,
+        "r": [
+         46.86,
+         44.41,
+         40.63,
+         3.13
+        ]
+       },
+       {
+        "sp": "İzo",
+        "t": "Oo! Macera parkı mı? Bu harika bir fikir. Evet, gidelim ama/fakat yürüyerek gitmeyelim.",
+        "page": 148,
+        "r": [
+         46.86,
+         47.64,
+         39.2,
+         5.2
+        ]
+       }
+      ]
+     },
+     "parts": [
+      {
+       "page": 148,
+       "r": [
+        11,
+        14.8,
+        81,
+        25.2
+       ]
+      },
+      {
+       "page": 148,
+       "r": [
+        11,
+        39.8,
+        81,
+        17.4
+       ]
+      }
+     ]
+    },
+    {
+     "id": "dbt148-2",
+     "label": "2. etkinlik",
+     "rect": [
+      11,
+      57.8,
+      81,
+      12.0
+     ],
+     "items": []
+    },
+    {
+     "id": "dbt148-3",
+     "label": "3. etkinlik",
+     "rect": [
+      11,
+      74.4,
+      81,
+      17.4
+     ],
+     "items": []
+    }
+   ]
+  },
+  "149": {
+   "img": "img/dbt/149.jpg",
+   "activities": [
+    {
+     "id": "dbt149-4",
+     "label": "4. etkinlik",
+     "rect": [
+      7,
+      7.0,
+      82,
+      49.0
+     ],
+     "items": [
+      {
+       "type": "line",
+       "from": [
+        36.2,
+        17.8
+       ],
+       "to": [
+        61.2,
+        27.5
+       ],
+       "g": "0",
+       "id": "dbt149-4-1"
+      },
+      {
+       "type": "blank",
+       "line": [
+        13.39,
+        80.53,
+        42.39
+       ],
+       "text": "Kitap okumak istiyorum ama çok gürültü var.",
+       "g": "0",
+       "id": "dbt149-4-2",
+       "room": [
+        10.24,
+        88.7
+       ]
+      },
+      {
+       "type": "line",
+       "from": [
+        36.2,
+        22.7
+       ],
+       "to": [
+        61.2,
+        17.8
+       ],
+       "g": "1",
+       "id": "dbt149-4-3"
+      },
+      {
+       "type": "blank",
+       "line": [
+        13.39,
+        80.53,
+        46.33
+       ],
+       "text": "Piknik yapmak istiyorum ama yağmur yağıyor.",
+       "g": "1",
+       "id": "dbt149-4-4",
+       "room": [
+        10.24,
+        88.7
+       ]
+      },
+      {
+       "type": "line",
+       "from": [
+        36.2,
+        27.5
+       ],
+       "to": [
+        61.2,
+        13.0
+       ],
+       "g": "2",
+       "id": "dbt149-4-5"
+      },
+      {
+       "type": "blank",
+       "line": [
+        13.39,
+        80.53,
+        50.21
+       ],
+       "text": "Alışverişe gitmek istiyorum ama param yok.",
+       "g": "2",
+       "id": "dbt149-4-6",
+       "room": [
+        10.24,
+        88.7
+       ]
+      },
+      {
+       "type": "line",
+       "from": [
+        36.2,
+        32.4
+       ],
+       "to": [
+        61.2,
+        22.7
+       ],
+       "g": "3",
+       "id": "dbt149-4-7"
+      },
+      {
+       "type": "blank",
+       "line": [
+        13.39,
+        80.53,
+        54.14
+       ],
+       "text": "Müzeye gitmek istiyorum ama biletim yok.",
+       "g": "3",
+       "id": "dbt149-4-8",
+       "room": [
+        10.24,
+        88.7
+       ]
+      }
+     ]
+    },
+    {
+     "id": "dbt149-5",
+     "label": "5. etkinlik",
+     "rect": [
+      9,
+      57.6,
+      80,
+      34.4
+     ],
+     "items": [
+      {
+       "type": "blank",
+       "line": [
+        13.48,
+        65.55,
+        66.01
+       ],
+       "text": "Top oynamak istiyorum",
+       "id": "dbt149-5-1",
+       "room": [
+        9.3,
+        65.97
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        40.09,
+        85.07,
+        73.59
+       ],
+       "text": "çok ödevim var.",
+       "id": "dbt149-5-2",
+       "room": [
+        39.76,
+        88.7
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        13.7,
+        65.77,
+        81.17
+       ],
+       "text": "Uçurtma uçurmak istiyorum",
+       "id": "dbt149-5-3",
+       "room": [
+        9.3,
+        66.15
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        40.0,
+        84.98,
+        88.75
+       ],
+       "text": "kulaklığım yok.",
+       "id": "dbt149-5-4",
+       "room": [
+        39.67,
+        88.7
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "150": {
+   "img": "img/dbt/150.jpg",
+   "activities": [
+    {
+     "id": "dbt150-1",
+     "label": "1. etkinlik",
+     "rect": [
+      11,
+      13.0,
+      81,
+      8.6
+     ],
+     "items": [],
+     "audio": [
+      {
+       "code": "S.137",
+       "rect": [
+        34.91,
+        13.65,
+        10.16,
+        2.35
+       ]
+      }
+     ]
+    },
+    {
+     "id": "dbt150-2",
+     "label": "2. etkinlik",
+     "rect": [
+      11,
+      23.8,
+      81,
+      22.8
+     ],
+     "items": [],
+     "audio": [
+      {
+       "code": "S.138",
+       "rect": [
+        55.86,
+        24.35,
+        10.16,
+        2.35
+       ]
+      }
+     ]
+    },
+    {
+     "id": "dbt150-3",
+     "label": "3. etkinlik",
+     "rect": [
+      11,
+      47.0,
+      81,
+      46.4
+     ],
+     "items": [],
+     "audio": [
+      {
+       "code": "S.139",
+       "rect": [
+        52.96,
+        47.52,
+        10.16,
+        2.35
+       ]
+      }
+     ],
+     "tiles": [
+      [
+       11,
+       47.0,
+       81,
+       46.4
+      ],
+      {
+       "r": [
+        9,
+        6.8,
+        80,
+        48.4
+       ],
+       "page": 151
+      }
+     ],
+     "role": {
+      "chars": [
+       "Hacivat",
+       "Karagöz"
+      ],
+      "lines": [
+       {
+        "sp": "Hacivat",
+        "t": "Karagöz’üm, ben yarın tatile gideceğim. Haydi vedalaşalım.",
+        "page": 150,
+        "r": [
+         14.7,
+         72.41,
+         60.75,
+         1.52
+        ]
+       },
+       {
+        "sp": "Karagöz",
+        "t": "Kime dalaşalım?",
+        "page": 150,
+        "r": [
+         14.7,
+         74.03,
+         23.64,
+         1.52
+        ]
+       },
+       {
+        "sp": "Hacivat",
+        "t": "Aman Karagöz’üm! Vedalaşalım diyorum, vedalaşalım.",
+        "page": 150,
+        "r": [
+         14.7,
+         75.65,
+         56.71,
+         1.51
+        ]
+       },
+       {
+        "sp": "Karagöz",
+        "t": "Tamam anladım. Nereye gideceksin Hacı Cavcav?",
+        "page": 150,
+        "r": [
+         14.7,
+         77.26,
+         53.0,
+         1.52
+        ]
+       },
+       {
+        "sp": "Hacivat",
+        "t": "Bursa’ya gideceğim.",
+        "page": 150,
+        "r": [
+         14.7,
+         78.88,
+         26.41,
+         1.52
+        ]
+       },
+       {
+        "sp": "Karagöz",
+        "t": "Ne zaman gideceksin?",
+        "page": 150,
+        "r": [
+         14.7,
+         80.5,
+         28.95,
+         1.51
+        ]
+       },
+       {
+        "sp": "Hacivat",
+        "t": "Yarın sabah gideceğim.",
+        "page": 150,
+        "r": [
+         14.7,
+         82.11,
+         29.25,
+         1.52
+        ]
+       },
+       {
+        "sp": "Karagöz",
+        "t": "Ne ile gideceksin?",
+        "page": 150,
+        "r": [
+         14.7,
+         83.73,
+         24.95,
+         1.52
+        ]
+       },
+       {
+        "sp": "Hacivat",
+        "t": "Trenle gideceğim.",
+        "page": 150,
+        "r": [
+         14.7,
+         85.35,
+         24.18,
+         1.51
+        ]
+       },
+       {
+        "sp": "Karagöz",
+        "t": "Nee! Frenle mi? Fren diye bir araba mı var?",
+        "page": 150,
+        "r": [
+         14.7,
+         86.96,
+         46.49,
+         1.52
+        ]
+       },
+       {
+        "sp": "Hacivat",
+        "t": "Yok Karagöz’üm. Yine yanlış anladın. Trenle gideceğim, tren!",
+        "page": 150,
+        "r": [
+         14.7,
+         88.58,
+         61.9,
+         1.52
+        ]
+       },
+       {
+        "sp": "Karagöz",
+        "t": "Anladım. Bağırma!",
+        "page": 150,
+        "r": [
+         14.7,
+         90.2,
+         25.37,
+         1.96
+        ]
+       },
+       {
+        "sp": "Karagöz",
+        "t": "Peki, nerede kalacaksın?",
+        "page": 151,
+        "r": [
+         22.05,
+         39.42,
+         30.68,
+         1.51
+        ]
+       },
+       {
+        "sp": "Hacivat",
+        "t": "Tabii ki otelde kalacağım.",
+        "page": 151,
+        "r": [
+         22.05,
+         41.03,
+         30.95,
+         1.52
+        ]
+       },
+       {
+        "sp": "Karagöz",
+        "t": "Rezervasyon yaptırdın mı?",
+        "page": 151,
+        "r": [
+         22.05,
+         42.65,
+         32.34,
+         1.52
+        ]
+       },
+       {
+        "sp": "Hacivat",
+        "t": "Evet, rezervasyon yaptırdım.",
+        "page": 151,
+        "r": [
+         22.05,
+         44.27,
+         33.31,
+         1.51
+        ]
+       },
+       {
+        "sp": "Karagöz",
+        "t": "Kaç gün tatil yapacaksın?",
+        "page": 151,
+        "r": [
+         22.05,
+         45.88,
+         31.72,
+         1.52
+        ]
+       },
+       {
+        "sp": "Hacivat",
+        "t": "Bir hafta tatil yapacağım.",
+        "page": 151,
+        "r": [
+         22.05,
+         47.5,
+         30.74,
+         1.52
+        ]
+       },
+       {
+        "sp": "Karagöz",
+        "t": "Oh,oh! Pek güzel, pek güzel! İyi tatiller Hacı Cavcav.",
+        "page": 151,
+        "r": [
+         22.05,
+         49.12,
+         54.15,
+         1.52
+        ]
+       },
+       {
+        "sp": "Hacivat",
+        "t": "Teşekkür ederim Karagöz’üm.",
+        "page": 151,
+        "r": [
+         22.05,
+         50.74,
+         34.89,
+         1.96
+        ]
+       }
+      ]
+     },
+     "parts": [
+      {
+       "page": 150,
+       "r": [
+        11,
+        47.0,
+        81,
+        46.4
+       ]
+      },
+      {
+       "page": 151,
+       "r": [
+        9,
+        6.8,
+        80,
+        48.4
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "151": {
+   "img": "img/dbt/151.jpg",
+   "activities": [
+    {
+     "id": "dbt151-3",
+     "label": "3. etkinlik",
+     "rect": [
+      9,
+      6.8,
+      80,
+      48.4
+     ],
+     "items": [],
+     "skip": true,
+     "alias": {
+      "page": 150,
+      "act": "dbt150-3"
+     }
+    },
+    {
+     "id": "dbt151-4a",
+     "label": "4. etkinlik (a)",
+     "rect": [
+      7,
+      57.8,
+      41,
+      17.6
+     ],
+     "items": [],
+     "audio": [
+      {
+       "code": "S.140",
+       "rect": [
+        35.96,
+        60.45,
+        10.16,
+        2.35
+       ]
+      }
+     ]
+    },
+    {
+     "id": "dbt151-4b",
+     "label": "4. etkinlik (b)",
+     "rect": [
+      49,
+      57.8,
+      43,
+      17.6
+     ],
+     "items": [
+      {
+       "type": "blank",
+       "line": [
+        52.2,
+        85.8,
+        65.5
+       ],
+       "text": "Bavulumu hazırladım,",
+       "g": "b",
+       "id": "dbt151-4b-1",
+       "room": [
+        51.12,
+        86.67
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        52.2,
+        85.8,
+        67.35
+       ],
+       "text": "Şapkamı da koydum.",
+       "g": "b",
+       "id": "dbt151-4b-2",
+       "room": [
+        51.03,
+        86.67
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        52.2,
+        85.8,
+        69.2
+       ],
+       "text": "Trene bindim, çuf çuf çuf,",
+       "g": "b",
+       "id": "dbt151-4b-3",
+       "room": [
+        51.03,
+        86.67
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        52.2,
+        85.8,
+        71.05
+       ],
+       "text": "Tatile gidiyorum.",
+       "g": "b",
+       "id": "dbt151-4b-4",
+       "room": [
+        51.03,
+        86.67
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "152": {
+   "img": "img/dbt/152.jpg",
+   "activities": [
+    {
+     "id": "dbt152-1",
+     "label": "1. etkinlik",
+     "rect": [
+      11,
+      20.6,
+      81,
+      47.8
+     ],
+     "items": [],
+     "audio": [
+      {
+       "code": "S.141",
+       "rect": [
+        52.65,
+        20.45,
+        10.16,
+        2.35
+       ]
+      }
+     ],
+     "role": {
+      "chars": [
+       "Temel",
+       "İzo"
+      ],
+      "lines": [
+       {
+        "sp": "Temel",
+        "t": "İzo seninle tahmin et oyunu oynayalım mı?",
+        "page": 152,
+        "r": [
+         13.33,
+         43.53,
+         31.5,
+         3.13
+        ]
+       },
+       {
+        "sp": "İzo",
+        "t": "Haydi oynayalım.",
+        "page": 152,
+        "r": [
+         13.33,
+         46.76,
+         19.59,
+         1.52
+        ]
+       },
+       {
+        "sp": "Temel",
+        "t": "Sence ben ne yapmayı severim?",
+        "page": 152,
+        "r": [
+         13.33,
+         48.38,
+         35.39,
+         1.52
+        ]
+       },
+       {
+        "sp": "İzo",
+        "t": "Bence, sen parkta oynamayı seversin.",
+        "page": 152,
+        "r": [
+         13.33,
+         50.0,
+         35.44,
+         3.13
+        ]
+       },
+       {
+        "sp": "Temel",
+        "t": "Aferin, doğru cevap. Şimdi ikinci soruyu soruyorum. Hazır mısın?",
+        "page": 152,
+        "r": [
+         13.33,
+         53.23,
+         35.4,
+         3.13
+        ]
+       },
+       {
+        "sp": "İzo",
+        "t": "Evet, hazırım.",
+        "page": 152,
+        "r": [
+         13.33,
+         56.46,
+         16.18,
+         1.52
+        ]
+       },
+       {
+        "sp": "Temel",
+        "t": "Sence ben ne yapmayı sevmem?",
+        "page": 152,
+        "r": [
+         13.33,
+         58.08,
+         35.95,
+         1.52
+        ]
+       },
+       {
+        "sp": "İzo",
+        "t": "Bence, sen şarkı söylemeyi sevmezsin.",
+        "page": 152,
+        "r": [
+         13.33,
+         59.7,
+         32.67,
+         3.13
+        ]
+       },
+       {
+        "sp": "Temel",
+        "t": "Aferin, bu da doğru cevap.",
+        "page": 152,
+        "r": [
+         13.33,
+         62.93,
+         30.12,
+         1.96
+        ]
+       },
+       {
+        "sp": "İzo",
+        "t": "Şimdi sıra bende. Sence ben ne yapmayı severim?",
+        "page": 152,
+        "r": [
+         54.55,
+         48.06,
+         32.12,
+         3.13
+        ]
+       },
+       {
+        "sp": "Temel",
+        "t": "Bence, sen uçmayı seversin.",
+        "page": 152,
+        "r": [
+         54.55,
+         51.29,
+         32.06,
+         1.52
+        ]
+       },
+       {
+        "sp": "İzo",
+        "t": "Evet, doğru. Ben uçmayı çok severim. Çünkü ben uzaylıyım. Peki, sence ben ne yapmayı sevmem?",
+        "page": 152,
+        "r": [
+         54.55,
+         52.91,
+         32.23,
+         4.75
+        ]
+       },
+       {
+        "sp": "Temel",
+        "t": "Bence, sen yüzmeyi sevmezsin.",
+        "page": 152,
+        "r": [
+         54.55,
+         57.76,
+         32.72,
+         3.13
+        ]
+       },
+       {
+        "sp": "İzo",
+        "t": "Yanlış cevap. Ben yüzmeyi severim ama yüzme bilmiyorum. Ben televizyon izlemeyi sevmem.",
+        "page": 152,
+        "r": [
+         54.55,
+         60.99,
+         33.39,
+         5.2
+        ]
+       }
+      ]
+     },
+     "parts": [
+      {
+       "page": 152,
+       "r": [
+        11,
+        20.6,
+        39.4,
+        47.8
+       ]
+      },
+      {
+       "page": 152,
+       "r": [
+        51,
+        23.8,
+        41,
+        44.6
+       ]
+      }
+     ]
+    },
+    {
+     "id": "dbt152-2",
+     "label": "2. etkinlik",
+     "rect": [
+      11,
+      69.0,
+      81,
+      19.0
+     ],
+     "items": []
+    }
+   ]
+  },
+  "153": {
+   "img": "img/dbt/153.jpg",
+   "activities": [
+    {
+     "id": "dbt153-3",
+     "label": "3. etkinlik",
+     "rect": [
+      9,
+      11.6,
+      80,
+      31.8
+     ],
+     "items": []
+    },
+    {
+     "id": "dbt153-4",
+     "label": "4. etkinlik",
+     "rect": [
+      7,
+      44.0,
+      83,
+      35.2
+     ],
+     "items": [
+      {
+       "type": "blank",
+       "line": [
+        42.3,
+        57.89,
+        58.84
+       ],
+       "text": "futbol",
+       "g": "f",
+       "id": "dbt153-4-1",
+       "h": 1.45,
+       "room": [
+        42.3,
+        60.07
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        49.43,
+        57.14,
+        60.84
+       ],
+       "text": "sevmez",
+       "g": "f",
+       "id": "dbt153-4-2",
+       "h": 1.45,
+       "room": [
+        49.01,
+        57.34
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        69.09,
+        84.67,
+        58.84
+       ],
+       "text": "balık",
+       "g": "b",
+       "id": "dbt153-4-3",
+       "h": 1.45,
+       "room": [
+        69.09,
+        86.94
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        75.15,
+        83.66,
+        60.84
+       ],
+       "text": "sevmez",
+       "g": "b",
+       "id": "dbt153-4-4",
+       "h": 1.45,
+       "room": [
+        74.29,
+        83.77
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        28.74,
+        44.32,
+        75.35
+       ],
+       "text": "uçurtma",
+       "g": "u",
+       "id": "dbt153-4-5",
+       "h": 1.45,
+       "room": [
+        28.74,
+        46.67
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        34.54,
+        44.1,
+        76.94
+       ],
+       "text": "sever",
+       "g": "u",
+       "id": "dbt153-4-6",
+       "h": 1.45
+      },
+      {
+       "type": "blank",
+       "line": [
+        55.57,
+        71.15,
+        75.35
+       ],
+       "text": "kitap",
+       "g": "k",
+       "id": "dbt153-4-7",
+       "h": 1.45,
+       "room": [
+        55.57,
+        73.46
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        61.28,
+        70.31,
+        76.94
+       ],
+       "text": "sever",
+       "g": "k",
+       "id": "dbt153-4-8",
+       "h": 1.45
+      }
+     ]
+    },
+    {
+     "id": "dbt153-5",
+     "label": "5. etkinlik",
+     "rect": [
+      9,
+      79.4,
+      81,
+      14.4
+     ],
+     "items": [
+      {
+       "type": "blank",
+       "line": [
+        12.8,
+        84.8,
+        83.9
+       ],
+       "text": "Ben futbol oynamayı severim. Çünkü çok eğlenceli.",
+       "g": "a",
+       "id": "dbt153-5-1",
+       "room": [
+        10.95,
+        86.41
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        12.8,
+        84.8,
+        86.4
+       ],
+       "text": "Yüzmeyi de severim. Çünkü sağlıklı bir spor.",
+       "g": "a",
+       "id": "dbt153-5-2",
+       "room": [
+        9.3,
+        89.7
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        12.8,
+        84.8,
+        89.0
+       ],
+       "text": "Ben erken kalkmayı sevmem.",
+       "g": "a",
+       "id": "dbt153-5-3",
+       "room": [
+        9.3,
+        89.7
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        12.8,
+        84.8,
+        91.5
+       ],
+       "text": "Çünkü sabahları uyumak güzel.",
+       "g": "a",
+       "id": "dbt153-5-4",
+       "room": [
+        9.3,
+        89.7
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "154": {
+   "img": "img/dbt/154.jpg",
+   "activities": [
+    {
+     "id": "dbt154-1",
+     "label": "1. etkinlik",
+     "rect": [
+      11,
+      16.8,
+      81,
+      52.8
+     ],
+     "items": [],
+     "audio": [
+      {
+       "code": "S.142",
+       "rect": [
+        53.12,
+        17.42,
+        10.16,
+        2.35
+       ]
+      }
+     ],
+     "role": {
+      "chars": [
+       "İzo",
+       "Dursun",
+       "Temel"
+      ],
+      "lines": [
+       {
+        "sp": "İzo",
+        "t": "Tahmin et oyunu oynuyoruz. Haydi sen de katıl.",
+        "page": 154,
+        "r": [
+         13.64,
+         42.12,
+         35.11,
+         3.13
+        ]
+       },
+       {
+        "sp": "Dursun",
+        "t": "Olur, haydi başlayalım.",
+        "page": 154,
+        "r": [
+         13.64,
+         45.35,
+         27.98,
+         1.52
+        ]
+       },
+       {
+        "sp": "İzo",
+        "t": "Sence ben ne yapmaktan hoşlanırım?",
+        "page": 154,
+        "r": [
+         13.64,
+         46.97,
+         32.96,
+         3.13
+        ]
+       },
+       {
+        "sp": "Dursun",
+        "t": "Bence sen uçmaktan hoşlanırsın.",
+        "page": 154,
+        "r": [
+         13.64,
+         50.2,
+         32.92,
+         3.13
+        ]
+       },
+       {
+        "sp": "İzo",
+        "t": "Aferin Dursun. Peki ben ne yapmaktan hoşlanmam?",
+        "page": 154,
+        "r": [
+         13.64,
+         53.43,
+         32.42,
+         3.14
+        ]
+       },
+       {
+        "sp": "Dursun",
+        "t": "Bence sen yürümekten hoşlanmazsın.",
+        "page": 154,
+        "r": [
+         13.64,
+         56.67,
+         33.0,
+         3.13
+        ]
+       },
+       {
+        "sp": "Temel",
+        "t": "Oo! Nasıl bildin?",
+        "page": 154,
+        "r": [
+         13.64,
+         59.9,
+         21.37,
+         1.52
+        ]
+       },
+       {
+        "sp": "Dursun",
+        "t": "Çünkü İzo uzaylı. Uzaylılar yürümeyi sevmez.",
+        "page": 154,
+        "r": [
+         13.64,
+         61.52,
+         31.78,
+         3.58
+        ]
+       },
+       {
+        "sp": "İzo",
+        "t": "Dursun şimdi sıra sende. Haydi sor.",
+        "page": 154,
+        "r": [
+         54.55,
+         45.03,
+         32.0,
+         3.13
+        ]
+       },
+       {
+        "sp": "Dursun",
+        "t": "Tamam. Sence ben ne yapmaktan hoşlanırım?",
+        "page": 154,
+        "r": [
+         54.55,
+         48.26,
+         32.3,
+         3.13
+        ]
+       },
+       {
+        "sp": "İzo",
+        "t": "Bence sen futbol oynamaktan hoşlanırsın.",
+        "page": 154,
+        "r": [
+         54.55,
+         51.49,
+         30.81,
+         3.14
+        ]
+       },
+       {
+        "sp": "Dursun",
+        "t": "Evet, doğru. Peki sence ben ne yapmaktan hoşlanmam?",
+        "page": 154,
+        "r": [
+         54.55,
+         54.73,
+         32.29,
+         3.13
+        ]
+       },
+       {
+        "sp": "İzo",
+        "t": "Bilmiyorum. Bu soruya Temel cevap versin.",
+        "page": 154,
+        "r": [
+         54.55,
+         57.96,
+         30.39,
+         3.13
+        ]
+       },
+       {
+        "sp": "Temel",
+        "t": "Ben de bilmiyorum. Dursun, sen ne yapmaktan hoşlanmazsın?",
+        "page": 154,
+        "r": [
+         54.55,
+         61.19,
+         31.52,
+         3.14
+        ]
+       },
+       {
+        "sp": "Dursun",
+        "t": "Onu ben de bilmiyorum.",
+        "page": 154,
+        "r": [
+         54.55,
+         64.43,
+         30.15,
+         1.96
+        ]
+       }
+      ]
+     },
+     "parts": [
+      {
+       "page": 154,
+       "r": [
+        11,
+        16.8,
+        39.4,
+        52.8
+       ]
+      },
+      {
+       "page": 154,
+       "r": [
+        51,
+        20.8,
+        41,
+        48.8
+       ]
+      }
+     ]
+    },
+    {
+     "id": "dbt154-2",
+     "label": "2. etkinlik",
+     "rect": [
+      11,
+      70.0,
+      81,
+      22.6
+     ],
+     "items": []
+    }
+   ]
+  },
+  "155": {
+   "img": "img/dbt/155.jpg",
+   "activities": [
+    {
+     "id": "dbt155-3",
+     "label": "3. etkinlik",
+     "rect": [
+      9,
+      11.0,
+      80,
+      33.8
+     ],
+     "items": [],
+     "parts": [
+      {
+       "page": 155,
+       "r": [
+        9,
+        11.0,
+        80,
+        19.0
+       ]
+      },
+      {
+       "page": 155,
+       "r": [
+        9,
+        30.4,
+        80,
+        14.6
+       ]
+      }
+     ]
+    },
+    {
+     "id": "dbt155-4",
+     "label": "4. etkinlik",
+     "rect": [
+      9,
+      45.2,
+      81,
+      48.0
+     ],
+     "items": [
+      {
+       "type": "blank",
+       "line": [
+        15.07,
+        82.2,
+        80.35
+       ],
+       "text": "Aslı, müzik dinlemekten hoşlanır ama yüzmekten hoşlanmaz.",
+       "id": "dbt155-4-1",
+       "room": [
+        11.92,
+        89.7
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        15.07,
+        82.2,
+        83.99
+       ],
+       "text": "Fatih, spor yapmaktan hoşlanır ama televizyon izlemekten hoşlanmaz.",
+       "id": "dbt155-4-2",
+       "room": [
+        11.92,
+        89.7
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        15.07,
+        82.2,
+        87.57
+       ],
+       "text": "Nur, resim yapmaktan hoşlanır ama alışveriş yapmaktan hoşlanmaz.",
+       "id": "dbt155-4-3",
+       "room": [
+        11.92,
+        89.7
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        15.07,
+        82.2,
+        91.22
+       ],
+       "text": "Ben kitap okumaktan hoşlanırım ama geç yatmaktan hoşlanmam.",
+       "id": "dbt155-4-4",
+       "room": [
+        11.92,
+        89.7
+       ]
+      }
+     ],
+     "parts": [
+      {
+       "page": 155,
+       "r": [
+        9,
+        45.2,
+        81,
+        28.8
+       ]
+      },
+      {
+       "page": 155,
+       "r": [
+        9,
+        74.2,
+        81,
+        19.0
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "156": {
+   "img": "img/dbt/156.jpg",
+   "activities": [
+    {
+     "id": "dbt156-1",
+     "label": "1. etkinlik",
+     "rect": [
+      11,
+      13.0,
+      81,
+      8.6
+     ],
+     "items": [],
+     "audio": [
+      {
+       "code": "S.143",
+       "rect": [
+        34.68,
+        13.51,
+        10.16,
+        2.35
+       ]
+      }
+     ]
+    },
+    {
+     "id": "dbt156-2",
+     "label": "2. etkinlik",
+     "rect": [
+      11,
+      23.8,
+      81,
+      13.6
+     ],
+     "items": [],
+     "audio": [
+      {
+       "code": "S.144",
+       "rect": [
+        55.86,
+        24.47,
+        10.16,
+        2.35
+       ]
+      }
+     ]
+    },
+    {
+     "id": "dbt156-3",
+     "label": "3. etkinlik",
+     "rect": [
+      11,
+      37.6,
+      81,
+      51.4
+     ],
+     "items": [],
+     "audio": [
+      {
+       "code": "S.145",
+       "rect": [
+        53.27,
+        37.81,
+        10.16,
+        2.35
+       ]
+      }
+     ],
+     "tiles": [
+      [
+       11,
+       37.6,
+       81,
+       51.4
+      ],
+      {
+       "r": [
+        9,
+        6.8,
+        80,
+        60.2
+       ],
+       "page": 157
+      }
+     ],
+     "role": {
+      "chars": [
+       "Hacivat",
+       "Karagöz"
+      ],
+      "lines": [
+       {
+        "sp": "Hacivat",
+        "t": "Karagöz’üm, sen hangi tatil türünü daha çok seversin?",
+        "page": 156,
+        "r": [
+         14.96,
+         72.66,
+         56.51,
+         1.52
+        ]
+       },
+       {
+        "sp": "Karagöz",
+        "t": "Ben baklavayı çok severim.",
+        "page": 156,
+        "r": [
+         14.96,
+         74.28,
+         33.0,
+         1.52
+        ]
+       },
+       {
+        "sp": "Hacivat",
+        "t": "Nasıl yani?",
+        "page": 156,
+        "r": [
+         14.96,
+         75.9,
+         18.1,
+         1.52
+        ]
+       },
+       {
+        "sp": "Karagöz",
+        "t": "Canım, sen sormadın mı “Hangi tatlı türünü daha çok seversin?” diye.",
+        "page": 156,
+        "r": [
+         14.96,
+         77.52,
+         70.15,
+         1.51
+        ]
+       },
+       {
+        "sp": "Hacivat",
+        "t": "“Tatlı” demedim, Karagöz’üm. “Tatil” dedim, “tatil”.",
+        "page": 156,
+        "r": [
+         14.96,
+         79.13,
+         52.94,
+         1.52
+        ]
+       },
+       {
+        "sp": "Karagöz",
+        "t": "Öyle desene canım. Ben deniz tatilini çok severim.",
+        "page": 156,
+        "r": [
+         14.96,
+         80.75,
+         53.27,
+         1.52
+        ]
+       },
+       {
+        "sp": "Hacivat",
+        "t": "Öyle mi? Tamam. Ben birazdan geliyorum.",
+        "page": 156,
+        "r": [
+         14.96,
+         82.37,
+         45.76,
+         1.51
+        ]
+       },
+       {
+        "sp": "Karagöz",
+        "t": "Nereye gidiyorsun yahu?",
+        "page": 156,
+        "r": [
+         14.96,
+         83.98,
+         30.77,
+         1.52
+        ]
+       },
+       {
+        "sp": "Hacivat",
+        "t": "Bekle beni Karagöz, geliyorum.",
+        "page": 156,
+        "r": [
+         14.96,
+         85.6,
+         35.69,
+         1.96
+        ]
+       },
+       {
+        "sp": "Hacivat",
+        "t": "Haydi Karagöz, hazırlan, tatile gidiyoruz.",
+        "page": 157,
+        "r": [
+         12.46,
+         39.03,
+         43.96,
+         1.52
+        ]
+       },
+       {
+        "sp": "Karagöz",
+        "t": "Ne tatili?",
+        "page": 157,
+        "r": [
+         12.46,
+         40.65,
+         16.79,
+         1.51
+        ]
+       },
+       {
+        "sp": "Hacivat",
+        "t": "Deniz tatili.",
+        "page": 157,
+        "r": [
+         12.46,
+         42.26,
+         18.39,
+         1.52
+        ]
+       },
+       {
+        "sp": "Karagöz",
+        "t": "Allah Allah! Nereye gideceğiz?",
+        "page": 157,
+        "r": [
+         12.46,
+         43.88,
+         35.54,
+         1.52
+        ]
+       },
+       {
+        "sp": "Hacivat",
+        "t": "Antalya’ya gideceğiz.",
+        "page": 157,
+        "r": [
+         12.46,
+         45.5,
+         27.18,
+         1.51
+        ]
+       },
+       {
+        "sp": "Hacivat",
+        "t": "Hemen çantanı hazırla.",
+        "page": 157,
+        "r": [
+         12.46,
+         47.11,
+         28.93,
+         1.52
+        ]
+       },
+       {
+        "sp": "Karagöz",
+        "t": "Başka?",
+        "page": 157,
+        "r": [
+         12.46,
+         48.73,
+         15.44,
+         1.52
+        ]
+       },
+       {
+        "sp": "Hacivat",
+        "t": "Çantana fotoğraf makinesi, güneş kremi ve güneş gözlüğü koy.",
+        "page": 157,
+        "r": [
+         12.46,
+         50.35,
+         64.0,
+         1.51
+        ]
+       },
+       {
+        "sp": "Karagöz",
+        "t": "Ne yapacağız Antalya’da.",
+        "page": 157,
+        "r": [
+         12.46,
+         51.96,
+         31.3,
+         1.52
+        ]
+       },
+       {
+        "sp": "Hacivat",
+        "t": "Tabii ki bol bol yüzeceğiz.",
+        "page": 157,
+        "r": [
+         12.46,
+         53.58,
+         31.11,
+         1.52
+        ]
+       },
+       {
+        "sp": "Karagöz",
+        "t": "Yüzecek miyiz?",
+        "page": 157,
+        "r": [
+         12.46,
+         55.2,
+         22.62,
+         1.51
+        ]
+       },
+       {
+        "sp": "Hacivat",
+        "t": "Evet.",
+        "page": 157,
+        "r": [
+         12.46,
+         56.81,
+         12.73,
+         1.52
+        ]
+       },
+       {
+        "sp": "Karagöz",
+        "t": "Ama ben yüzmeyi bilmiyorum ki!",
+        "page": 157,
+        "r": [
+         12.46,
+         58.43,
+         37.79,
+         1.52
+        ]
+       },
+       {
+        "sp": "Hacivat",
+        "t": "Nasıl? Az önce “Deniz tatilini çok severim.” dedin.",
+        "page": 157,
+        "r": [
+         12.46,
+         60.05,
+         52.21,
+         1.51
+        ]
+       },
+       {
+        "sp": "Karagöz",
+        "t": "“Deniz tatilini severim.” dedim. “Yüzme biliyorum.” demedim ki!",
+        "page": 157,
+        "r": [
+         12.46,
+         61.66,
+         64.91,
+         1.52
+        ]
+       },
+       {
+        "sp": "Hacivat",
+        "t": "Hay Allah’ım! Ben sana yüzme öğretirim, Karagöz’üm.",
+        "page": 157,
+        "r": [
+         12.46,
+         63.28,
+         55.98,
+         1.96
+        ]
+       }
+      ]
+     },
+     "parts": [
+      {
+       "page": 156,
+       "r": [
+        11,
+        37.6,
+        81,
+        51.4
+       ]
+      },
+      {
+       "page": 157,
+       "r": [
+        9,
+        6.8,
+        80,
+        60.2
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "157": {
+   "img": "img/dbt/157.jpg",
+   "activities": [
+    {
+     "id": "dbt157-3",
+     "label": "3. etkinlik",
+     "rect": [
+      9,
+      6.8,
+      80,
+      60.2
+     ],
+     "items": [],
+     "skip": true,
+     "alias": {
+      "page": 156,
+      "act": "dbt156-3"
+     }
+    },
+    {
+     "id": "dbt157-4a",
+     "label": "4. etkinlik (a)",
+     "rect": [
+      7,
+      67.4,
+      41,
+      17.8
+     ],
+     "items": [],
+     "audio": [
+      {
+       "code": "S.146",
+       "rect": [
+        35.46,
+        70.19,
+        10.16,
+        2.35
+       ]
+      }
+     ]
+    },
+    {
+     "id": "dbt157-4b",
+     "label": "4. etkinlik (b)",
+     "rect": [
+      49,
+      67.4,
+      43,
+      17.8
+     ],
+     "items": [
+      {
+       "type": "blank",
+       "line": [
+        52.4,
+        86.0,
+        75.3
+       ],
+       "text": "Deniz, kum, güneş,",
+       "g": "b",
+       "id": "dbt157-4b-1",
+       "room": [
+        51.39,
+        86.94
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        52.4,
+        86.0,
+        77.1
+       ],
+       "text": "Haydi gel bize eş.",
+       "g": "b",
+       "id": "dbt157-4b-2",
+       "room": [
+        51.3,
+        86.94
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        52.4,
+        86.0,
+        79.0
+       ],
+       "text": "Bir, iki, üç, dört, beş,",
+       "g": "b",
+       "id": "dbt157-4b-3",
+       "room": [
+        51.3,
+        86.94
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        52.4,
+        86.0,
+        80.8
+       ],
+       "text": "Tatil çok güzel kardeş!",
+       "g": "b",
+       "id": "dbt157-4b-4",
+       "room": [
+        51.3,
+        86.94
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

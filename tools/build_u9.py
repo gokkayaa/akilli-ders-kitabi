@@ -91,7 +91,7 @@ page(D, 'dk2', 112, [
 page(D, 'dk2', 113, [
     act('dk2-113-5', '5. etkinlik', [5, 3.4, 90, 18.6], [it for y, a, b in ((14.6, 'Iraklı', 'Düz ve uzun saçlı.'), (17.5, 'Kosovalı', 'Sarı saçlı.'), (20.4, 'Malili', 'Kıvırcık saçlı ve uzun boylu.')) for it in (B2(113, y, a, x=28, g=str(y)), B2(113, y, b, x=60, g=str(y)))]),
     act('dk2-113-6a', '6. etkinlik (a)', [5, 28.4, 90, 19.0], [B2(113, y, t, x=x, g=str(y)) for y, row in ((39.8, ('Nevruz Bayramı', "21 Mart'ta kutlarız.", 'Sümölök yaparız.')), (42.4, ('Ramazan Bayramı', 'Ramazandan sonra.', 'Büyükleri ziyaret ederiz.')), (45.1, ('Bağımsızlık Günü', "31 Ağustos'ta.", 'Konserlere gideriz.'))) for t, x in zip(row, (20, 50, 78))]),
-    act('dk2-113-6b', '6. etkinlik (b)', [4, 49.6, 92, 44.2], [B2(113, 57.2, 'Azamat', x=50, g='a', h=1.2), B2(113, 57.2, 'Emre', x=80, g='a', h=1.2), B2(113, 61.7, 'NEVRUZ BAYRAMINA DAVET', g='a'), B2(113, 61.0, '15.03.2027', x=80, g='a', h=1.5)]
+    act('dk2-113-6b', '6. etkinlik (b)', [4, 49.6, 92, 44.2], [LB(48.6, 60.4, 57.2, 'Azamat', g='a'), LB(74.6, 90.0, 57.2, 'Emre', g='a'), B2(113, 61.7, 'NEVRUZ BAYRAMINA DAVET', g='a'), B2(113, 61.0, '15.03.2027', x=80, g='a', h=1.5)]
         + LINES(B2, 113, (65.0, 68.3, 70.6, 72.8, 75.1, 77.4, 79.6, 81.9, 84.2, 86.4, 89.8), ('Sevgili Arkadaşım Emre,', "Nasılsın? Ben çok iyiyim. 21 Mart'ta Nevruz Bayramı var.", "Biz Nevruz'u Bişkek'te, Ala-Too Meydanı'nda kutlayacağız.", 'Orada konser, oyunlar ve yarışmalar olacak.', 'Annem evde sümölök yapacak.', 'Biz de ona yardım edeceğiz.', 'Akşam hep birlikte yemek yiyeceğiz.',
             'Seni de bu bayrama davet ediyorum. Gelir misin?', 'Birlikte çok eğleneceğiz.', 'Cevabını bekliyorum.', 'Arkadaşın Azamat.'), g='a')),
 ])
@@ -138,7 +138,7 @@ page(D, 'dk2', 120, [
 ])
 page(D, 'dk2', 121, [
     act('dk2-121-1a', 'Yazma 1 (a)', [3, 9.6, 92, 27.4]),
-    act('dk2-121-1b', 'Yazma 1 (b)', [4, 38.4, 92, 25.4], [B2(121, 45.9, 'Azamat', x=50, g='a', h=1.2), B2(121, 45.9, 'İzo', x=80, g='a', h=1.2), B2(121, 50.1, 'Sevgili Arkadaşım İzo,', g='a'), B2(121, 49.6, '26.04.2022', x=80, g='a', h=1.5)]
+    act('dk2-121-1b', 'Yazma 1 (b)', [4, 38.4, 92, 25.4], [LB(48.6, 60.4, 45.9, 'Azamat', g='a'), LB(74.6, 90.0, 45.9, 'İzo', g='a'), B2(121, 50.1, 'Sevgili Arkadaşım İzo,', g='a'), B2(121, 49.6, '26.04.2022', x=80, g='a', h=1.5)]
         + LINES(B2, 121, (53.4, 55.7, 58.0, 61.3), ('Davetin için çok teşekkür ederim. Doğum gününe mutlaka geleceğim.', 'Çünkü sen benim en iyi arkadaşımsın. Uzay gemini de çok merak ediyorum.', 'Sana güzel bir hediye getireceğim. İyi ki doğdun!', 'Görüşmek üzere. Arkadaşın Azamat.'), g='a')),
     act('dk2-121-2', 'Yazma 2', [5, 64.6, 90, 28.8], LINES(B2, 121, (85.3, 87.6, 89.8, 92.1), ('Ben doğum gününe gitmeyi tercih ederim.', 'Çünkü doğum günleri çok eğlenceli.', 'Orada arkadaşlarımla oyun oynayacağım ve pasta yiyeceğim.', 'Arkadaşıma güzel bir hediye vereceğim.'), g='a')),
 ])
@@ -166,7 +166,7 @@ UP, DN = (34.85, 36.85, 38.8, 40.8, 42.75), (55.2, 57.2, 59.2, 61.2, 63.15)
 def BOXT(x0, x1, ys, t, g): return [LB(x0, x1, y, s, g=g) for y, s in zip(ys, t.split('|'))]
 page(T, 'dbt', 136, [
     act('dbt136-3', '3. etkinlik', [11, 6.8, 81, 19.0]),
-    act('dbt136-4a', '4. etkinlik (a)', [11, 27.8, 81, 38.0], BOXT(14.2, 28.0, UP, "İki hafta önce|Isık Göl'e|gittim.", '1') + BOXT(24.4, 38.0, DN, 'İki gün önce|futbol|oynadım.', '2') + BOXT(34.4, 48.0, UP, 'Dün|kitap|okudum.', '3') + BOXT(44.3, 57.9, DN, 'Şimdi|ders|çalışıyorum.', '4')
+    act('dbt136-4a', '4. etkinlik (a)', [11, 27.8, 81, 38.0], BOXT(14.2, 28.0, UP, "İki hafta önce|Issık Göl'e|gittim.", '1') + BOXT(24.4, 38.0, DN, 'İki gün önce|futbol|oynadım.', '2') + BOXT(34.4, 48.0, UP, 'Dün|kitap|okudum.', '3') + BOXT(44.3, 57.9, DN, 'Şimdi|ders|çalışıyorum.', '4')
         + BOXT(54.5, 68.1, UP, 'Yarın|sinemaya|gideceğim.', '5') + BOXT(64.2, 78.3, DN, 'İki gün sonra|pikniğe|gideceğim.', '6') + BOXT(74.9, 88.5, UP, "İki hafta sonra|Oş'a|gideceğim.", '7')),
     act('dbt136-4b', '4. etkinlik (b)', [11, 67.4, 81, 23.0], [BT(136, 76.5, 'Ben iki gün önce arkadaşlarımla futbol oynadım.'), BT(136, 82.6, 'Ben şimdi ders çalışıyorum.'), BT(136, 88.6, 'Ben yarın sinemaya gideceğim.')]),
 ])
