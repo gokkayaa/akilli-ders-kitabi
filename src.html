@@ -470,7 +470,7 @@ const SERIES = {
   dk:  {name:'Ders Kitabı 1', color:'#f07d1a', classes:['7A','7B','7C','7D'], start:16},
   dk2: {name:'Ders Kitabı 2', color:'#8e3fb0', classes:['7E','7F','8A','8B','8C'], start:7}
 };
-const DATA = {dk:['dk', 'dk-u2', 'dk-u3', 'dk-u4'], dk2:['dk2', 'dk2-u7', 'dk2-u8'], dbt:['dbt', 'dbt-u2', 'dbt-u3', 'dbt-u4', 'dbt-u6', 'dbt-u7', 'dbt-u8']};
+const DATA = {dk:['dk', 'dk-u2', 'dk-u3', 'dk-u4', 'dk-u5'], dk2:['dk2', 'dk2-u7', 'dk2-u8'], dbt:['dbt', 'dbt-u2', 'dbt-u3', 'dbt-u4', 'dbt-u5', 'dbt-u6', 'dbt-u7', 'dbt-u8']};
 const BOOK_TITLE = {dk:'Ders Kitabı 1', dk2:'Ders Kitabı 2', dbt:'Dil Bilgisi ve Telaffuz'};
 const BOOK_COLOR = {dk:'#f07d1a', dk2:'#8e3fb0', dbt:'#3a9a8f'};
 const allClasses = () => Object.values(SERIES).flatMap(x => x.classes);
@@ -594,7 +594,7 @@ function buildPage(book, n, inZoom){
         } else if(it.type === 'text'){
           const [x,y,w,h] = it.rect;
           const s = ansSpan(it.text, g, inZoom); s.classList.add('box'); if(it.align === 'l') s.classList.add('l');
-          s.dataset.box = h;
+          s.dataset.box = h; if(it.color) s.style.color = it.color;
           Object.assign(s.style,{left:x+'%', top:y+'%', width:w+'%', height:h+'%'});
           el.appendChild(s);
           textAt = textAt || (it.align === 'l' ? [x + .9, y + h/2] : [x + w/2, y + h/2]);
@@ -604,7 +604,7 @@ function buildPage(book, n, inZoom){
             ? `M${x1} ${U(y1).toFixed(2)} Q${((x1+x2)/2+.6).toFixed(2)} ${((U(y1)+U(y2))/2-1).toFixed(2)} ${x2} ${U(y2).toFixed(2)}`
             : `M${x1} ${U(y1).toFixed(2)} L${x2} ${U(y2).toFixed(2)}`;
           const pe = mk('path', {d, pathLength:100}, g, it.type === 'uline' ? (it.blue ? 'ul bl' : 'ul') : '');
-          if(it.type === 'line' && col) pe.style.stroke = col;
+          if(it.color || (it.type === 'line' && col)) pe.style.stroke = it.color || col;
           if(it.type === 'line'){ keep = true; dotAt = dotAt || it.dot || it.from; }
           else gives = true;
         } else if(it.type === 'check'){

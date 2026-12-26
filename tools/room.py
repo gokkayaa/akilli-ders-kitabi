@@ -15,10 +15,10 @@ def rooms(img, B, areas):
         ref = np.median(band[:, px(x0 + .3):px(x1 - .3) + 1], axis=1)      # row by row: a border above the dots is not an obstacle
         near = areas(act, x0, y)
         lo, hi = max(near[0] + .3, x0 - MAXL), min(near[0] + near[2] - .3, x1 + MAXR)
-        for o, _ in B:                                   # another answer on the same line
+        for o, _ in B:                                   # another answer on the same line: the space between them is shared
             if o is it or abs(o['line'][2] - y) > 1.7: continue
-            if o['line'][0] >= x1 - .3: hi = min(hi, o['line'][0] - .5)
-            elif o['line'][1] <= x0 + .3: lo = max(lo, o['line'][1] + .5)
+            if o['line'][0] >= x1 - .3: hi = min(hi, max(x1, (x1 + o['line'][0]) / 2 - .25))
+            elif o['line'][1] <= x0 + .3: lo = max(lo, min(x0, (x0 + o['line'][1]) / 2 + .25))
         def walk(x, end, step):
             i, e = px(x), px(end)
             while (i - e) * step < 0:

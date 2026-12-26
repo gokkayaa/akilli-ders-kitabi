@@ -1,0 +1,3212 @@
+{
+ "id": "dbt-u5",
+ "title": "Dil Bilgisi ve Telaffuz Kitabı",
+ "aspect": 0.6669,
+ "units": [
+  {
+   "no": 5,
+   "title": "Benim Şehrim",
+   "from": 74,
+   "to": 91
+  }
+ ],
+ "pages": {
+  "74": {
+   "img": "img/dbt/074.jpg",
+   "activities": []
+  },
+  "75": {
+   "img": "img/dbt/075.jpg",
+   "activities": [
+    {
+     "id": "dbt75-1",
+     "label": "1. etkinlik",
+     "rect": [
+      9,
+      19.4,
+      80,
+      47.0
+     ],
+     "items": [],
+     "audio": [
+      {
+       "code": "S.069",
+       "rect": [
+        50.45,
+        20.16,
+        10.16,
+        2.35
+       ]
+      }
+     ],
+     "role": {
+      "chars": [
+       "Temel",
+       "İzo"
+      ],
+      "lines": [
+       {
+        "sp": "Temel",
+        "t": "Merhaba İzo. Burada ne yapıyorsun?",
+        "page": 75,
+        "r": [
+         11.58,
+         42.69,
+         33.26,
+         3.58
+        ]
+       },
+       {
+        "sp": "İzo",
+        "t": "Merhaba Temel. Haritada kitapçıyı arıyorum. Kitapçı nerede?",
+        "page": 75,
+        "r": [
+         11.58,
+         46.34,
+         34.77,
+         3.58
+        ]
+       },
+       {
+        "sp": "Temel",
+        "t": "Bak, burada. Kitapçı, caminin yanında.",
+        "page": 75,
+        "r": [
+         11.58,
+         49.99,
+         32.76,
+         3.58
+        ]
+       },
+       {
+        "sp": "İzo",
+        "t": "Kitapçı çok uzak mı?",
+        "page": 75,
+        "r": [
+         11.58,
+         53.64,
+         22.62,
+         1.96
+        ]
+       },
+       {
+        "sp": "Temel",
+        "t": "Hayır, uzak değil, çok yakın.",
+        "page": 75,
+        "r": [
+         11.58,
+         55.68,
+         31.3,
+         1.96
+        ]
+       },
+       {
+        "sp": "İzo",
+        "t": "Parktan kitapçıya kadar kaç metre?",
+        "page": 75,
+        "r": [
+         11.58,
+         57.71,
+         28.97,
+         3.58
+        ]
+       },
+       {
+        "sp": "Temel",
+        "t": "Parktan kitapçıya kadar 500 metre.",
+        "page": 75,
+        "r": [
+         11.58,
+         61.36,
+         31.84,
+         3.58
+        ]
+       },
+       {
+        "sp": "İzo",
+        "t": "Peki kitapçıya nasıl giderim?",
+        "page": 75,
+        "r": [
+         51.89,
+         45.82,
+         29.58,
+         1.96
+        ]
+       },
+       {
+        "sp": "Temel",
+        "t": "Önce parktan trafik ışıklarına kadar düz ilerle. Sonra yaya geçidinden karşıya geç. Daha sonra sola dön ve 200 metre yürü. Kitapçı orada. Aa! Çok kolay. Kitapçıya kadar",
+        "page": 75,
+        "r": [
+         51.89,
+         47.85,
+         33.8,
+         6.78
+        ]
+       },
+       {
+        "sp": "İzo",
+        "t": "Aa! Çok kolay. Kitapçıya kadar beraber yürüyelim mi?",
+        "page": 75,
+        "r": [
+         51.89,
+         54.73,
+         31.03,
+         3.58
+        ]
+       },
+       {
+        "sp": "Temel",
+        "t": "Olur. Yürüyelim İzo.",
+        "page": 75,
+        "r": [
+         51.89,
+         58.38,
+         24.23,
+         1.96
+        ]
+       },
+       {
+        "sp": "İzo",
+        "t": "Teşekkür ederim.",
+        "page": 75,
+        "r": [
+         51.89,
+         60.42,
+         19.58,
+         1.96
+        ]
+       },
+       {
+        "sp": "Temel",
+        "t": "Rica ederim.",
+        "page": 75,
+        "r": [
+         51.89,
+         62.45,
+         18.08,
+         1.96
+        ]
+       }
+      ]
+     },
+     "parts": [
+      {
+       "page": 75,
+       "r": [
+        9,
+        19.4,
+        38.6,
+        47.0
+       ]
+      },
+      {
+       "page": 75,
+       "r": [
+        49,
+        19.4,
+        40,
+        47.0
+       ]
+      }
+     ]
+    },
+    {
+     "id": "dbt75-2",
+     "label": "2. etkinlik",
+     "rect": [
+      9,
+      66.6,
+      80,
+      23.2
+     ],
+     "items": [
+      {
+       "type": "blank",
+       "line": [
+        50.35,
+        84.32,
+        85.69
+       ],
+       "text": "Evden parka kadar",
+       "g": "a",
+       "id": "dbt75-2-1",
+       "room": [
+        48.66,
+        85.97
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        50.35,
+        84.32,
+        88.1
+       ],
+       "text": "bisikletle gidiyorum.",
+       "g": "a",
+       "id": "dbt75-2-2",
+       "room": [
+        48.04,
+        86.67
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "76": {
+   "img": "img/dbt/076.jpg",
+   "activities": [
+    {
+     "id": "dbt76-3",
+     "label": "3. etkinlik",
+     "rect": [
+      11,
+      11.6,
+      81,
+      41.4
+     ],
+     "items": []
+    },
+    {
+     "id": "dbt76-4",
+     "label": "4. etkinlik",
+     "rect": [
+      11,
+      53.0,
+      81,
+      39.0
+     ],
+     "items": [
+      {
+       "type": "blank",
+       "line": [
+        14.23,
+        88.63,
+        88.51
+       ],
+       "text": "Önce düz yürü ve sola dön. Kütüphaneye kadar git. Yaya geçidinden",
+       "g": "1",
+       "id": "dbt76-4-1",
+       "room": [
+        13.15,
+        89.23
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        14.23,
+        88.63,
+        90.1
+       ],
+       "text": "karşıya geç. Sonra sola dön. Okul, müzenin yanında.",
+       "g": "1",
+       "id": "dbt76-4-2",
+       "room": [
+        13.15,
+        89.23
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        11.72,
+        86.08,
+        11.72
+       ],
+       "text": "Önce düz yürü ve sola dön. Kütüphaneye kadar git. Sonra tekrar sola dön.",
+       "g": "2",
+       "page": 77,
+       "id": "dbt76-4-3",
+       "room": [
+        9.3,
+        88.7
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        11.72,
+        86.08,
+        13.31
+       ],
+       "text": "Postaneye kadar yürü. Banka, postanenin yanında.",
+       "g": "2",
+       "page": 77,
+       "id": "dbt76-4-4",
+       "room": [
+        9.3,
+        88.7
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        11.72,
+        86.08,
+        19.36
+       ],
+       "text": "Önce düz yürü ve sola dön. Müzeye kadar git. Sonra yaya geçidinden",
+       "g": "3",
+       "page": 77,
+       "id": "dbt76-4-5",
+       "room": [
+        9.3,
+        88.7
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        11.72,
+        86.08,
+        20.95
+       ],
+       "text": "sağ tarafa geç. Eczane, parkın yanında.",
+       "g": "3",
+       "page": 77,
+       "id": "dbt76-4-6",
+       "room": [
+        9.3,
+        88.7
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        11.72,
+        86.08,
+        27.06
+       ],
+       "text": "Önce düz yürü ve sola dön. Müzeye kadar git. Sonra tekrar sola dön.",
+       "g": "4",
+       "page": 77,
+       "id": "dbt76-4-7",
+       "room": [
+        9.3,
+        88.7
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        11.72,
+        86.08,
+        28.64
+       ],
+       "text": "Okula kadar yürü. Hastane, okulun yanında.",
+       "g": "4",
+       "page": 77,
+       "id": "dbt76-4-8",
+       "room": [
+        9.3,
+        88.7
+       ]
+      }
+     ],
+     "tiles": [
+      [
+       11,
+       53.0,
+       81,
+       39.0
+      ],
+      {
+       "r": [
+        9,
+        6.8,
+        80,
+        23.4
+       ],
+       "page": 77
+      }
+     ],
+     "parts": [
+      {
+       "page": 76,
+       "r": [
+        11,
+        53.0,
+        81,
+        39.0
+       ]
+      },
+      {
+       "page": 77,
+       "r": [
+        9,
+        6.8,
+        80,
+        23.4
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "77": {
+   "img": "img/dbt/077.jpg",
+   "activities": [
+    {
+     "id": "dbt77-4",
+     "label": "4. etkinlik",
+     "rect": [
+      9,
+      6.8,
+      80,
+      23.4
+     ],
+     "items": [],
+     "skip": true,
+     "alias": {
+      "page": 76,
+      "act": "dbt76-4"
+     }
+    },
+    {
+     "id": "dbt77-5",
+     "label": "5. etkinlik",
+     "rect": [
+      9,
+      31.6,
+      80,
+      54.0
+     ],
+     "items": [
+      {
+       "type": "blank",
+       "line": [
+        11.72,
+        86.08,
+        71.65
+       ],
+       "text": "Ben evden çıkarım ve sağa dönerim.",
+       "g": "a",
+       "id": "dbt77-5-1",
+       "room": [
+        9.3,
+        88.7
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        11.72,
+        86.08,
+        73.82
+       ],
+       "text": "Evden parka kadar düz yürürüm.",
+       "g": "a",
+       "id": "dbt77-5-2",
+       "room": [
+        9.3,
+        88.7
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        11.72,
+        86.08,
+        76.06
+       ],
+       "text": "Sonra yaya geçidinden karşıya geçerim.",
+       "g": "a",
+       "id": "dbt77-5-3",
+       "room": [
+        9.3,
+        88.7
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        11.72,
+        86.08,
+        78.23
+       ],
+       "text": "Daha sonra sola dönerim.",
+       "g": "a",
+       "id": "dbt77-5-4",
+       "room": [
+        9.3,
+        88.7
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        11.72,
+        86.08,
+        80.46
+       ],
+       "text": "Marketten okula kadar 100 metre yürürüm.",
+       "g": "a",
+       "id": "dbt77-5-5",
+       "room": [
+        9.3,
+        88.7
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        11.72,
+        86.08,
+        82.64
+       ],
+       "text": "Okulum, kütüphanenin yanında.",
+       "g": "a",
+       "id": "dbt77-5-6",
+       "room": [
+        9.3,
+        88.7
+       ]
+      }
+     ],
+     "parts": [
+      {
+       "page": 77,
+       "r": [
+        9,
+        31.6,
+        80,
+        35.6
+       ]
+      },
+      {
+       "page": 77,
+       "r": [
+        9,
+        67.4,
+        80,
+        18.0
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "78": {
+   "img": "img/dbt/078.jpg",
+   "activities": [
+    {
+     "id": "dbt78-1",
+     "label": "1. etkinlik",
+     "rect": [
+      11,
+      20.8,
+      81,
+      47.8
+     ],
+     "items": [],
+     "audio": [
+      {
+       "code": "S.070",
+       "rect": [
+        53.26,
+        21.64,
+        10.16,
+        2.35
+       ]
+      }
+     ],
+     "role": {
+      "chars": [
+       "İzo",
+       "Öğretmen",
+       "Müdür"
+      ],
+      "lines": [
+       {
+        "sp": "İzo",
+        "t": "İyi günler. Müdür Bey’le görüşebilir miyim?",
+        "page": 78,
+        "r": [
+         14.08,
+         47.57,
+         35.03,
+         3.58
+        ]
+       },
+       {
+        "sp": "Öğretmen",
+        "t": "Tabii ki. Müdür Bey’in odası ikinci katta.",
+        "page": 78,
+        "r": [
+         14.08,
+         51.22,
+         34.85,
+         3.58
+        ]
+       },
+       {
+        "sp": "İzo",
+        "t": "Peki, nasıl gidebilirim?",
+        "page": 78,
+        "r": [
+         14.08,
+         54.87,
+         24.09,
+         1.96
+        ]
+       },
+       {
+        "sp": "Öğretmen",
+        "t": "Önce merdivenlerden yukarıya çık. Sonra sağa dön. Müdür Bey sağdaki birinci odada.",
+        "page": 78,
+        "r": [
+         14.08,
+         56.9,
+         34.63,
+         5.2
+        ]
+       },
+       {
+        "sp": "İzo",
+        "t": "Teşekkür ederim.",
+        "page": 78,
+        "r": [
+         14.08,
+         62.17,
+         19.58,
+         1.96
+        ]
+       },
+       {
+        "sp": "Öğretmen",
+        "t": "Rica ederim.",
+        "page": 78,
+        "r": [
+         14.08,
+         64.2,
+         21.48,
+         1.96
+        ]
+       },
+       {
+        "sp": "İzo",
+        "t": "Merhaba Müdür Bey. Benim adım İzo.",
+        "page": 78,
+        "r": [
+         54.39,
+         44.08,
+         33.86,
+         3.58
+        ]
+       },
+       {
+        "sp": "Müdür",
+        "t": "Merhaba İzo. Hoş geldin. Nasıl yardımcı olabilirim?",
+        "page": 78,
+        "r": [
+         54.39,
+         47.73,
+         29.37,
+         3.58
+        ]
+       },
+       {
+        "sp": "İzo",
+        "t": "Hoş bulduk. Ben hafta sonları bu okuldaki resim kursuna katılabilir miyim?",
+        "page": 78,
+        "r": [
+         54.39,
+         51.38,
+         32.74,
+         5.2
+        ]
+       },
+       {
+        "sp": "Müdür",
+        "t": "Elbette katılabilirsin. Resim sınıfımızı görmek ister misin?",
+        "page": 78,
+        "r": [
+         54.39,
+         56.64,
+         31.36,
+         3.58
+        ]
+       },
+       {
+        "sp": "İzo",
+        "t": "Evet, çok isterim.",
+        "page": 78,
+        "r": [
+         54.39,
+         60.29,
+         19.39,
+         1.96
+        ]
+       },
+       {
+        "sp": "Müdür",
+        "t": "Resim kursumuz üçüncü kattaki büyük sınıfta oluyor. Haydi, üst kata çıkalım.",
+        "page": 78,
+        "r": [
+         54.39,
+         62.33,
+         34.38,
+         5.2
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": "dbt78-2",
+     "label": "2. etkinlik",
+     "rect": [
+      11,
+      72.6,
+      81,
+      16.4
+     ],
+     "items": []
+    }
+   ]
+  },
+  "79": {
+   "img": "img/dbt/079.jpg",
+   "activities": [
+    {
+     "id": "dbt79-3",
+     "label": "3. etkinlik",
+     "rect": [
+      9,
+      11.6,
+      80,
+      47.4
+     ],
+     "items": []
+    },
+    {
+     "id": "dbt79-4a",
+     "label": "4. etkinlik (a)",
+     "rect": [
+      9,
+      60.6,
+      80,
+      32.6
+     ],
+     "items": [
+      {
+       "type": "blank",
+       "line": [
+        27.18,
+        70.88,
+        81.11
+       ],
+       "text": "Ayşe çantadaki kitabı veriyor.",
+       "id": "dbt79-4a-1",
+       "room": [
+        13.18,
+        88.7
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        27.18,
+        70.88,
+        91.39
+       ],
+       "text": "Okuldaki öğrenciler öğle yemeği yiyorlar.",
+       "id": "dbt79-4a-2",
+       "room": [
+        13.18,
+        88.7
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "80": {
+   "img": "img/dbt/080.jpg",
+   "activities": [
+    {
+     "id": "dbt80-4b",
+     "label": "4. etkinlik (b)",
+     "rect": [
+      11,
+      6.8,
+      81,
+      17.8
+     ],
+     "items": [
+      {
+       "type": "blank",
+       "line": [
+        54.01,
+        88.81,
+        18.54
+       ],
+       "text": "Okuldaki kütüphanede ders çalışıyorum.",
+       "id": "dbt80-4b-1",
+       "room": [
+        52.18,
+        91.7
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        54.01,
+        88.81,
+        22.59
+       ],
+       "text": "Dedem bahçedeki yaprakları süpürüyor.",
+       "id": "dbt80-4b-2",
+       "room": [
+        52.09,
+        91.7
+       ]
+      }
+     ]
+    },
+    {
+     "id": "dbt80-5",
+     "label": "5. etkinlik",
+     "rect": [
+      11,
+      26.4,
+      81,
+      61.0
+     ],
+     "items": [
+      {
+       "type": "blank",
+       "line": [
+        54.01,
+        88.81,
+        68.83
+       ],
+       "text": "Soldaki kapı kapalı.",
+       "id": "dbt80-5-1",
+       "room": [
+        52.18,
+        91.7
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        54.01,
+        88.81,
+        72.88
+       ],
+       "text": "Vazodaki çiçekler çok güzel.",
+       "id": "dbt80-5-2",
+       "room": [
+        52.0,
+        91.7
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        54.01,
+        88.81,
+        77.0
+       ],
+       "text": "Sınıftaki öğrenciler ders dinliyorlar.",
+       "id": "dbt80-5-3",
+       "room": [
+        52.0,
+        91.7
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        54.01,
+        88.81,
+        81.11
+       ],
+       "text": "Yataktaki çocuk uyuyor.",
+       "id": "dbt80-5-4",
+       "room": [
+        52.18,
+        91.7
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        54.01,
+        88.81,
+        85.16
+       ],
+       "text": "Kütüphanedeki çocuk ders çalışıyor.",
+       "id": "dbt80-5-5",
+       "room": [
+        52.0,
+        91.7
+       ]
+      }
+     ],
+     "parts": [
+      {
+       "page": 80,
+       "r": [
+        11,
+        26.4,
+        81,
+        33.4
+       ]
+      },
+      {
+       "page": 80,
+       "r": [
+        11,
+        60.6,
+        81,
+        27.0
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "81": {
+   "img": "img/dbt/081.jpg",
+   "activities": [
+    {
+     "id": "dbt81-1",
+     "label": "1. etkinlik",
+     "rect": [
+      9,
+      12.6,
+      80,
+      20.8
+     ],
+     "items": [],
+     "audio": [
+      {
+       "code": "S.071",
+       "rect": [
+        32.34,
+        13.48,
+        10.16,
+        2.35
+       ]
+      }
+     ]
+    },
+    {
+     "id": "dbt81-2",
+     "label": "2. etkinlik",
+     "rect": [
+      9,
+      33.6,
+      80,
+      37.0
+     ],
+     "items": [],
+     "audio": [
+      {
+       "code": "S.072",
+       "rect": [
+        37.58,
+        34.43,
+        10.16,
+        2.35
+       ]
+      }
+     ]
+    },
+    {
+     "id": "dbt81-3",
+     "label": "3. etkinlik",
+     "rect": [
+      9,
+      72.6,
+      80,
+      16.4
+     ],
+     "items": [],
+     "audio": [
+      {
+       "code": "S.073",
+       "rect": [
+        53.36,
+        73.73,
+        10.16,
+        2.35
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "82": {
+   "img": "img/dbt/082.jpg",
+   "activities": [
+    {
+     "id": "dbt82-4",
+     "label": "4. etkinlik",
+     "rect": [
+      11,
+      6.8,
+      81,
+      52.0
+     ],
+     "items": [],
+     "audio": [
+      {
+       "code": "S.074",
+       "rect": [
+        53.5,
+        7.19,
+        10.16,
+        2.35
+       ]
+      }
+     ],
+     "role": {
+      "chars": [
+       "Hacivat",
+       "Karagöz"
+      ],
+      "lines": [
+       {
+        "sp": "Hacivat",
+        "t": "Merhaba Karagöz’üm.",
+        "page": 82,
+        "r": [
+         14.36,
+         15.29,
+         28.09,
+         1.52
+        ]
+       },
+       {
+        "sp": "Karagöz",
+        "t": "Merhaba Hacı Cavcav. Nereden geliyorsun?",
+        "page": 82,
+        "r": [
+         14.36,
+         16.91,
+         36.69,
+         3.13
+        ]
+       },
+       {
+        "sp": "Hacivat",
+        "t": "Hastaneden geliyorum Karagöz’üm.",
+        "page": 82,
+        "r": [
+         14.36,
+         20.14,
+         40.27,
+         1.52
+        ]
+       },
+       {
+        "sp": "Karagöz",
+        "t": "Aa! Hayırdır, hasta mısın?",
+        "page": 82,
+        "r": [
+         14.36,
+         21.76,
+         31.43,
+         1.52
+        ]
+       },
+       {
+        "sp": "Hacivat",
+        "t": "Evet, biraz hastayım.",
+        "page": 82,
+        "r": [
+         14.36,
+         23.38,
+         26.75,
+         1.51
+        ]
+       },
+       {
+        "sp": "Karagöz",
+        "t": "Çok geçmiş olsun Hacı Cavcav! Peki şimdi nereye gidiyorsun?",
+        "page": 82,
+        "r": [
+         14.36,
+         24.99,
+         41.04,
+         3.14
+        ]
+       },
+       {
+        "sp": "Hacivat",
+        "t": "Eczaneye gidiyorum. Eczaneden ilaç alacağım.",
+        "page": 82,
+        "r": [
+         14.36,
+         28.23,
+         40.54,
+         3.13
+        ]
+       },
+       {
+        "sp": "Karagöz",
+        "t": "Topaç mı? Ne topacı?",
+        "page": 82,
+        "r": [
+         14.36,
+         31.46,
+         28.05,
+         1.52
+        ]
+       },
+       {
+        "sp": "Hacivat",
+        "t": "Topaç değil Karagöz’üm. İlaç diyorum, ilaç.",
+        "page": 82,
+        "r": [
+         14.36,
+         33.08,
+         46.48,
+         1.51
+        ]
+       },
+       {
+        "sp": "Karagöz",
+        "t": "Hımm, tamam anladım Hacı Cavcav.",
+        "page": 82,
+        "r": [
+         14.36,
+         34.69,
+         41.09,
+         1.96
+        ]
+       },
+       {
+        "sp": "Karagöz",
+        "t": "Peki, eczane nerede?",
+        "page": 82,
+        "r": [
+         14.36,
+         42.33,
+         27.5,
+         1.52
+        ]
+       },
+       {
+        "sp": "Hacivat",
+        "t": "Eczane, postanenin yanında.",
+        "page": 82,
+        "r": [
+         14.36,
+         43.95,
+         33.73,
+         1.52
+        ]
+       },
+       {
+        "sp": "Karagöz",
+        "t": "Hangi pastanenin yanında?",
+        "page": 82,
+        "r": [
+         14.36,
+         45.57,
+         33.15,
+         1.51
+        ]
+       },
+       {
+        "sp": "Hacivat",
+        "t": "Pastane değil Karagöz’üm. Postane, postane. 2. Cadde’deki postane.",
+        "page": 82,
+        "r": [
+         14.36,
+         47.18,
+         40.51,
+         3.14
+        ]
+       },
+       {
+        "sp": "Karagöz",
+        "t": "Anladım Hacı Cavcav. Peki, eczaneye kadar beraber yürüyelim mi?",
+        "page": 82,
+        "r": [
+         14.36,
+         50.42,
+         41.72,
+         3.13
+        ]
+       },
+       {
+        "sp": "Hacivat",
+        "t": "Tamam Karagöz’üm, yürüyelim. Yolda sohbet ederiz.",
+        "page": 82,
+        "r": [
+         14.36,
+         53.65,
+         42.05,
+         3.58
+        ]
+       }
+      ]
+     },
+     "parts": [
+      {
+       "page": 82,
+       "r": [
+        11,
+        6.8,
+        81,
+        33.0
+       ]
+      },
+      {
+       "page": 82,
+       "r": [
+        11,
+        39.8,
+        81,
+        19.0
+       ]
+      }
+     ]
+    },
+    {
+     "id": "dbt82-5a",
+     "label": "5. etkinlik (a)",
+     "rect": [
+      11,
+      61.4,
+      39.6,
+      22.4
+     ],
+     "items": [
+      {
+       "type": "blank",
+       "line": [
+        19.82,
+        42.56,
+        79.52
+       ],
+       "text": "Resim sınıfı.",
+       "id": "dbt82-5a-1",
+       "h": 1.5,
+       "room": [
+        13.41,
+        48.43
+       ]
+      }
+     ],
+     "audio": [
+      {
+       "code": "S.075",
+       "rect": [
+        37.34,
+        64.0,
+        10.16,
+        2.35
+       ]
+      }
+     ]
+    },
+    {
+     "id": "dbt82-5b",
+     "label": "5. etkinlik (b)",
+     "rect": [
+      51,
+      61.4,
+      41,
+      22.4
+     ],
+     "items": [
+      {
+       "type": "blank",
+       "line": [
+        54.8,
+        88.4,
+        73.2
+       ],
+       "text": "Evimin yanında,",
+       "g": "b",
+       "id": "dbt82-5b-1",
+       "room": [
+        53.68,
+        89.32
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        54.8,
+        88.4,
+        75.1
+       ],
+       "text": "Okulumun arkasında.",
+       "g": "b",
+       "id": "dbt82-5b-2",
+       "room": [
+        53.68,
+        89.32
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        54.8,
+        88.4,
+        76.9
+       ],
+       "text": "Orada top oynarız.",
+       "g": "b",
+       "id": "dbt82-5b-3",
+       "room": [
+        53.68,
+        89.32
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        54.8,
+        88.4,
+        78.75
+       ],
+       "text": "Bil bakalım arkadaşım!",
+       "g": "b",
+       "id": "dbt82-5b-4",
+       "room": [
+        53.68,
+        89.32
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        54.8,
+        88.4,
+        80.6
+       ],
+       "text": "Park.",
+       "g": "b",
+       "id": "dbt82-5b-5",
+       "room": [
+        53.68,
+        89.32
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "83": {
+   "img": "img/dbt/083.jpg",
+   "activities": [
+    {
+     "id": "dbt83-1",
+     "label": "1. etkinlik",
+     "rect": [
+      9,
+      21.8,
+      80,
+      51.2
+     ],
+     "items": [],
+     "audio": [
+      {
+       "code": "S.076",
+       "rect": [
+        50.71,
+        22.51,
+        10.16,
+        2.35
+       ]
+      }
+     ],
+     "role": {
+      "chars": [
+       "Temel",
+       "İzo",
+       "Dursun"
+      ],
+      "lines": [
+       {
+        "sp": "Temel",
+        "t": "İzo, senin uzay aracının adı ne?",
+        "page": 83,
+        "r": [
+         11.74,
+         31.07,
+         34.59,
+         1.51
+        ]
+       },
+       {
+        "sp": "İzo",
+        "t": "Benim uzay aracımın adı Anka Kuşu.",
+        "page": 83,
+        "r": [
+         11.74,
+         32.68,
+         36.73,
+         1.52
+        ]
+       },
+       {
+        "sp": "Temel",
+        "t": "Oo, çok ilginç bir isim! Peki, Anka Kuşu mu daha hızlı, uçak mı?",
+        "page": 83,
+        "r": [
+         11.74,
+         34.3,
+         36.14,
+         3.13
+        ]
+       },
+       {
+        "sp": "İzo",
+        "t": "Anka Kuşu uçaktan daha hızlı. Çünkü o bir uzay aracı. Peki, Dünya’da hangi ulaşım araçları var?",
+        "page": 83,
+        "r": [
+         11.74,
+         37.53,
+         38.88,
+         4.75
+        ]
+       },
+       {
+        "sp": "Temel",
+        "t": "Dünya’da tren, metro, gemi, vapur, otobüs ve uçak var.",
+        "page": 83,
+        "r": [
+         11.74,
+         42.38,
+         36.9,
+         3.14
+        ]
+       },
+       {
+        "sp": "İzo",
+        "t": "En hızlı ulaşım aracı hangisi?",
+        "page": 83,
+        "r": [
+         11.74,
+         45.62,
+         30.04,
+         1.51
+        ]
+       },
+       {
+        "sp": "Temel",
+        "t": "En hızlı ulaşım aracı, uçak.",
+        "page": 83,
+        "r": [
+         11.74,
+         47.23,
+         30.45,
+         1.96
+        ]
+       },
+       {
+        "sp": "Dursun",
+        "t": "İzo, sen Uzay’da okula ne ile gidersin?",
+        "page": 83,
+        "r": [
+         11.74,
+         54.01,
+         38.82,
+         3.13
+        ]
+       },
+       {
+        "sp": "İzo",
+        "t": "Ben okula uzay bisikletiyle giderim.",
+        "page": 83,
+        "r": [
+         11.74,
+         57.24,
+         35.5,
+         1.52
+        ]
+       },
+       {
+        "sp": "Dursun",
+        "t": "Ben de okula otobüsle giderim. Uzay bisikleti mi, otobüs mü daha yavaş?",
+        "page": 83,
+        "r": [
+         11.74,
+         58.86,
+         37.13,
+         3.13
+        ]
+       },
+       {
+        "sp": "İzo",
+        "t": "Uzay bisikleti, otobüsten daha yavaş.",
+        "page": 83,
+        "r": [
+         11.74,
+         62.09,
+         37.22,
+         1.52
+        ]
+       },
+       {
+        "sp": "Dursun",
+        "t": "Uzay bisikleti nasıl bir araç?",
+        "page": 83,
+        "r": [
+         11.74,
+         63.71,
+         32.77,
+         1.52
+        ]
+       },
+       {
+        "sp": "İzo",
+        "t": "Uzay bisikleti uzun ve kanatlı bir araç.",
+        "page": 83,
+        "r": [
+         11.74,
+         65.33,
+         37.79,
+         1.52
+        ]
+       },
+       {
+        "sp": "Dursun",
+        "t": "Çok merak ettim. Beni uzay bisikletiyle gezdirir misin?",
+        "page": 83,
+        "r": [
+         11.74,
+         66.95,
+         39.38,
+         3.13
+        ]
+       },
+       {
+        "sp": "İzo",
+        "t": "Tabii ki gezdiririm.",
+        "page": 83,
+        "r": [
+         11.74,
+         70.18,
+         20.59,
+         1.96
+        ]
+       }
+      ]
+     },
+     "parts": [
+      {
+       "page": 83,
+       "r": [
+        9,
+        21.8,
+        80,
+        29.2
+       ]
+      },
+      {
+       "page": 83,
+       "r": [
+        9,
+        52.4,
+        80,
+        20.8
+       ]
+      }
+     ]
+    },
+    {
+     "id": "dbt83-2",
+     "label": "2. etkinlik",
+     "rect": [
+      9,
+      73.4,
+      80,
+      21.0
+     ],
+     "items": []
+    }
+   ]
+  },
+  "84": {
+   "img": "img/dbt/084.jpg",
+   "activities": [
+    {
+     "id": "dbt84-3",
+     "label": "3. etkinlik",
+     "rect": [
+      11,
+      14.8,
+      81,
+      15.0
+     ],
+     "items": [
+      {
+       "type": "blank",
+       "line": [
+        60.13,
+        87.75,
+        26.41
+       ],
+       "text": "Otobüs, vapurdan",
+       "g": "a",
+       "id": "dbt84-3-1",
+       "room": [
+        59.23,
+        87.75
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        60.13,
+        87.75,
+        28.0
+       ],
+       "text": "daha hızlı.",
+       "g": "a",
+       "id": "dbt84-3-2",
+       "room": [
+        56.06,
+        91.7
+       ]
+      }
+     ]
+    },
+    {
+     "id": "dbt84-4a",
+     "label": "4. etkinlik (a)",
+     "rect": [
+      11,
+      30.4,
+      81,
+      41.6
+     ],
+     "items": [
+      {
+       "type": "blank",
+       "line": [
+        36.39,
+        43.83,
+        42.57
+       ],
+       "text": "otobüs",
+       "g": "otobüs",
+       "id": "dbt84-4a-1",
+       "h": 1.45
+      },
+      {
+       "type": "check",
+       "at": [
+        40,
+        46.4
+       ],
+       "s": 3.4,
+       "g": "otobüs",
+       "id": "dbt84-4a-2"
+      },
+      {
+       "type": "check",
+       "at": [
+        40,
+        68.2
+       ],
+       "s": 3.4,
+       "g": "otobüs",
+       "id": "dbt84-4a-3"
+      },
+      {
+       "type": "blank",
+       "line": [
+        47.44,
+        54.89,
+        42.57
+       ],
+       "text": "metro",
+       "g": "metro",
+       "id": "dbt84-4a-4",
+       "h": 1.45
+      },
+      {
+       "type": "check",
+       "at": [
+        51,
+        46.4
+       ],
+       "s": 3.4,
+       "g": "metro",
+       "id": "dbt84-4a-5"
+      },
+      {
+       "type": "check",
+       "at": [
+        51,
+        68.2
+       ],
+       "s": 3.4,
+       "g": "metro",
+       "id": "dbt84-4a-6"
+      },
+      {
+       "type": "blank",
+       "line": [
+        58.5,
+        65.95,
+        42.57
+       ],
+       "text": "araba",
+       "g": "araba",
+       "id": "dbt84-4a-7",
+       "h": 1.45
+      },
+      {
+       "type": "check",
+       "at": [
+        62,
+        46.4
+       ],
+       "s": 3.4,
+       "g": "araba",
+       "id": "dbt84-4a-8"
+      },
+      {
+       "type": "check",
+       "at": [
+        62,
+        60.8
+       ],
+       "s": 3.4,
+       "g": "araba",
+       "id": "dbt84-4a-9"
+      },
+      {
+       "type": "blank",
+       "line": [
+        69.6,
+        77.0,
+        42.57
+       ],
+       "text": "vapur",
+       "g": "vapur",
+       "id": "dbt84-4a-10",
+       "h": 1.45
+      },
+      {
+       "type": "check",
+       "at": [
+        73,
+        53.6
+       ],
+       "s": 3.4,
+       "g": "vapur",
+       "id": "dbt84-4a-11"
+      },
+      {
+       "type": "check",
+       "at": [
+        73,
+        68.2
+       ],
+       "s": 3.4,
+       "g": "vapur",
+       "id": "dbt84-4a-12"
+      },
+      {
+       "type": "blank",
+       "line": [
+        80.66,
+        88.11,
+        42.57
+       ],
+       "text": "bisiklet",
+       "g": "bisiklet",
+       "id": "dbt84-4a-13",
+       "h": 1.45
+      },
+      {
+       "type": "check",
+       "at": [
+        84,
+        53.6
+       ],
+       "s": 3.4,
+       "g": "bisiklet",
+       "id": "dbt84-4a-14"
+      },
+      {
+       "type": "check",
+       "at": [
+        84,
+        60.8
+       ],
+       "s": 3.4,
+       "g": "bisiklet",
+       "id": "dbt84-4a-15"
+      }
+     ]
+    },
+    {
+     "id": "dbt84-4b",
+     "label": "4. etkinlik (b)",
+     "rect": [
+      11,
+      72.2,
+      81,
+      21.6
+     ],
+     "items": [
+      {
+       "type": "blank",
+       "line": [
+        23.44,
+        34.36,
+        84.69
+       ],
+       "text": "hızlı",
+       "id": "dbt84-4b-1",
+       "room": [
+        23.11,
+        34.69
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        15.42,
+        47.84,
+        88.63
+       ],
+       "text": "Metro, vapurdan daha hızlıdır.",
+       "id": "dbt84-4b-2",
+       "room": [
+        15.42,
+        48.88
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        15.42,
+        47.84,
+        92.51
+       ],
+       "text": "Araba hızlı ve küçüktür.",
+       "id": "dbt84-4b-3",
+       "room": [
+        15.42,
+        48.88
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        55.59,
+        87.97,
+        76.82
+       ],
+       "text": "Araba, otobüsten daha küçüktür.",
+       "id": "dbt84-4b-4",
+       "room": [
+        55.59,
+        89.05
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        55.59,
+        87.97,
+        80.76
+       ],
+       "text": "Vapur yavaş ve büyüktür.",
+       "id": "dbt84-4b-5",
+       "room": [
+        55.59,
+        89.05
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        55.59,
+        87.97,
+        84.69
+       ],
+       "text": "Vapur, arabadan daha büyüktür.",
+       "id": "dbt84-4b-6",
+       "room": [
+        55.59,
+        89.05
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        55.59,
+        87.97,
+        88.63
+       ],
+       "text": "Bisiklet yavaş ve küçüktür.",
+       "id": "dbt84-4b-7",
+       "room": [
+        55.59,
+        89.05
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        56.16,
+        88.55,
+        92.51
+       ],
+       "text": "Bisiklet en yavaş ulaşım aracıdır.",
+       "id": "dbt84-4b-8",
+       "room": [
+        56.16,
+        89.05
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "85": {
+   "img": "img/dbt/085.jpg",
+   "activities": [
+    {
+     "id": "dbt85-5",
+     "label": "5. etkinlik",
+     "rect": [
+      9,
+      11.6,
+      80,
+      23.0
+     ],
+     "items": [
+      {
+       "type": "blank",
+       "line": [
+        64.85,
+        78.94,
+        33.11
+       ],
+       "text": "minibüsle",
+       "id": "dbt85-5-1",
+       "room": [
+        64.51,
+        79.36
+       ]
+      }
+     ]
+    },
+    {
+     "id": "dbt85-6",
+     "label": "6. etkinlik",
+     "rect": [
+      9,
+      35.6,
+      81,
+      29.0
+     ],
+     "items": []
+    },
+    {
+     "id": "dbt85-7",
+     "label": "7. etkinlik",
+     "rect": [
+      9,
+      65.2,
+      81,
+      28.4
+     ],
+     "items": [
+      {
+       "type": "blank",
+       "line": [
+        52.16,
+        85.07,
+        91.57
+       ],
+       "text": "Somali'den Türkiye'ye uçakla giderim.",
+       "id": "dbt85-7-1",
+       "h": 1.6,
+       "room": [
+        50.86,
+        86.23
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        14.58,
+        47.53,
+        27.94
+       ],
+       "text": "Parka bisikletle giderim.",
+       "page": 86,
+       "id": "dbt85-7-2",
+       "h": 1.6,
+       "room": [
+        11.3,
+        48.97
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        54.8,
+        87.75,
+        27.94
+       ],
+       "text": "Evden müzeye tramvayla giderim.",
+       "page": 86,
+       "id": "dbt85-7-3",
+       "h": 1.6,
+       "room": [
+        51.41,
+        89.23
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        14.58,
+        47.53,
+        50.85
+       ],
+       "text": "Eminönü'ne vapurla giderim.",
+       "page": 86,
+       "id": "dbt85-7-4",
+       "h": 1.6,
+       "room": [
+        11.3,
+        48.97
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        54.8,
+        87.75,
+        50.85
+       ],
+       "text": "Okuldan tiyatroya arabayla giderim.",
+       "page": 86,
+       "id": "dbt85-7-5",
+       "h": 1.6,
+       "room": [
+        51.41,
+        89.23
+       ]
+      }
+     ],
+     "tiles": [
+      [
+       9,
+       65.2,
+       81,
+       28.4
+      ],
+      {
+       "r": [
+        11,
+        6.6,
+        81,
+        46.0
+       ],
+       "page": 86
+      }
+     ],
+     "parts": [
+      {
+       "page": 85,
+       "r": [
+        9,
+        65.2,
+        81,
+        28.4
+       ]
+      },
+      {
+       "page": 86,
+       "r": [
+        11,
+        6.6,
+        81,
+        23.0
+       ]
+      },
+      {
+       "page": 86,
+       "r": [
+        11,
+        29.6,
+        81,
+        23.0
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "86": {
+   "img": "img/dbt/086.jpg",
+   "activities": [
+    {
+     "id": "dbt86-7",
+     "label": "7. etkinlik",
+     "rect": [
+      11,
+      6.6,
+      81,
+      46.0
+     ],
+     "items": [],
+     "skip": true,
+     "alias": {
+      "page": 85,
+      "act": "dbt85-7"
+     }
+    },
+    {
+     "id": "dbt86-8",
+     "label": "8. etkinlik",
+     "rect": [
+      11,
+      52.6,
+      81,
+      22.6
+     ],
+     "items": [
+      {
+       "type": "blank",
+       "line": [
+        80.35,
+        86.26,
+        62.37
+       ],
+       "text": "la",
+       "id": "dbt86-8-1",
+       "h": 1.45,
+       "room": [
+        80.35,
+        88.97
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        33.52,
+        38.06,
+        65.89
+       ],
+       "text": "dan",
+       "id": "dbt86-8-2",
+       "h": 1.45,
+       "room": [
+        33.52,
+        38.57
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        66.3,
+        71.32,
+        65.89
+       ],
+       "text": "la",
+       "id": "dbt86-8-3",
+       "h": 1.45,
+       "room": [
+        66.3,
+        71.96
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        43.7,
+        49.82,
+        67.66
+       ],
+       "text": "le",
+       "id": "dbt86-8-4",
+       "h": 1.45,
+       "room": [
+        43.7,
+        50.2
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        29.2,
+        33.4,
+        69.4
+       ],
+       "text": "den",
+       "g": "u",
+       "id": "dbt86-8-5",
+       "h": 1.45
+      },
+      {
+       "type": "blank",
+       "line": [
+        34.2,
+        38.8,
+        69.4
+       ],
+       "text": "daha",
+       "g": "u",
+       "id": "dbt86-8-6",
+       "h": 1.45
+      },
+      {
+       "type": "blank",
+       "line": [
+        61.32,
+        64.01,
+        69.42
+       ],
+       "text": "ye",
+       "id": "dbt86-8-7",
+       "h": 1.45
+      },
+      {
+       "type": "blank",
+       "line": [
+        81.45,
+        86.21,
+        69.42
+       ],
+       "text": "yle",
+       "id": "dbt86-8-8",
+       "h": 1.45,
+       "room": [
+        81.45,
+        88.97
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        14.45,
+        21.89,
+        72.94
+       ],
+       "text": "ile",
+       "id": "dbt86-8-9",
+       "h": 1.45,
+       "room": [
+        13.06,
+        22.27
+       ]
+      }
+     ]
+    },
+    {
+     "id": "dbt86-9",
+     "label": "9. etkinlik",
+     "rect": [
+      11,
+      75.2,
+      81,
+      17.0
+     ],
+     "items": [
+      {
+       "type": "blank",
+       "line": [
+        60.62,
+        88.55,
+        81.82
+       ],
+       "text": "Okula otobüsle geliyor.",
+       "id": "dbt86-9-1",
+       "room": [
+        60.46,
+        91.7
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        60.62,
+        88.55,
+        85.87
+       ],
+       "text": "En yavaş araç bisiklettir.",
+       "id": "dbt86-9-2",
+       "room": [
+        60.37,
+        91.7
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        60.62,
+        88.55,
+        89.92
+       ],
+       "text": "En büyük araç gemidir.",
+       "id": "dbt86-9-3",
+       "room": [
+        60.29,
+        91.7
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "87": {
+   "img": "img/dbt/087.jpg",
+   "activities": [
+    {
+     "id": "dbt87-1",
+     "label": "1. etkinlik",
+     "rect": [
+      9,
+      16.0,
+      80,
+      47.6
+     ],
+     "items": [],
+     "audio": [
+      {
+       "code": "S.077",
+       "rect": [
+        50.71,
+        16.4,
+        10.16,
+        2.35
+       ]
+      }
+     ],
+     "role": {
+      "chars": [
+       "Temel",
+       "İzo"
+      ],
+      "lines": [
+       {
+        "sp": "Temel",
+        "t": "İzo, bugün seninle İstanbul’u gezelim mi? Ne dersin?",
+        "page": 87,
+        "r": [
+         11.58,
+         40.16,
+         32.45,
+         3.13
+        ]
+       },
+       {
+        "sp": "İzo",
+        "t": "Harika olur. Gezelim.",
+        "page": 87,
+        "r": [
+         11.58,
+         43.39,
+         22.67,
+         1.52
+        ]
+       },
+       {
+        "sp": "Temel",
+        "t": "O zaman, hemen şu vapura binelim.",
+        "page": 87,
+        "r": [
+         11.58,
+         45.01,
+         31.14,
+         3.13
+        ]
+       },
+       {
+        "sp": "İzo",
+        "t": "Tamam binelim. Oo, Temel! Bu vapur çok büyük.",
+        "page": 87,
+        "r": [
+         11.58,
+         48.24,
+         31.3,
+         3.13
+        ]
+       },
+       {
+        "sp": "Temel",
+        "t": "Evet, bu vapur çok büyük ve iki katlı. Aşağıda arabalar, yukarıda yolcular var.",
+        "page": 87,
+        "r": [
+         11.58,
+         51.47,
+         31.54,
+         4.76
+        ]
+       },
+       {
+        "sp": "İzo",
+        "t": "Temel, şurada merdivenler var. Merdivenlerden yukarı çıkalım mı?",
+        "page": 87,
+        "r": [
+         11.58,
+         56.33,
+         31.45,
+         3.13
+        ]
+       },
+       {
+        "sp": "Temel",
+        "t": "Olur İzo, çıkalım.",
+        "page": 87,
+        "r": [
+         11.58,
+         59.56,
+         21.67,
+         1.96
+        ]
+       },
+       {
+        "sp": "İzo",
+        "t": "Bizim yerimiz nerede?",
+        "page": 87,
+        "r": [
+         51.89,
+         42.53,
+         23.78,
+         1.52
+        ]
+       },
+       {
+        "sp": "Temel",
+        "t": "Bak! İleride iki tane boş koltuk var. Orası bizim yerimiz.",
+        "page": 87,
+        "r": [
+         51.89,
+         44.15,
+         33.55,
+         3.13
+        ]
+       },
+       {
+        "sp": "İzo",
+        "t": "Temel, önce dışarı çıkalım mı? Dışarıda denize bakarız.",
+        "page": 87,
+        "r": [
+         51.89,
+         47.38,
+         30.96,
+         3.14
+        ]
+       },
+       {
+        "sp": "Temel",
+        "t": "Tamam, çıkalım. Martılara simit de atarız. Sonra içeri gireriz.",
+        "page": 87,
+        "r": [
+         51.89,
+         50.62,
+         30.34,
+         3.13
+        ]
+       },
+       {
+        "sp": "İzo",
+        "t": "Aa! Dışarıda martılar mı var?",
+        "page": 87,
+        "r": [
+         51.89,
+         53.85,
+         29.52,
+         1.52
+        ]
+       },
+       {
+        "sp": "Temel",
+        "t": "Evet, İzo. Dışarıda martılar var. Haydi, gel. Sana göstereyim.",
+        "page": 87,
+        "r": [
+         51.89,
+         55.47,
+         33.92,
+         3.58
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": "dbt87-2",
+     "label": "2. etkinlik",
+     "rect": [
+      9,
+      64.2,
+      80,
+      21.0
+     ],
+     "items": []
+    }
+   ]
+  },
+  "88": {
+   "img": "img/dbt/088.jpg",
+   "activities": [
+    {
+     "id": "dbt88-3",
+     "label": "3. etkinlik",
+     "rect": [
+      11,
+      11.6,
+      81,
+      76.0
+     ],
+     "items": [],
+     "parts": [
+      {
+       "page": 88,
+       "r": [
+        11,
+        11.6,
+        81,
+        27.4
+       ]
+      },
+      {
+       "page": 88,
+       "r": [
+        11,
+        40.6,
+        81,
+        23.6
+       ]
+      },
+      {
+       "page": 88,
+       "r": [
+        11,
+        65.8,
+        81,
+        21.8
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "89": {
+   "img": "img/dbt/089.jpg",
+   "activities": [
+    {
+     "id": "dbt89-4",
+     "label": "4. etkinlik",
+     "rect": [
+      9,
+      7.0,
+      80,
+      39.4
+     ],
+     "items": [
+      {
+       "type": "blank",
+       "line": [
+        37.22,
+        45.24,
+        20.53
+       ],
+       "text": "yukarı",
+       "id": "dbt89-4-1",
+       "h": 1.35,
+       "room": [
+        35.79,
+        45.44
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        64.98,
+        71.15,
+        20.53
+       ],
+       "text": "aşağı",
+       "id": "dbt89-4-2",
+       "h": 1.35,
+       "room": [
+        63.02,
+        71.52
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        69.91,
+        74.96,
+        29.94
+       ],
+       "text": "ileri",
+       "id": "dbt89-4-3",
+       "h": 1.35
+      },
+      {
+       "type": "blank",
+       "line": [
+        55.29,
+        60.62,
+        31.52
+       ],
+       "text": "geri",
+       "id": "dbt89-4-4",
+       "h": 1.35,
+       "room": [
+        53.33,
+        61.04
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        30.4,
+        37.58,
+        42.51
+       ],
+       "text": "içeri",
+       "id": "dbt89-4-5",
+       "h": 1.35,
+       "room": [
+        29.45,
+        37.95
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        67.97,
+        75.51,
+        42.51
+       ],
+       "text": "dışarı",
+       "id": "dbt89-4-6",
+       "h": 1.35,
+       "room": [
+        67.07,
+        75.84
+       ]
+      }
+     ]
+    },
+    {
+     "id": "dbt89-5",
+     "label": "5. etkinlik",
+     "rect": [
+      9,
+      46.4,
+      82,
+      40.0
+     ],
+     "items": [
+      {
+       "type": "blank",
+       "line": [
+        55.9,
+        64.93,
+        68.07
+       ],
+       "text": "dışarı",
+       "id": "dbt89-5-1",
+       "h": 1.6,
+       "room": [
+        54.56,
+        66.67
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        53.26,
+        64.93,
+        70.12
+       ],
+       "text": "aşağı",
+       "id": "dbt89-5-2",
+       "h": 1.6,
+       "room": [
+        52.0,
+        66.67
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        42.73,
+        55.46,
+        72.18
+       ],
+       "text": "yukarı",
+       "id": "dbt89-5-3",
+       "h": 1.6
+      },
+      {
+       "type": "blank",
+       "line": [
+        38.77,
+        50.97,
+        74.24
+       ],
+       "text": "ileri",
+       "id": "dbt89-5-4",
+       "h": 1.6,
+       "room": [
+        38.26,
+        51.61
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        18.15,
+        30.35,
+        76.29
+       ],
+       "text": "geri",
+       "id": "dbt89-5-5",
+       "h": 1.6,
+       "room": [
+        17.91,
+        30.73
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "90": {
+   "img": "img/dbt/090.jpg",
+   "activities": [
+    {
+     "id": "dbt90-1",
+     "label": "1. etkinlik",
+     "rect": [
+      11,
+      12.6,
+      81,
+      20.8
+     ],
+     "items": [],
+     "audio": [
+      {
+       "code": "S.078",
+       "rect": [
+        34.52,
+        13.5,
+        10.16,
+        2.35
+       ]
+      }
+     ]
+    },
+    {
+     "id": "dbt90-2",
+     "label": "2. etkinlik",
+     "rect": [
+      11,
+      34.0,
+      81,
+      31.0
+     ],
+     "items": [],
+     "audio": [
+      {
+       "code": "S.079",
+       "rect": [
+        39.83,
+        34.9,
+        10.16,
+        2.35
+       ]
+      }
+     ]
+    },
+    {
+     "id": "dbt90-3",
+     "label": "3. etkinlik",
+     "rect": [
+      11,
+      66.6,
+      81,
+      23.0
+     ],
+     "items": [],
+     "audio": [
+      {
+       "code": "S.080",
+       "rect": [
+        55.14,
+        67.5,
+        10.16,
+        2.35
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "91": {
+   "img": "img/dbt/091.jpg",
+   "activities": [
+    {
+     "id": "dbt91-4",
+     "label": "4. etkinlik",
+     "rect": [
+      9,
+      6.8,
+      80,
+      63.4
+     ],
+     "items": [],
+     "audio": [
+      {
+       "code": "S.081",
+       "rect": [
+        50.96,
+        7.31,
+        10.16,
+        2.35
+       ]
+      }
+     ],
+     "role": {
+      "chars": [
+       "Hacivat",
+       "Karagöz"
+      ],
+      "lines": [
+       {
+        "sp": "Hacivat",
+        "t": "Karagöz’üm bugün seninle Ankara’ya gidelim mi? Ne dersin?",
+        "page": 91,
+        "r": [
+         12.3,
+         16.02,
+         41.45,
+         3.58
+        ]
+       },
+       {
+        "sp": "Karagöz",
+        "t": "Çankaya’ya mı? Orası neresi?",
+        "page": 91,
+        "r": [
+         12.3,
+         19.67,
+         34.84,
+         1.96
+        ]
+       },
+       {
+        "sp": "Hacivat",
+        "t": "Çankaya değil Karagöz’üm. Ankara diyorum. Türkiye’nin başkenti Ankara.",
+        "page": 91,
+        "r": [
+         12.3,
+         21.7,
+         39.4,
+         3.58
+        ]
+       },
+       {
+        "sp": "Karagöz",
+        "t": "Evet, evet. Biliyorum. Ankara’ya demir yoluyla gidelim. Hava yolu ile gitmeyelim.",
+        "page": 91,
+        "r": [
+         12.3,
+         25.36,
+         42.21,
+         3.58
+        ]
+       },
+       {
+        "sp": "Hacivat",
+        "t": "Olur, Karagöz’üm.",
+        "page": 91,
+        "r": [
+         12.3,
+         29.01,
+         24.14,
+         1.96
+        ]
+       },
+       {
+        "sp": "Hacivat",
+        "t": "Karagöz’üm önce Ankara’ya tren biletlerimizi alalım.",
+        "page": 91,
+        "r": [
+         12.3,
+         33.87,
+         42.5,
+         3.58
+        ]
+       },
+       {
+        "sp": "Karagöz",
+        "t": "Bilet gişesi yukarıda, ikinci katta.",
+        "page": 91,
+        "r": [
+         12.3,
+         37.52,
+         37.97,
+         1.96
+        ]
+       },
+       {
+        "sp": "Hacivat",
+        "t": "O zaman, merdivenlerden yukarı çıkalım. Biletlerimizi alalım.",
+        "page": 91,
+        "r": [
+         12.3,
+         39.56,
+         41.9,
+         3.58
+        ]
+       },
+       {
+        "sp": "Karagöz",
+        "t": "Tamam, haydi çıkalım.",
+        "page": 91,
+        "r": [
+         12.3,
+         43.21,
+         28.82,
+         1.96
+        ]
+       },
+       {
+        "sp": "Karagöz",
+        "t": "Hacı Cavcav, bu tren çok büyük.",
+        "page": 91,
+        "r": [
+         12.3,
+         51.45,
+         37.08,
+         1.96
+        ]
+       },
+       {
+        "sp": "Hacivat",
+        "t": "Evet, Karagöz’üm. Bu tren çok büyük ve çok hızlı.",
+        "page": 91,
+        "r": [
+         12.3,
+         53.48,
+         40.8,
+         3.58
+        ]
+       },
+       {
+        "sp": "Karagöz",
+        "t": "Peki, bu tren Hürkuş’tan daha mı hızlı?",
+        "page": 91,
+        "r": [
+         12.3,
+         57.13,
+         37.88,
+         3.58
+        ]
+       },
+       {
+        "sp": "Hacivat",
+        "t": "Hayır, Karagöz’üm. Bu tren, Hürkuş’tan daha hızlı değil, daha yavaş.",
+        "page": 91,
+        "r": [
+         12.3,
+         60.78,
+         37.02,
+         3.58
+        ]
+       },
+       {
+        "sp": "Karagöz",
+        "t": "Hımm. Anladım.",
+        "page": 91,
+        "r": [
+         12.3,
+         64.43,
+         23.24,
+         1.96
+        ]
+       },
+       {
+        "sp": "Hacivat",
+        "t": "Haydi, şimdi trene binelim. Tren birazdan kalkar.",
+        "page": 91,
+        "r": [
+         12.3,
+         66.47,
+         50.9,
+         1.96
+        ]
+       }
+      ]
+     },
+     "parts": [
+      {
+       "page": 91,
+       "r": [
+        9,
+        6.8,
+        80,
+        25.4
+       ]
+      },
+      {
+       "page": 91,
+       "r": [
+        9,
+        32.4,
+        80,
+        17.6
+       ]
+      },
+      {
+       "page": 91,
+       "r": [
+        9,
+        49.8,
+        80,
+        20.4
+       ]
+      }
+     ]
+    },
+    {
+     "id": "dbt91-5a",
+     "label": "5. etkinlik (a)",
+     "rect": [
+      9,
+      70.6,
+      39.6,
+      23.0
+     ],
+     "items": [
+      {
+       "type": "blank",
+       "line": [
+        11.8,
+        45.6,
+        89.15
+       ],
+       "text": "Tren.",
+       "id": "dbt91-5a-1",
+       "room": [
+        10.68,
+        46.41
+       ]
+      }
+     ],
+     "audio": [
+      {
+       "code": "S.082",
+       "rect": [
+        34.84,
+        73.31,
+        10.16,
+        2.35
+       ]
+      }
+     ]
+    },
+    {
+     "id": "dbt91-5b",
+     "label": "5. etkinlik (b)",
+     "rect": [
+      49,
+      70.6,
+      40,
+      23.0
+     ],
+     "items": [
+      {
+       "type": "blank",
+       "line": [
+        52.2,
+        85.8,
+        81.8
+       ],
+       "text": "Kanatları var, kuş değil.",
+       "g": "b",
+       "id": "dbt91-5b-1",
+       "room": [
+        50.95,
+        86.67
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        52.2,
+        85.8,
+        83.65
+       ],
+       "text": "Havada uçar, çok hızlı gider.",
+       "g": "b",
+       "id": "dbt91-5b-2",
+       "room": [
+        50.95,
+        86.67
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        52.2,
+        85.8,
+        85.5
+       ],
+       "text": "Onu pilot kullanır.",
+       "g": "b",
+       "id": "dbt91-5b-3",
+       "room": [
+        50.95,
+        86.67
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        52.2,
+        85.8,
+        87.35
+       ],
+       "text": "Bil bakalım arkadaşım!",
+       "g": "b",
+       "id": "dbt91-5b-4",
+       "room": [
+        50.95,
+        86.67
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        52.2,
+        85.8,
+        89.2
+       ],
+       "text": "Uçak.",
+       "g": "b",
+       "id": "dbt91-5b-5",
+       "room": [
+        50.95,
+        86.67
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ }
+}
