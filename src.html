@@ -101,6 +101,12 @@ canvas.ink{position:absolute;inset:0;width:100%;height:100%;z-index:6;pointer-ev
 #zbar #zRole{background:#e0457b}
 #zbar #zVoice{background:var(--brand)}
 #zbar #zGame{background:#2f9e4f}
+#zParts{display:flex;gap:5px;align-items:center}
+#zbar #zParts button{min-width:36px;height:36px;justify-content:center;padding:0 8px;font-weight:800;font-size:18px}
+#zbar #zParts button.on{background:#ffd400;color:#1d2326}
+.tile.enl{cursor:zoom-in}.part1 .tile.enl{cursor:zoom-out}
+.part1 .tile{animation:grow .22s ease-out}
+@keyframes grow{from{transform:scale(.86);opacity:.4}}
 #gameOv{position:fixed;inset:0;z-index:70;background:#2f9e4f}
 #gameOv iframe{width:100%;height:100%;border:0;display:block}
 #gameX{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(10px + env(safe-area-inset-bottom,0px));z-index:71;background:rgba(0,0,0,.55);color:#fff;font-weight:700;font-size:16px;border-radius:99px;padding:6px 16px}
@@ -348,7 +354,7 @@ canvas.ink{position:absolute;inset:0;width:100%;height:100%;z-index:6;pointer-ev
 <div id="bbar"><button id="tChip" title="Süre" hidden></button><div id="rbar" hidden><span id="rCap"></span><button id="rAgain">↺ Yeniden</button><button class="sv" id="rSave">💾 Kaydet</button><button id="rStop">✕</button></div><div id="zbar" hidden><span id="zLabel"></span><span class="cnt" id="zCount"></span>
   <button id="zEye" aria-pressed="false"></button>
   <button id="zRole" hidden>🎭<span class="lb"> Rol yap</span></button><button id="zGame" hidden>⚽<span class="lb"> Oyun</span></button><button id="zVoice" hidden></button>
-  <button id="zClose"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg><span class="lb">Sayfaya dön</span></button></div><div id="audio" hidden>
+  <span id="zParts" hidden></span><button id="zClose"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg><span class="lb">Sayfaya dön</span></button></div><div id="audio" hidden>
     <span class="codes" id="pCodes"></span>
     <button class="tool pb" id="pPlay" aria-label="Çal / durdur"></button>
     <button class="tool b5" id="pBack" title="5 saniye geri">−5</button>
@@ -484,7 +490,7 @@ const store = {
   set(k, v){ try{ localStorage.setItem('adk:'+k, JSON.stringify(v)); }catch(e){} }
 };
 /* cursor = index into spreadSteps() of the last step taken on this spread (-1 = none) */
-const S = { books:{}, book:'dk', ders:'dk', page:16, cls:null, revealed:new Set(), tool:null, color:'#d0202a', ink:{}, back:[], two:true, cursor:-1, zoom:null };
+const S = { books:{}, book:'dk', ders:'dk', page:16, cls:null, part:-1, revealed:new Set(), tool:null, color:'#d0202a', ink:{}, back:[], two:true, cursor:-1, zoom:null };
 let pos = store.get('pos', {});
 
 const allPages = b => Object.keys(S.books[b].pages).map(Number).sort((a,b)=>a-b);
@@ -691,8 +697,12 @@ function fit(root){
   blanks.forEach(b => (byAct[b.a + '|' + b.pg.dataset.key] = byAct[b.a + '|' + b.pg.dataset.key] || []).push(b));
   Object.values(byAct).forEach(list => {
     const med = Math.min(...list.map(b => b.fsH));
+    list.forEach(b => b.fs = Math.min(med, b.fsH, b.fsW));
+    /* answers under one another in a column are written in one size, unless one of them is much longer */
+    const col = {}; list.forEach(b => (col[Math.round(b.x0) + '|' + Math.round(b.x1)] = col[Math.round(b.x0) + '|' + Math.round(b.x1)] || []).push(b));
+    Object.values(col).forEach(c => { const lo = Math.min(...c.map(b => b.fs)), hi = Math.max(...c.map(b => b.fs)); if(lo >= hi * .5) c.forEach(b => b.fs = lo); });
     list.forEach(b => {
-      const fs = Math.min(med, b.fsH, b.fsW);
+      const fs = b.fs;
       b.s.style.fontSize = fs + 'px';
       const base = b.s.querySelector('.bl').offsetTop;
       b.s.style.top = ((b.ly / 100 * b.ph - b.ph * .0025 - base) / b.ph * 100) + '%';
@@ -720,7 +730,11 @@ function syncAll(){
 function next(){
   if(S.zoom){
     const nx = groupsOf(S.zoom.A).find(G => !S.revealed.has(G.id));
-    if(nx){ S.revealed.add(nx.id); syncAll(); } else closeZoom();
+    const P = S.zoom.A.parts;
+    if(nx){ if(P && S.part >= 0){ const it = nx.items[0], [x, y] = spotOf(it); setPart(partAt(S.zoom.A, it.page || S.zoom.n, x, y)); }
+      S.revealed.add(nx.id); syncAll(); }
+    else if(P && S.part >= 0 && S.part < P.length - 1) setPart(S.part + 1);
+    else closeZoom();
     return;
   }
   if(returnDue()){ doReturn(); return; }
@@ -738,6 +752,7 @@ function prev(){
   if(S.zoom){
     const shown = groupsOf(S.zoom.A).filter(G => S.revealed.has(G.id));
     if(shown.length){ S.revealed.delete(shown[shown.length-1].id); syncAll(); }
+    else if(S.part > 0) setPart(S.part - 1);
     else { const k = S.cursor; closeZoom(); S.cursor = k - 1; updNav(); }
     return;
   }
@@ -812,11 +827,13 @@ function geom(){
 const tileOf = (t, n) => Array.isArray(t) ? {r:t, page:n} : {r:t.r, page:t.page || n};
 function buildBoard(o){
   const {A, book, n} = o, B = S.books[book], board = $('#board'); board.innerHTML = '';
-  const tiles = (A.tiles || [A.rect]).map(t => tileOf(t, n));
-  const cols = A.tiles ? Math.min(A.cols || tiles.length, tiles.length) : 1, gap = 14;
-  const numbered = A.tiles && tiles.length > 1 && A.nums !== false;
+  const one = A.parts && S.part >= 0 ? A.parts[S.part] : null;
+  board.classList.toggle('part1', !!one);
+  const tiles = (one ? [one] : A.tiles || [A.rect]).map(t => tileOf(t, n));
+  const cols = A.tiles && !one ? Math.min(A.cols || tiles.length, tiles.length) : 1, gap = 14;
+  const numbered = !one && A.tiles && tiles.length > 1 && A.nums !== false;
   const U = r => ({w: r[2] / 100 * B.aspect, h: r[3] / 100});
-  const head = A.head ? tileOf(A.head, n) : null, hs = head ? U(head.r) : null, ts = tiles.map(t => U(t.r));
+  const head = A.head && !one ? tileOf(A.head, n) : null, hs = head ? U(head.r) : null, ts = tiles.map(t => U(t.r));
   const rows = []; for(let i = 0; i < ts.length; i += cols) rows.push(ts.slice(i, i + cols).map((t, j) => ({...t, i: i + j})));
   const G = geom();
   const rowW = row => row.reduce((s, t) => s + t.w, 0), rowH = row => Math.max(...row.map(t => t.h));
@@ -837,6 +854,11 @@ function buildBoard(o){
     if(no){ const c = document.createElement('div'); c.className = 'clip'; c.appendChild(pg); el.appendChild(c); el.classList.add('num');
       const b = document.createElement('div'); b.className = 'tno'; b.textContent = no; el.appendChild(b); }
     else el.appendChild(pg);
+    if(A.parts){ el.classList.add('enl'); el.addEventListener('click', ev => {
+      if(S.tool) return;
+      if(S.part >= 0) return setPart(-1);
+      const b = pg.getBoundingClientRect(), i = partAt(A, t.page, (ev.clientX - b.left) / b.width * 100, (ev.clientY - b.top) / b.height * 100);
+      if(i >= 0) setPart(i); }); }
     board.appendChild(el); sizeInk(pg);
     return {w, h};
   };
@@ -850,13 +872,25 @@ function buildBoard(o){
   board.classList.add('zoom'); fit(board);
   return {ox, oy, W, H};
 }
+/* long activities: a piece fills the screen when tapped (or picked with the chips); → walks through the pieces */
+function partAt(A, page, x, y){
+  const d = p => p.page !== page ? 1e9 : Math.max(0, p.r[0] - x, x - p.r[0] - p.r[2]) + Math.max(0, p.r[1] - y, y - p.r[1] - p.r[3]);
+  let k = -1, best = 1e8; (A.parts || []).forEach((p, i) => { const v = d(p); if(v < best){ best = v; k = i; } }); return k;
+}
+function spotOf(it){ return it.line ? [(it.line[0] + it.line[1]) / 2, it.line[2] - .6] : it.rect ? [it.rect[0] + it.rect[2] / 2, it.rect[1] + it.rect[3] / 2] : it.at || it.from; }
+function setPart(i){ if(!S.zoom || !S.zoom.A.parts || i === S.part) return; S.part = i; drawParts(); placeBars(); reZoom(); }
+function drawParts(){
+  const P = S.zoom && S.zoom.A.parts, z = $('#zParts'); z.hidden = !P; z.innerHTML = ''; if(!P) return;
+  [-1, ...P.keys()].forEach(i => { const b = document.createElement('button'); b.className = i === S.part ? 'on' : ''; b.textContent = i < 0 ? '🔍' : i + 1;
+    b.setAttribute('aria-label', i < 0 ? 'Tümünü göster' : (i + 1) + '. parçayı büyüt'); b.addEventListener('click', () => setPart(i)); z.appendChild(b); });
+}
 function srcRect(o){
   const pg = document.querySelector(`#spread .page[data-key="${o.book}:${o.n}"]`); if(!pg) return null;
   const r = pg.getBoundingClientRect(), [x,y,w,h] = o.A.rect;
   return {x: r.left + x/100*r.width, y: r.top + y/100*r.height, w: w/100*r.width, h: h/100*r.height};
 }
 function openZoom(o){
-  S.zoom = o; $('#pens').hidden = true;
+  S.zoom = o; S.part = -1; drawParts(); $('#pens').hidden = true;
   const z = $('#zoom'), board = $('#board');
   z.hidden = false; $('#zbar').hidden = false;
   $('#zLabel').textContent = `${bookName(o.book)} s.${o.n} · ${o.A.label}`;
@@ -1376,6 +1410,7 @@ async function playVoices(A, take, saved){
     if(vRun !== run) return;
     document.querySelectorAll('.rl.on').forEach(e => e.classList.remove('on'));
     if(i >= L.length){ $('#rCap').innerHTML = 'Bitti 👏'; return; }
+    if(S.zoom && S.part >= 0 && S.zoom.A.parts) setPart(partAt(S.zoom.A, L[i].page, L[i].r[0] + L[i].r[2] / 2, L[i].r[1] + L[i].r[3] / 2));
     document.querySelectorAll(`.rl[data-a="${A.id}"][data-k="${i}"]`).forEach(e => e.classList.add('on'));
     const nm = take.cast[L[i].sp]; $('#rCap').innerHTML = `🎭 <b>${nm || L[i].sp}</b>${nm ? ' · ' + L[i].sp : ''}`;
     const m = take.marks[i]; if(!m || m[1] == null){ setTimeout(() => go(i + 1), 700); return; }

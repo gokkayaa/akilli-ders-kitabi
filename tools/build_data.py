@@ -133,8 +133,8 @@ page(DK, 'dk', 21, [
         [NUM(x, y, t, 2.2, 2.2, g='sol') for x, y, t in L21] + [NUM(x, y, t, 2.2, 2.2, g='sag') for x, y, t in R21],
         audio=AUD('dk', 21, 'S.013')),
     act('dk21-5', '5. etkinlik', [4.5, 46.4, 92, 19.4], [
-        BL('dk21', 51.9, 'Merhaba', h=1.6), BL('dk21', 53.2, 'nasılsın', h=1.6),
-        BL('dk21', 62.6, 'iyiyim, teşekkür ederim', h=1.6), BL('dk21', 55.8, 'nasılsınız', h=1.6)]),
+        BL('dk21', 51.9, 'Merhaba', h=1.3), BL('dk21', 53.2, 'nasılsın', h=1.3),
+        BL('dk21', 62.6, 'iyiyim, teşekkür ederim', h=1.3), BL('dk21', 55.8, 'nasılsınız', h=1.3)]),
     act('dk21-6', '6. etkinlik', [4.5, 66.1, 92, 28.6], [
         BL('dk21', 80.5, 'Merhaba'), BL('dk21', 85.1, 'ederim, iyiyim', x=45), BL('dk21', 85.1, 'nasılsın', x=65),
         BL('dk21', 87.3, 'Teşekkür', x=28), BL('dk21', 87.3, 'Ben', x=45), BL('dk21', 87.3, 'iyiyim', x=58),
