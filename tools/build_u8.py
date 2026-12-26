@@ -74,8 +74,8 @@ page(D, 'dk2', 79, [
 ])
 page(D, 'dk2', 80, [
     act('dk2-80-4', '4. etkinlik', [5, 3.0, 91, 64.0], [
-        B2(80, 35.7, 'öksürmeye', x=43, h=1.7, g='12'), B2(80, 37.8, 'başlamak', x=43, h=1.7, g='12'), B2(80, 35.7, 'ateşi', x=55, h=1.7, g='13'), B2(80, 37.8, 'çıkmak', x=55, h=1.7, g='13'),
-        B2(80, 35.6, 'doktora', x=67, h=1.7, g='14'), B2(80, 37.8, 'gitmek', x=67, h=1.7, g='14'),
+        B2(80, 35.7, 'öksürmeye', x=43, h=1.35, g='12'), B2(80, 37.8, 'başlamak', x=43, h=1.7, g='12'), B2(80, 35.7, 'ateşi', x=55, h=1.7, g='13'), B2(80, 37.8, 'çıkmak', x=55, h=1.7, g='13'),
+        B2(80, 35.6, 'doktora', x=67, h=1.35, g='14'), B2(80, 37.8, 'gitmek', x=67, h=1.7, g='14'),
         B2(80, 46.8, 'Emre, cumartesi günü öksürmeye başladı'), B2(80, 50.4, "Pazar günü Emre'nin ateşi çıktı"), B2(80, 53.9, 'Emre, pazartesi günü doktora gitti'),
         B2(80, 57.6, 'Çünkü terli terli soğuk su içti'), B2(80, 61.1, 'Emre, cumartesi günü hasta oldu'), B2(80, 64.7, 'Çünkü arkadaşları onu ziyaret etti')]),
     act('dk2-80-5', '5. etkinlik', [5, 67.5, 91, 27.5], LINES(B2, 80, (78.8, 81.3, 83.8, 86.3, 88.8, 91.4), (
@@ -185,7 +185,7 @@ page(D, 'dk2', 92, [
     act('dk2-92-1b', 'Söz Varlığı 1 (b)', [5, 73.8, 90, 11.4], [
         TX([13.0, 78.7, 35.5, 2.7], 'elma, portakal, havuç, brokoli,', align='l', g='a'), TX([8.0, 81.3, 40.5, 2.7], 'yoğurt, et, yumurta, ceviz, su', align='l', g='a'),
         TX([57.0, 78.7, 35.0, 2.7], 'kola, patates kızartması,', align='l', g='b'), TX([52.0, 81.3, 40.0, 2.7], 'dondurma, patlamış mısır', align='l', g='b')]),
-    act('dk2-92-2', 'Söz Varlığı 2', [5, 85.0, 91, 11.0], [B2(92, 90.9, 'bol bol sebze ve meyve', x=40, g='a'), B2(92, 90.9, 'onlarda çok vitamin var', x=80, g='a')]),
+    act('dk2-92-2', 'Söz Varlığı 2', [5, 85.0, 91, 11.0], [B2(92, 90.9, 'bol bol sebze ve meyve', x=40, g='a'), B2(92, 90.9, 'onlar çok faydalı', x=80, g='a')]),
 ])
 page(D, 'dk2', 93, [
     act('dk2-93-s', 'Şarkı Zamanı', [5, 14.7, 91, 28.0], audio=AUD('dk2', 93, 'M.026')),
@@ -235,9 +235,10 @@ page(T, 'dbt', 122, [
 ])
 page(T, 'dbt', 123, [
     act('dbt123-3', '3. etkinlik', [9, 11.5, 83, 43.5], [BT(123, y, 'hastayım', x=x, g=str(y)) for y, xs in (
-        (15.13, (60, 80)), (17.54, (60, 82)), (20.01, (58,)), (22.47, (60, 82)), (24.94, (62, 82)), (27.41, (60, 77)), (29.88, (60, 77))) for x in xs]),
+        (15.13, (60, 80)), (17.54, (60, 82)), (20.01, (58,)), (22.47, (60, 82)), (24.94, (62, 82)), (27.41, (60, 77)), (29.88, (60, 77))) for x in xs]
+        + [dict(TX(r, 'hastasın', g='s'), color='#fff') for r in ([27.9, 20.35, 6.9, 1.6], [25.4, 22.4, 7.0, 1.6])]),
     act('dbt123-4', '4. etkinlik', [9, 55.8, 83, 37.0], [
-        BT(123, 70.3, 'Ne zamandır kulağın ağrıyor'), BT(123, 76.88, 'Bir aydan beri dişim ağrıyor.'),
+        BT(123, 70.3, 'Ne zamandır kulağın ağrıyor'), BT(123, 76.88, 'Bir aydan beri ağrıyor.'),
         BT(123, 83.81, 'Ne zamandan beri göğsün ağrıyor'), BT(123, 90.39, 'Üç gündür burnum akıyor.')]),
 ])
 page(T, 'dbt', 124, [
@@ -260,7 +261,7 @@ page(T, 'dbt', 126, [
     act('dbt126-1', '1. etkinlik', [10, 12.8, 82, 9.2], audio=AUD('dbt', 126, 'S.113')),
     act('dbt126-2', '2. etkinlik', [10, 22.0, 83, 14.8], audio=AUD('dbt', 126, 'S.114')),
     RB('dbt126-3', '3. etkinlik', [10, 37.0, 82, 30.6], 'S.115'),
-    act('dbt126-4a', '4. etkinlik (a)', [10, 71.5, 40.5, 20.8], [BT(126, 90.33, 'İlaç.', h=1.7)], audio=AUD('dbt', 126, 'S.116')),
+    act('dbt126-4a', '4. etkinlik (a)', [10, 71.5, 40.5, 20.8], [BT(126, 90.33, 'İlaç.')], audio=AUD('dbt', 126, 'S.116')),
     act('dbt126-4b', '4. etkinlik (b)', [51, 71.5, 41, 20.8], [LB(54.6, 88.1, y, t, g='b') for y, t in (
         (82.5, 'Beyaz önlük giyerim,'), (84.4, 'Seni muayene ederim,'), (86.2, 'Sana ilaç yazarım,'), (88.1, 'Bil bakalım, ben kimim?'))] + [LB(54.6, 88.1, 89.9, 'Doktor.')]),
 ])
@@ -300,7 +301,7 @@ page(T, 'dbt', 131, [
 page(T, 'dbt', 132, [
     act('dbt132-2', '2. etkinlik', [10, 7.0, 83, 14.3], audio=AUD('dbt', 132, 'S.120')),
     RB('dbt132-3', '3. etkinlik', [10, 22.0, 82, 49.4], 'S.121'),
-    act('dbt132-4a', '4. etkinlik (a)', [10, 72.6, 40.5, 21.0], [BT(132, 91.33, 'Dişler.', h=1.7)], audio=AUD('dbt', 132, 'S.122')),
+    act('dbt132-4a', '4. etkinlik (a)', [10, 72.6, 40.5, 21.0], [BT(132, 91.33, 'Dişler.')], audio=AUD('dbt', 132, 'S.122')),
     act('dbt132-4b', '4. etkinlik (b)', [51, 72.6, 41, 21.0], [LB(54.5, 87.6, y, t, g='b') for y, t in (
         (84.2, 'Küçücük bir fırçayım,'), (86.1, 'Banyoda dururum,'), (87.9, 'Sabah akşam gelirim,'), (89.8, 'Dişini temizlerim.'))] + [LB(54.5, 87.6, 91.6, 'Diş fırçası.')]),
 ])

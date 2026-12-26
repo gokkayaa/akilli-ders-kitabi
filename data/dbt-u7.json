@@ -297,7 +297,7 @@
         84.63,
         18.01
        ],
-       "text": "Yazın denizde yüzdüm.",
+       "text": "Issık Göl’de yüzdüm.",
        "id": "dbt111-5-2",
        "room": [
         50.59,
@@ -792,6 +792,7 @@
        ],
        "text": "Mevsim.",
        "id": "dbt114-5a-1",
+       "h": 1.45,
        "room": [
         13.41,
         49.05
@@ -928,7 +929,7 @@
         86.12,
         90.75
        ],
-       "text": "Ben kırmızı bir mont almak isterim.",
+       "text": "Mavi mont ve siyah eldiven.",
        "id": "dbt115-2-1",
        "room": [
         39.4,
@@ -1050,7 +1051,22 @@
       80,
       7.5
      ],
-     "items": []
+     "items": [
+      {
+       "type": "blank",
+       "line": [
+        14.0,
+        88.4,
+        91.65
+       ],
+       "text": "Nurlan’ın gömleği beyaz, pantolonu siyah, ayakkabısı mavi.",
+       "id": "dbt116-5-1",
+       "room": [
+        13.06,
+        89.7
+       ]
+      }
+     ]
     }
    ]
   },
@@ -1589,6 +1605,7 @@
        ],
        "text": "Eldiven.",
        "id": "dbt120-5a-1",
+       "h": 1.5,
        "room": [
         13.41,
         48.38

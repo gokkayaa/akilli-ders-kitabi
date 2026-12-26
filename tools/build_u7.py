@@ -318,7 +318,7 @@ page(T, 'dbt', 110, [
 ])
 page(T, 'dbt', 111, [
     act('dbt111-5', '5. etkinlik', [8, 7.0, 84, 23.5], [
-        BT(111, 13.13, 'İlkbaharda piknik yaptım.'), BT(111, 18.01, 'Yazın denizde yüzdüm.'),
+        BT(111, 13.13, 'İlkbaharda piknik yaptım.'), BT(111, 18.01, 'Issık Göl’de yüzdüm.'),
         BT(111, 22.94, 'Sonbaharda reçel yaptım.'), BT(111, 27.88, 'Kışın kayak yaptım.')]),
     act('dbt111-1', '1. etkinlik', [8, 39.0, 84, 36.5], audio=AUD('dbt', 111, 'S.098')),
     act('dbt111-2', '2. etkinlik', [8, 76.0, 84, 17.5]),
@@ -346,14 +346,14 @@ page(T, 'dbt', 114, [
 ])
 page(T, 'dbt', 115, [
     act('dbt115-1', '1. etkinlik', [8, 21.0, 84, 53.5], audio=AUD('dbt', 115, 'S.104')),
-    act('dbt115-2', '2. etkinlik', [8, 76.0, 84, 17.5], [BT(115, 90.75, 'Ben kırmızı bir mont almak isterim.')]),
+    act('dbt115-2', '2. etkinlik', [8, 76.0, 84, 17.5], [BT(115, 90.75, 'Mavi mont ve siyah eldiven.')]),
 ])
 page(T, 'dbt', 116, [
     act('dbt116-3', '3. etkinlik', [10, 12.0, 80, 47.5]),
     act('dbt116-4', '4. etkinlik', [10, 61.0, 80, 24.5], [
         BT(116, 67.83, 'kırmızı tişört', x=70), BT(116, 73.18, 'beyaz pantolon', x=70), BT(116, 74.24, 'mavi ayakkabı', x=20),
         BT(116, 84.11, 'turuncu kitap', x=20), BT(116, 84.11, 'renkli bina', x=50), BT(116, 84.11, 'mavi masa', x=80)]),
-    act('dbt116-5', '5. etkinlik', [10, 85.5, 80, 7.5]),
+    act('dbt116-5', '5. etkinlik', [10, 85.5, 80, 7.5], [LB(14.0, 88.4, 91.65, 'Nurlan’ın gömleği beyaz, pantolonu siyah, ayakkabısı mavi.')]),
 ])
 page(T, 'dbt', 117, [
     act('dbt117-1', '1. etkinlik', [8, 17.0, 84, 43.0], audio=AUD('dbt', 117, 'S.105')) | {'role': ROLES(('dbt', 117, [8, 17.0, 84, 43.0]),

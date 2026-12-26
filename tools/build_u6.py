@@ -353,9 +353,9 @@ page(T, 'dbt', 95, [
         BT(95, 46.39, 'marul', x=68, g='f'), BT(95, 51.44, '1 tane', x=68, g='f')]),
     act('dbt95-5b', '5. etkinlik (b)', [8, 54.0, 84, 41.0], [
         BT(95, 63.54, 'Üzüm almak istiyorum.', g='1'),
-        BT(95, 68.07, 'Limon almak ister misin?', g='2'), BT(95, 70.53, 'Hayır, limon istemiyorum.', g='2'),
+        BT(95, 68.07, 'Limon almak ister misin?', g='2'), BT(95, 70.53, 'Hayır, istemiyorum.', g='2'),
         BT(95, 75.06, 'Salatalık mı domates mi? Hangisinden almak istiyorsun?', g='3'), BT(95, 77.47, 'Domates istiyorum.', g='3'),
-        BT(95, 81.99, 'Kaç kilo üzüm almak istiyorsun?', g='4'), BT(95, 84.46, '2 kilo üzüm almak istiyorum.', g='4'),
+        BT(95, 81.99, 'Kaç kilo üzüm almak istiyorsun?', g='4'), BT(95, 84.46, '2 kilo almak istiyorum.', g='4'),
         BT(95, 88.98, 'Bir kilo limon kaç lira?', g='5'), BT(95, 91.39, 'Bir kilo limon 20 lira.', g='5')]),
 ])
 page(T, 'dbt', 96, [
@@ -391,7 +391,7 @@ page(T, 'dbt', 97, [
 ])
 page(T, 'dbt', 98, [
     dict(act('dbt98-5a', '5. etkinlik (a)', [10, 6.0, 82, 51.5], skip=True), alias={'page': 97, 'act': 'dbt97-5a'}),
-    act('dbt98-5b', '5. etkinlik (b)', [10, 59.0, 82, 22.0]),
+    act('dbt98-5b', '5. etkinlik (b)', [10, 59.0, 82, 22.0], S5(98, 68.95, 'İki kilo elma', 'bir litre süt', 'b', prod=(79.52, 'iki kilo elma', 'bir litre süt'))),
 ])
 page(T, 'dbt', 99, [
     act('dbt99-1', '1. etkinlik', [8, 13.0, 84, 17.5], audio=AUD('dbt', 99, 'S.085')),
@@ -406,7 +406,7 @@ page(T, 'dbt', 100, [
 ])
 page(T, 'dbt', 101, [
     act('dbt101-1', '1. etkinlik', [8, 22.0, 84, 50.5], audio=AUD('dbt', 101, 'S.090')),
-    act('dbt101-2', '2. etkinlik', [8, 74.0, 84, 19.5], ON(102, LB(53.35, 74.05, 21.77, 'Bence en lezzetli tatlı sütlaç.')),
+    act('dbt101-2', '2. etkinlik', [8, 74.0, 84, 19.5], [BT(101, 89.92, 'en ünlü tatlıcı merkezde')] + ON(102, LB(53.35, 74.05, 21.77, 'Bence en lezzetli tatlı sütlaç.')),
         tiles=[[8, 74.0, 84, 19.5], {'r': [10, 6.0, 84, 18.5], 'page': 102}], cols=1, nums=False),
 ])
 page(T, 'dbt', 102, [
@@ -415,7 +415,7 @@ page(T, 'dbt', 102, [
     act('dbt102-4a', '4. etkinlik (a)', [10, 74.0, 84, 19.5], ON(103,
         LB(51.32, 84.63, 10.37, 'En ucuz menü 1. menü.'), LB(51.32, 84.63, 15.25, 'En pahalı menü 3. menü.'),
         LB(51.32, 84.63, 20.18, '2. ve 3. menüler 1. menüden daha pahalı.'), LB(51.32, 84.63, 25.06, '3. menü 2. menüden daha pahalı.'),
-        LB(51.32, 84.63, 29.99, '1. ve 2. menüler 3. menüden daha ucuz.')),
+        LB(51.32, 84.63, 29.99, '1. ve 2. menüler 3. menüden daha ucuz.'), LB(51.32, 84.63, 34.87, 'Bence en lezzetli menü 3. menü.')),
         tiles=[[10, 74.0, 84, 19.5], {'r': [8, 6.0, 86, 31.5], 'page': 103}], cols=1, nums=False),
 ])
 page(T, 'dbt', 103, [

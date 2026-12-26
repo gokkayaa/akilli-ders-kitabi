@@ -528,7 +528,7 @@
         82.91,
         70.53
        ],
-       "text": "Hayır, limon istemiyorum.",
+       "text": "Hayır, istemiyorum.",
        "g": "2",
        "id": "dbt95-5b-3",
        "room": [
@@ -588,7 +588,7 @@
         82.91,
         84.46
        ],
-       "text": "2 kilo üzüm almak istiyorum.",
+       "text": "2 kilo almak istiyorum.",
        "g": "4",
        "id": "dbt95-5b-7",
        "room": [
@@ -1478,7 +1478,150 @@
       82,
       22.0
      ],
-     "items": []
+     "items": [
+      {
+       "type": "blank",
+       "line": [
+        13.17,
+        25.95,
+        79.52
+       ],
+       "text": "iki kilo elma",
+       "g": "b",
+       "id": "dbt98-5b-1"
+      },
+      {
+       "type": "blank",
+       "line": [
+        29.91,
+        42.64,
+        79.52
+       ],
+       "text": "bir litre süt",
+       "g": "b",
+       "id": "dbt98-5b-2"
+      },
+      {
+       "type": "blank",
+       "line": [
+        49.16,
+        64.58,
+        68.95
+       ],
+       "text": "İki kilo elma ve bir",
+       "g": "b",
+       "id": "dbt98-5b-3",
+       "room": [
+        48.16,
+        66.08
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        49.16,
+        64.58,
+        71.60000000000001
+       ],
+       "text": "litre süt almak istiyoruz.",
+       "g": "b",
+       "id": "dbt98-5b-4",
+       "room": [
+        48.16,
+        66.08
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        49.16,
+        64.58,
+        74.65
+       ],
+       "text": "İki kilo elma ile bir",
+       "g": "b",
+       "id": "dbt98-5b-5",
+       "room": [
+        48.16,
+        66.08
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        49.16,
+        64.58,
+        77.30000000000001
+       ],
+       "text": "litre süt almak istiyoruz.",
+       "g": "b",
+       "id": "dbt98-5b-6",
+       "room": [
+        48.16,
+        66.08
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        71.59,
+        87.0,
+        68.95
+       ],
+       "text": "İki kilo elma ve bir",
+       "g": "b",
+       "id": "dbt98-5b-7",
+       "room": [
+        70.59,
+        88.5
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        71.59,
+        87.0,
+        71.60000000000001
+       ],
+       "text": "litre süt alalım.",
+       "g": "b",
+       "id": "dbt98-5b-8",
+       "room": [
+        70.59,
+        88.5
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        71.59,
+        87.0,
+        74.65
+       ],
+       "text": "İki kilo elma ile",
+       "g": "b",
+       "id": "dbt98-5b-9",
+       "room": [
+        70.59,
+        88.5
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        71.59,
+        87.0,
+        77.30000000000001
+       ],
+       "text": "bir litre süt alalım.",
+       "g": "b",
+       "id": "dbt98-5b-10",
+       "room": [
+        70.59,
+        88.5
+       ]
+      }
+     ]
     }
    ]
   },
@@ -1601,6 +1744,7 @@
        ],
        "text": "Nar",
        "id": "dbt100-5a-1",
+       "h": 1.5,
        "room": [
         13.41,
         48.38
@@ -1718,13 +1862,27 @@
       {
        "type": "blank",
        "line": [
+        67.62,
+        85.46,
+        89.92
+       ],
+       "text": "en ünlü tatlıcı merkezde",
+       "id": "dbt101-2-1",
+       "room": [
+        67.33,
+        86.67
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
         53.35,
         74.05,
         21.77
        ],
        "text": "Bence en lezzetli tatlı sütlaç.",
        "page": 102,
-       "id": "dbt101-2-1",
+       "id": "dbt101-2-2",
        "room": [
         51.83,
         75.57
@@ -1863,6 +2021,21 @@
        "text": "1. ve 2. menüler 3. menüden daha ucuz.",
        "page": 103,
        "id": "dbt102-4a-5",
+       "room": [
+        50.59,
+        93.7
+       ]
+      },
+      {
+       "type": "blank",
+       "line": [
+        51.32,
+        84.63,
+        34.87
+       ],
+       "text": "Bence en lezzetli menü 3. menü.",
+       "page": 103,
+       "id": "dbt102-4a-6",
        "room": [
         50.59,
         93.7

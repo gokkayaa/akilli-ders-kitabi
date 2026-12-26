@@ -283,7 +283,7 @@ page(T, 'dbt', 62, [
 RID = lambda x0, x1, ys, t: [LB(x0, x1, y, s, g='b') for y, s in zip(ys, t.split('|'))]
 page(T, 'dbt', 63, [
     RB('dbt63-4', '4. etkinlik', [9, 7.0, 80, 57.0], 'S.059', [11.5, 14.6, 62, 24.2], [11.5, 42.2, 45, 20.4]),
-    act('dbt63-5a', '5. etkinlik (a)', [9, 66.8, 39.6, 23.0], [BT(63, 85.34, 'Pazartesi.', h=1.6)], audio=AUD('dbt', 63, 'S.060')),
+    act('dbt63-5a', '5. etkinlik (a)', [9, 66.8, 39.6, 23.0], [BT(63, 85.34, 'Pazartesi.')], audio=AUD('dbt', 63, 'S.060')),
     act('dbt63-5b', '5. etkinlik (b)', [49, 66.8, 40, 23.0], RID(52.2, 86.0, (79.1, 80.95, 82.75, 84.6, 86.45), 'Hafta içi beş gündür,|Beş gün okula giderim.|Son gün hangi gündür?|Bil bakalım arkadaşım!|Cuma.')),
 ])
 page(T, 'dbt', 64, [RB('dbt64-1', '1. etkinlik', [11, 24.6, 81, 65.0], 'S.061', [14, 33.2, 41, 16.6], [14, 55.6, 40, 7.6], [14, 73.4, 40, 10.6])])

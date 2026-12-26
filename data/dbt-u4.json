@@ -1261,7 +1261,8 @@
         46.56
        ],
        "text": "pazar",
-       "id": "dbt61-5-1"
+       "id": "dbt61-5-1",
+       "h": 1.35
       },
       {
        "type": "blank",
@@ -1271,7 +1272,8 @@
         52.2
        ],
        "text": "Rusça ve Tarih",
-       "id": "dbt61-5-2"
+       "id": "dbt61-5-2",
+       "h": 1.35
       },
       {
        "type": "blank",
@@ -1281,7 +1283,8 @@
         57.14
        ],
        "text": "Müzik",
-       "id": "dbt61-5-3"
+       "id": "dbt61-5-3",
+       "h": 1.35
       },
       {
        "type": "blank",
@@ -1291,7 +1294,8 @@
         75.65
        ],
        "text": "Tarih",
-       "id": "dbt61-5-4"
+       "id": "dbt61-5-4",
+       "h": 1.35
       },
       {
        "type": "blank",
@@ -1301,7 +1305,8 @@
         81.99
        ],
        "text": "Türkçe ve Müzik",
-       "id": "dbt61-5-5"
+       "id": "dbt61-5-5",
+       "h": 1.35
       },
       {
        "type": "blank",
@@ -1311,7 +1316,8 @@
         87.63
        ],
        "text": "salı",
-       "id": "dbt61-5-6"
+       "id": "dbt61-5-6",
+       "h": 1.35
       }
      ],
      "parts": [
@@ -1690,8 +1696,8 @@
         85.34
        ],
        "text": "Pazartesi.",
-       "h": 1.6,
        "id": "dbt63-5a-1",
+       "h": 1.45,
        "room": [
         10.86,
         45.87
@@ -2703,8 +2709,8 @@
        "text": "Evet, Onur bisiklet sürmeyi sever.",
        "id": "dbt66-4-1",
        "room": [
-        46.19,
-        89.14
+        53.26,
+        86.52
        ]
       },
       {
@@ -2717,8 +2723,8 @@
        "text": "Onur spor yapmayı ve resim çizmeyi sever.",
        "id": "dbt66-4-2",
        "room": [
-        46.01,
-        89.14
+        53.26,
+        86.52
        ]
       },
       {
@@ -2731,8 +2737,8 @@
        "text": "Onur balık tutmayı ve yüzmeyi sevmez.",
        "id": "dbt66-4-3",
        "room": [
-        45.75,
-        89.14
+        53.26,
+        86.52
        ]
       }
      ]
@@ -2968,6 +2974,7 @@
        ],
        "text": "arkadaşlarıyla",
        "id": "dbt68-8a-1",
+       "h": 1.5,
        "room": [
         70.15,
         89.32
@@ -2982,6 +2989,7 @@
        ],
        "text": "bizimle",
        "id": "dbt68-8a-2",
+       "h": 1.5,
        "room": [
         68.04,
         89.32
@@ -2996,6 +3004,7 @@
        ],
        "text": "benimle",
        "id": "dbt68-8a-3",
+       "h": 1.5,
        "room": [
         50.59,
         66.76

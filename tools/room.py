@@ -5,6 +5,7 @@ import numpy as np
 from PIL import Image
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 MAXR, MAXL = 30, 14
+CAP = {'dbt18-10': (1.6, 1.6), 'dbt66-4': (.4, 1.5), 'dbt125-4': (.4, .4), 'dbt98-5b': (1, 1.5)}   # (left, right): boxes that a long answer must not leave
 def rooms(img, B, areas):
     im = np.asarray(Image.open(f'{ROOT}/{img}').convert('RGB')).astype(np.int16); H, Wd, _ = im.shape
     for it, act in B:
@@ -14,7 +15,8 @@ def rooms(img, B, areas):
         band = im[a:b]; px = lambda x: min(Wd - 1, max(0, int(x / 100 * Wd)))
         ref = np.median(band[:, px(x0 + .3):px(x1 - .3) + 1], axis=1)      # row by row: a border above the dots is not an obstacle
         near = areas(act, x0, y)
-        lo, hi = max(near[0] + .3, x0 - MAXL), min(near[0] + near[2] - .3, x1 + MAXR)
+        ml, mr = CAP.get(act[0]['id'], (MAXL, MAXR))
+        lo, hi = max(near[0] + .3, x0 - ml), min(near[0] + near[2] - .3, x1 + mr)
         for o, _ in B:                                   # another answer on the same line: the space between them is shared
             if o is it or abs(o['line'][2] - y) > 1.7: continue
             if o['line'][0] >= x1 - .3: hi = min(hi, max(x1, (x1 + o['line'][0]) / 2 - .25))
