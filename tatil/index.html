@@ -97,6 +97,7 @@ table{border-collapse:collapse;width:100%;font-size:15px}th{background:var(--ink
 .bu{display:block;width:100%;padding:0;border:0;background:none;position:relative;height:auto;text-align:center;cursor:zoom-in}.bu img{max-width:640px;width:100%;margin:auto;display:block}.bu span{display:inline-block;margin-top:6px;font-size:14px;font-weight:700;color:var(--ink)}
 .bres{position:fixed;inset:0;z-index:60;background:#fff;display:flex;flex-direction:column}.bres>div{flex:1;overflow:auto;display:grid}.bres img{width:max(100%,900px);max-width:none;margin:auto}.bres .bt{margin:10px;align-self:flex-end}
 .ciz canvas{background:#fff center/contain no-repeat;touch-action:none}
+.msj{display:flex;align-items:center;gap:14px;width:100%;text-align:left;height:auto;padding:14px 16px;margin-bottom:14px;border:3px solid var(--t);border-radius:16px;background:#fff;color:var(--ink)}.msj .b1{font-size:30px;line-height:1}.msj>span:nth-child(2){flex:1}.msj b{display:block;font-size:18px}.msj small{display:block;font-size:14px;font-weight:600}.msj .oky{font-size:24px;font-weight:800}
 </style></head><body>
 <div class="dn" hidden><span>Deneme sürümü</span><button data-y="">Öğrenci</button><button data-y="ogretmen">Öğretmen</button></div>
 <header class="ust"></header><main></main><div class="alt" hidden></div><div class="harf" hidden></div>
@@ -845,21 +846,27 @@ async function isimler(s){
  $('#is').onclick=e=>{const b=e.target.closest('[data-i]');if(!b)return;const o=r.liste[b.dataset.i];
   pen(`<h2>${esc(o.ad+' '+o.soyad)}</h2><p><b>${SEN}</b></p><button class="bt t" data-p="e">${EVET}</button><button class="bt a" data-p="h">${U('Hayır','Жок','Нет')}</button>`,async p=>{if(p!=='e')return;b.disabled=true;const h=await gir_(o,s);if(h&&$('#hh')){$('#hh').hidden=false;$('#hh').textContent=h;b.disabled=false}})}}
 
+/* öğretmenin okunmamış not ve mesajları (okundu bilgisi bu cihazda durur) */
+const imza=x=>(x.not||'')+'|'+(x.yorum||''),okl=()=>jal('tk_ok_'+ben.id,{});
+const yeniMesaj=()=>{const o=okl();return kitap().gunler.filter(g=>{const x=P[g.n];return x&&(x.not||x.yorum)&&o[g.n]!==imza(x)}).sort((a,b)=>!!P[b.n].yorum-!!P[a.n].yorum)};
 function ev(){
+ const ym=yeniMesaj();
  const k=kitap(),g18=k.gunler.filter(g=>!g.ek),bt=g18.filter(g=>P[g.n]?.b).length,bs=Object.values(P).some(s=>s.b||Object.keys(s.c||{}).length);
  const d=new Date(),bg=d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');
  ust(esc(ben.sinif),durum);
  M.innerHTML=`<div class="sel"><div><p class="kc" style="margin:0 0 6px;opacity:.85">${esc(k.ad)}</p><h1>Merhaba ${esc(ben.ad)}!</h1><p style="margin:8px 0 0">${bt===18?'Hepsini yaptın. Harika!':bs?'Kaldığın yerden devam et.':'İstediğin sayfayla başla. Bir günde çok sayfa yapabilirsin.'}</p><div class="cub"><i style="width:${bt/18*100}%"></i></div><p class="kc" style="margin:6px 0 0">${bt} / 18 ${k.b.g} bitti</p></div><img src="${RESIM.ilbirs}" alt=""></div>
  ${bt===18?'<button class="bt t tam" data-git="belge" style="margin-bottom:14px">Sertifikamı göster</button>':''}
+ ${ym.length?`<button class="msj" data-git="g-${ym[0].n}"><span class="b1">💬</span><span><b>${ym.some(g=>P[g.n].yorum)?'Öğretmenin sana yazdı!':'Öğretmenin not verdi!'}</b><small>${ym.length} yeni mesaj. Haydi, oku!</small><small class="cv"><span lang="ky">Мугалимиң сага жазды</span> · <span lang="ru">Учитель написал тебе</span></small></span><span class="oky">→</span></button>`:''}
  <button class="bt a tam" data-soz style="margin-bottom:12px">📖 Mini Sözlük</button><div class="liste">${k.gunler.map((g,i)=>{const s=P[g.n]||{},y=!s.b&&Object.values(s.c||{}).some(v=>!bos(v));return `<button class="gk ${s.b?'bit':''}" data-git="g-${g.n}" style="--rg:${RENK[i%6]}"><span class="no">${g.ek?'★':s.b?'✓':g.n}</span><span><b>${esc(g.ad)}</b><small>${esc(g.d)}${g.t===bg&&!g.ek?' · bugün':''}</small></span><span class="d">${s.not?'Not: '+esc(s.not):s.b?'Bitti':y?'Devam et':''}${s.yorum?'<br>💬 Mesaj var':''}</span></button>`}).join('')}</div>
  <p style="text-align:center;margin-top:22px"><button class="bt a" id="cik">Ben ${esc(ben.ad)} değilim</button></p>`;
  $('#cik').onclick=()=>pen(`<h2>Profilden çıkalım mı?</h2><p>Cevapların kaybolmaz. Sonra listeden adını seç.</p><button class="bt a" data-p="h">Hayır, kal</button><button class="bt" data-p="e">Evet, çık</button>`,async p=>{if(p!=='e')return;for(let i=0;i<20&&Object.values(P).some(s=>s.k)&&!agYok;i++){await esitle();await new Promise(r=>setTimeout(r,150))}
   if(Object.values(P).some(s=>s.k))return pen('<h2>İnternet yok</h2><p>Cevapların daha gitmedi. İnternet gelince çık.</p><button class="bt" data-p="t">Tamam</button>');depo.sil('tk_ben');ben=null;P={};durum='';ac('')});
 }
 function gorev(n){
+ if(P[n]?.not||P[n]?.yorum){const o=okl();o[n]=imza(P[n]);depo.koy('tk_ok_'+ben.id,JSON.stringify(o))}const sm=yeniMesaj()[0];
  const k=kitap(),i=k.gunler.findIndex(g=>g.n===n),g=k.gunler[i],s=sf(n),r=document.createElement('div');
  ust(`${k.b.G} ${g.ek?'★':n} / 18`,durum,'');$('.ust .b').insertAdjacentHTML('afterend','<button data-soz aria-label="Mini sözlük">📖</button>');
- M.innerHTML=`<div style="--rg:${RENK[i%6]}"><div class="gb"><span class="no">${g.ek?'★':String(n).padStart(2,'0')}</span><div><h1>${esc(g.ad)}</h1><p>${esc(g.alt)}</p></div></div>${s.not||s.yorum?`<div class="kart ogr"><b>Öğretmeninden${s.not?' · Not: '+esc(s.not):''}</b><br>${esc(s.yorum||'')}</div>`:''}<div id="gv"></div><section class="bol"><h2><span>${esc(k.son.l)}</span></h2>${CIZ[k.son.cok?'ck':'sec']({k:'_n',l:'',o:k.son.o})}</section></div>`;
+ M.innerHTML=`<div style="--rg:${RENK[i%6]}"><div class="gb"><span class="no">${g.ek?'★':String(n).padStart(2,'0')}</span><div><h1>${esc(g.ad)}</h1><p>${esc(g.alt)}</p></div></div>${s.not||s.yorum?`<div class="kart ogr"><b>Öğretmeninden${s.not?' · Not: '+esc(s.not):''}</b><br>${esc(s.yorum||'')}${sm?`<br><button class="bt a" style="margin-top:10px" data-git="g-${sm.n}">Sonraki mesaj →</button>`:''}</div>`:''}<div id="gv"></div><section class="bol"><h2><span>${esc(k.son.l)}</span></h2>${CIZ[k.son.cok?'ck':'sec']({k:'_n',l:'',o:k.son.o})}</section></div>`;
  $('#gv').innerHTML=gorevHTML(g);const kok=M.firstElementChild,al=()=>P[n].c;doldur(kok,s.c);bagla(kok,al,()=>degisti(n));
  const a=$('.alt'),oto=puanla(g,{}).t+alanlar(g).filter(f=>f.yum).length;a.hidden=false;a.innerHTML=`<div>${oto?'<button class="bt a" id="ko">Kontrol et</button>':''}<button class="bt t" id="bi">${s.b?'Tekrar gönder':'Bitti, gönder!'}</button></div>`;
  const ilk=()=>{const p=puanla(g,al());if(p.t&&!P[n].ilk){P[n].ilk=p.d+'/'+p.t;degisti(n)}return p};
