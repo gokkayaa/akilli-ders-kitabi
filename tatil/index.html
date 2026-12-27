@@ -901,10 +901,21 @@ async function oSinif(s){
  <div class="oz"><div><b>${l.length}</b>öğrenci girdi</div><div><b>${l.reduce((a,o)=>a+bt(o),0)}</b>sayfa bitti</div><div><b>${l.reduce((a,o)=>a+bk(o),0)}</b>not bekliyor</div></div>
  <div class="lej"><span><i style="background:#ffc94d"></i>yarım</span><span><i style="background:var(--t)"></i>bitti</span><span><i style="background:var(--ink)"></i>not verildi</span></div>
  ${l.map((o,i)=>{const nt=Object.values(o.g).map(k=>+k.not).filter(Boolean);return `<button class="ok1" data-o="${i}"><span class="s"><b>${esc(o.ad)} ${esc(o.soyad)}</b><b>${bt(o)}/18</b></span><span class="ser">${kitapO().map(g=>`<i class="${hal(o.g[g.n])}"></i>`).join('')}</span><span class="kc sol">Son: ${esc(o.son)}${nt.length?' · Not ort.: '+(nt.reduce((a,b)=>a+b)/nt.length).toFixed(1).replace('.',','):''}${o.cihaz>1?` · ${o.cihaz} farklı cihazdan girildi`:''}</span></button>`}).join('')||'<p class="kart">Henüz giren öğrenci yok.</p>'}
- ${yok.length?`<div class="kart"><b>Listede olup girmeyenler (${yok.length})</b><p style="margin:6px 0 0">${yok.map(esc).join(', ')}</p></div>`:''}<button class="bt a" id="ck">Çıkış yap</button>`;
+ ${yok.length?`<div class="kart"><b>Listede olup girmeyenler (${yok.length})</b><p style="margin:6px 0 0">${yok.map(esc).join(', ')}</p></div>`:''}<details class="kart form"><summary><b>Toplu not gir</b></summary><p class="sol" style="margin:8px 0">Her satıra bir not: Öğrencinin adı soyadı; sayfa; not; mesaj<br>Örnek: Emir Örnek; 1,2,3; 5<br>Örnek: Emir Örnek; 4; 4; Aferin!<br>Son sayfa için “son” yaz.</p><label>Notlar<textarea id="tn" rows="7"></textarea></label><button class="bt a" id="tk">Kontrol et</button><div id="ts" role="status"></div></details><button class="bt a" id="ck">Çıkış yap</button>`;
+ $('#tk').onclick=()=>topluNot(l,s);
  $('#sn').onclick=e=>{const b=e.target.closest('[data-s]');if(b)oSinif(b.dataset.s)};$('#yn').onclick=()=>oSinif(s);
  $('#ck').onclick=()=>{O=null;os='';try{sessionStorage.removeItem('tk_s')}catch(e){}ogretmen()};
  $$('[data-o]').forEach(b=>b.onclick=()=>oOgr(l[b.dataset.o].id))}
+function topluNot(l,snf){
+ const ha=[],is=[];$('#tn').value.split('\n').map(x=>x.trim()).filter(Boolean).forEach((x,i)=>{
+  const q=x.split(';'),o=l.filter(a=>sade(a.ad+' '+a.soyad)===sade(q[0])),nt=(q[2]||'').trim().replace('-',''),yo=q.slice(3).join(';').trim(),h=m=>ha.push(`${i+1}. satır: ${m}`);
+  if(o.length!==1)return h(o.length?'Bu addan iki profil var.':'Öğrenci bulunamadı: '+q[0].trim());
+  if(nt&&!/^[2-5]$/.test(nt))return h('Not 2, 3, 4 veya 5 olmalı.');if(!nt&&!yo)return h('Not da mesaj da yok.');
+  (q[1]||'').split(',').map(z=>z.trim().toLowerCase()).filter(Boolean).forEach(z=>{const n=z==='son'?19:+z,k=o[0].g[n];if(!k)return h(`${z}. sayfada cevap yok.`);if(is.some(w=>w.id===o[0].id&&w.n===n))return h(`${z}. sayfa iki kere yazılmış.`);is.push({id:o[0].id,ad:o[0].ad+' '+o[0].soyad,n,nt,yo,eski:k.not})})});
+ const ts=$('#ts'),es=is.filter(w=>w.eski).length;
+ ts.innerHTML=`${ha.length?`<p class="hata">${ha.map(esc).join('<br>')}</p>`:''}${is.length?`<p><b>${is.length} sayfa hazır.</b>${es?` ${es} sayfanın eski notu ve mesajı değişecek.`:''}</p><div style="max-height:300px;overflow:auto">${is.map(w=>`<div class="soz">${esc(w.ad)} · ${w.n===19?'son sayfa':w.n+'. sayfa'} · <b>${w.nt||'not yok'}</b>${w.yo?'<br>'+esc(w.yo):''}</div>`).join('')}</div><button class="bt t" id="tg" style="margin-top:12px">Kaydet</button>`:''}`;
+ if(is.length)$('#tg').onclick=async()=>{const b=$('#tg');b.disabled=true;let t=0;const kl=[];for(const w of is){b.textContent=`Kaydediliyor… ${++t} / ${is.length}`;const q=await oIs({a:'o_not',id:w.id,gorev:w.n,not:w.nt,yorum:w.yo});if(q.hata)kl.push(`${w.ad}, ${w.n}: ${q.hata}`)}
+  if(!$('#ts'))return;ts.innerHTML=`<p><b>${is.length-kl.length} sayfa kaydedildi ✓</b></p>${kl.length?`<p class="hata">${kl.map(esc).join('<br>')}</p>`:`<button class="bt a" id="tb">Listeyi yenile</button>`}`;if($('#tb'))$('#tb').onclick=()=>oSinif(snf)}}
 const kitapO=()=>(KITAPLAR[O.kitap]||KITAPLAR['8']).gunler;
 async function oOgr(id,n){
  M.innerHTML='<p>Yükleniyor…</p>';window.scrollTo(0,0);const r=await oIs({a:'o_ogrenci',id});if(yer!=='ogretmen')return;if(r.hata){M.innerHTML=`<p class="hata">${esc(r.hata)}</p><button class="bt" id="gr">Listeye dön</button>`;$('#gr').onclick=()=>oSinif(O.sec);return}
